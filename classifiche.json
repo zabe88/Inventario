@@ -1,6 +1,6 @@
 {
   "source": "Radar completo v11.0",
-  "updated_at": "2026-11-29T14:11:35.693069+00:00",
+  "updated_at": "2026-11-30T16:51:34.098101+00:00",
   "rankings": [
     {
       "ean": "9788868364748",
@@ -19,18 +19,10 @@
       "source": "libraccio"
     },
     {
-      "ean": "9788858333037",
-      "title": "Il vocabolario della lingua latina. Latino-italiano, italiano-latino-Guida all'uso",
-      "author": "",
-      "position": 3,
-      "category": "generale",
-      "source": "libraccio"
-    },
-    {
       "ean": "9788858037218",
       "title": "Il lupo che voleva cambiare colore. Amico lupo. Ediz. illustrata",
       "author": "",
-      "position": 4,
+      "position": 3,
       "category": "generale",
       "source": "libraccio"
     },
@@ -38,21 +30,29 @@
       "ean": "9788818036985",
       "title": "Il fazzoletto azzurro",
       "author": "",
+      "position": 4,
+      "category": "generale",
+      "source": "libraccio"
+    },
+    {
+      "ean": "9788867148974",
+      "title": "Frigo. L'orso che non amava l'inverno. Ediz. a colori",
+      "author": "",
       "position": 5,
       "category": "generale",
       "source": "libraccio"
     },
     {
-      "ean": "9788817201254",
-      "title": "La mia storia",
+      "ean": "9788858333037",
+      "title": "Il vocabolario della lingua latina. Latino-italiano, italiano-latino-Guida all'uso",
       "author": "",
       "position": 6,
       "category": "generale",
       "source": "libraccio"
     },
     {
-      "ean": "9788850241910",
-      "title": "Fiori per Algernon",
+      "ean": "9788817201254",
+      "title": "La mia storia",
       "author": "",
       "position": 7,
       "category": "generale",
@@ -67,26 +67,18 @@
       "source": "libraccio"
     },
     {
-      "ean": "9788863114096",
-      "title": "Delitto e castigo. Ediz. integrale",
+      "ean": "9788850241910",
+      "title": "Fiori per Algernon",
       "author": "",
       "position": 9,
       "category": "generale",
       "source": "libraccio"
     },
     {
-      "ean": "9788818036763",
-      "title": "Quella mattina di luglio",
+      "ean": "9788863114096",
+      "title": "Delitto e castigo. Ediz. integrale",
       "author": "",
       "position": 10,
-      "category": "generale",
-      "source": "libraccio"
-    },
-    {
-      "ean": "9788806266851",
-      "title": "La vita s'impara",
-      "author": "",
-      "position": 11,
       "category": "generale",
       "source": "libraccio"
     },
@@ -94,13 +86,21 @@
       "ean": "9788829603442",
       "title": "Il Gruffalò. Un libro da toccare. Con inserti di tattili. Ediz. a colori",
       "author": "",
+      "position": 11,
+      "category": "generale",
+      "source": "libraccio"
+    },
+    {
+      "ean": "9788818036763",
+      "title": "Quella mattina di luglio",
+      "author": "",
       "position": 12,
       "category": "generale",
       "source": "libraccio"
     },
     {
-      "ean": "9788869800825",
-      "title": "Il racconto dell'ancella",
+      "ean": "9788822756756",
+      "title": "La moglie del mercante di stoffe",
       "author": "",
       "position": 13,
       "category": "generale",
@@ -115,18 +115,26 @@
       "source": "libraccio"
     },
     {
-      "ean": "9788863113853",
-      "title": "I fratelli Karamazov. Ediz. integrale",
+      "ean": "9788893097192",
+      "title": "Natale a Hogwarts. Lego Harry Potter. Con mattoncini Lego",
       "author": "",
       "position": 15,
       "category": "generale",
       "source": "libraccio"
     },
     {
-      "ean": "9788822756756",
-      "title": "La moglie del mercante di stoffe",
+      "ean": "9788863113853",
+      "title": "I fratelli Karamazov. Ediz. integrale",
       "author": "",
       "position": 16,
+      "category": "generale",
+      "source": "libraccio"
+    },
+    {
+      "ean": "9788869800825",
+      "title": "Il racconto dell'ancella",
+      "author": "",
+      "position": 17,
       "category": "generale",
       "source": "libraccio"
     },
@@ -134,29 +142,21 @@
       "ean": "9788804753858",
       "title": "Vieni, torniamo a casa",
       "author": "",
-      "position": 17,
-      "category": "generale",
-      "source": "libraccio"
-    },
-    {
-      "ean": "9788811810292",
-      "title": "Lettera di una sconosciuta",
-      "author": "",
       "position": 18,
       "category": "generale",
       "source": "libraccio"
     },
     {
-      "ean": "9788893097192",
-      "title": "Natale a Hogwarts. Lego Harry Potter. Con mattoncini Lego",
+      "ean": "9788858015049",
+      "title": "Ti regalo la luna. Ediz. illustrata",
       "author": "",
       "position": 19,
       "category": "generale",
       "source": "libraccio"
     },
     {
-      "ean": "9788818033120",
-      "title": "Il Maestro e Margherita",
+      "ean": "9788854041561",
+      "title": "Il mio giardino. Montessori: un mondo di conquiste. Ediz. a colori",
       "author": "",
       "position": 20,
       "category": "generale",
@@ -339,16 +339,16 @@
       "source": "libraccio"
     },
     {
-      "ean": "9788850241910",
-      "title": "Fiori per Algernon",
+      "ean": "9788863114409",
+      "title": "Le notti bianche. Ediz. integrale",
       "author": "",
       "position": 23,
       "category": "narrativa",
       "source": "libraccio"
     },
     {
-      "ean": "9788863114409",
-      "title": "Le notti bianche. Ediz. integrale",
+      "ean": "9788850241910",
+      "title": "Fiori per Algernon",
       "author": "",
       "position": 24,
       "category": "narrativa",
@@ -371,8 +371,8 @@
       "source": "libraccio"
     },
     {
-      "ean": "9788869800825",
-      "title": "Il racconto dell'ancella",
+      "ean": "9788822756756",
+      "title": "La moglie del mercante di stoffe",
       "author": "",
       "position": 27,
       "category": "narrativa",
@@ -387,8 +387,8 @@
       "source": "libraccio"
     },
     {
-      "ean": "9788822756756",
-      "title": "La moglie del mercante di stoffe",
+      "ean": "9788869800825",
+      "title": "Il racconto dell'ancella",
       "author": "",
       "position": 29,
       "category": "narrativa",
@@ -675,10 +675,18 @@
       "source": "libraccio"
     },
     {
+      "ean": "9788867148974",
+      "title": "Frigo. L'orso che non amava l'inverno. E...",
+      "author": "",
+      "position": 35,
+      "category": "bambini_ragazzi",
+      "source": "libraccio"
+    },
+    {
       "ean": "9788829603442",
       "title": "Il Gruffalò. Un libro da toccare. Con in...",
       "author": "",
-      "position": 35,
+      "position": 36,
       "category": "bambini_ragazzi",
       "source": "libraccio"
     },
@@ -686,7 +694,7 @@
       "ean": "9788893082877",
       "title": "Un mondo di insetti",
       "author": "",
-      "position": 36,
+      "position": 37,
       "category": "bambini_ragazzi",
       "source": "libraccio"
     },
@@ -694,23 +702,7 @@
       "ean": "9788893097192",
       "title": "Natale a Hogwarts. Lego Harry Potter. Co...",
       "author": "",
-      "position": 37,
-      "category": "bambini_ragazzi",
-      "source": "libraccio"
-    },
-    {
-      "ean": "9788858015049",
-      "title": "Ti regalo la luna. Ediz. illustrata",
-      "author": "",
       "position": 38,
-      "category": "bambini_ragazzi",
-      "source": "libraccio"
-    },
-    {
-      "ean": "9788854041561",
-      "title": "Il mio giardino. Montessori: un mondo di...",
-      "author": "",
-      "position": 39,
       "category": "bambini_ragazzi",
       "source": "libraccio"
     },
@@ -718,21 +710,29 @@
       "ean": "9788856672466",
       "title": "La zuppa di sassi. Ediz. a colori",
       "author": "",
+      "position": 39,
+      "category": "bambini_ragazzi",
+      "source": "libraccio"
+    },
+    {
+      "ean": "9788858015049",
+      "title": "Ti regalo la luna. Ediz. illustrata",
+      "author": "",
       "position": 40,
       "category": "bambini_ragazzi",
       "source": "libraccio"
     },
     {
-      "ean": "9788858039243",
-      "title": "Gioca con le fiabe più belle. Ediz. a co...",
+      "ean": "9788854041561",
+      "title": "Il mio giardino. Montessori: un mondo di...",
       "author": "",
       "position": 41,
       "category": "bambini_ragazzi",
       "source": "libraccio"
     },
     {
-      "ean": "9788868908591",
-      "title": "Dov'è gufetta? Scopri con le dita. Ediz....",
+      "ean": "9788858039243",
+      "title": "Gioca con le fiabe più belle. Ediz. a co...",
       "author": "",
       "position": 42,
       "category": "bambini_ragazzi",
@@ -787,18 +787,26 @@
       "source": "libraccio"
     },
     {
-      "ean": "9788804483632",
-      "title": "La storia d'Italia a fumetti. Dall'imper...",
+      "ean": "9788804536017",
+      "title": "I Borgia. Vol. 1: La conquista del papato.",
       "author": "",
       "position": 7,
       "category": "fumetti",
       "source": "libraccio"
     },
     {
-      "ean": "9788804536017",
-      "title": "I Borgia. Vol. 1: La conquista del papato.",
+      "ean": "9788804569787",
+      "title": "Tex. I mondi nascosti",
       "author": "",
       "position": 8,
+      "category": "fumetti",
+      "source": "libraccio"
+    },
+    {
+      "ean": "9788804607779",
+      "title": "L'abbraccio",
+      "author": "",
+      "position": 9,
       "category": "fumetti",
       "source": "libraccio"
     },
@@ -806,7 +814,7 @@
       "ean": "9788804686644",
       "title": "Assassinio sull'Orient Express",
       "author": "",
-      "position": 9,
+      "position": 10,
       "category": "fumetti",
       "source": "libraccio"
     },
@@ -814,21 +822,13 @@
       "ean": "9788804723967",
       "title": "Heartstopper. Vol. 1",
       "author": "",
-      "position": 10,
+      "position": 11,
       "category": "fumetti",
       "source": "libraccio"
     },
     {
       "ean": "9788804728818",
       "title": "Heartstopper. Vol. 2",
-      "author": "",
-      "position": 11,
-      "category": "fumetti",
-      "source": "libraccio"
-    },
-    {
-      "ean": "9788804734307",
-      "title": "Heartstopper. Vol. 3",
       "author": "",
       "position": 12,
       "category": "fumetti",
@@ -931,8 +931,8 @@
       "source": "libraccio"
     },
     {
-      "ean": "9788822762610",
-      "title": "50 manga da leggere almeno una volta nel...",
+      "ean": "9782889750948",
+      "title": "Manga. Storie di yokai. Racconti di spir...",
       "author": "",
       "position": 25,
       "category": "fumetti",
@@ -947,8 +947,8 @@
       "source": "libraccio"
     },
     {
-      "ean": "9782889750948",
-      "title": "Manga. Storie di yokai. Racconti di spir...",
+      "ean": "9788822762610",
+      "title": "50 manga da leggere almeno una volta nel...",
       "author": "",
       "position": 27,
       "category": "fumetti",
@@ -979,32 +979,32 @@
       "source": "libraccio"
     },
     {
-      "ean": "9788832735512",
-      "title": "A Babbo morto. Una storia di Natale",
+      "ean": "9788817029193",
+      "title": "Taglia e cuci",
       "author": "",
       "position": 31,
       "category": "fumetti",
       "source": "libraccio"
     },
     {
-      "ean": "9788833040509",
-      "title": "Batman. Le grandi storie",
+      "ean": "9788822636775",
+      "title": "Look back",
       "author": "",
       "position": 32,
       "category": "fumetti",
       "source": "libraccio"
     },
     {
-      "ean": "9788833046631",
-      "title": "Kamandi. L'ultimo ragazzo sulla terra. V...",
+      "ean": "9788832735512",
+      "title": "A Babbo morto. Una storia di Natale",
       "author": "",
       "position": 33,
       "category": "fumetti",
       "source": "libraccio"
     },
     {
-      "ean": "9788834946886",
-      "title": "I diari della speziale. Vol. 17",
+      "ean": "9788833046631",
+      "title": "Kamandi. L'ultimo ragazzo sulla terra. V...",
       "author": "",
       "position": 34,
       "category": "fumetti",
@@ -1315,24 +1315,24 @@
       "source": "libraccio"
     },
     {
-      "ean": "9788830901223",
-      "title": "Almanacco zen. 365 giorni in armonia",
+      "ean": "9788804613657",
+      "title": "Perché avete paura? Una lettura del Vang...",
       "author": "",
       "position": 39,
       "category": "religione",
       "source": "libraccio"
     },
     {
-      "ean": "9788834432907",
-      "title": "Il piccolo libro delle preghiere. Le più...",
+      "ean": "9788809035805",
+      "title": "Francesco d'Assisi",
       "author": "",
       "position": 40,
       "category": "religione",
       "source": "libraccio"
     },
     {
-      "ean": "9788801056334",
-      "title": "Parola del Signore. La Bibbia in lingua ...",
+      "ean": "9788806248253",
+      "title": "Il grande romanzo dei Vangeli",
       "author": "",
       "position": 41,
       "category": "religione",
@@ -3399,35 +3399,182 @@
       "source": "visitlunigiana"
     }
   ],
-  "manga_trends": [],
+  "manga_trends": [
+    {
+      "title": "Fool Night: informazioni sul doppiaggio di Netflix",
+      "source": "animeclick",
+      "url": "https://www.animeclick.it/news/112404-fool-night-informazioni-sul-doppiaggio-di-netflix"
+    },
+    {
+      "title": "Star Comics annuncia nuove acquisizioni a tema My Hero Academia",
+      "source": "animeclick",
+      "url": "https://www.animeclick.it/news/112346-star-comics-annuncia-nuove-acquisizioni-a-tema-my-hero-academia"
+    },
+    {
+      "title": "Rayman Legends Retold, nuovo trailer sulla storia e anteprima giocabile a Milan Games Week",
+      "source": "animeclick",
+      "url": "https://www.animeclick.it/news/112401-rayman-legends-retold-nuovo-trailer-sulla-storia-e-anteprima-giocabile-a-milan-games-week"
+    },
+    {
+      "title": "Takamine, rimettiti le mutandine!: il manga si avvia verso la conclusione",
+      "source": "animeclick",
+      "url": "https://www.animeclick.it/news/112359-takamine-rimettiti-le-mutandine-il-manga-si-avvia-verso-la-conclusione"
+    },
+    {
+      "title": "The Eternal Fool's Words of Wisdom: 2° trailer per il mago immortale",
+      "source": "animeclick",
+      "url": "https://www.animeclick.it/news/112331-the-eternal-fools-words-of-wisdom-2%25c2%25b0-trailer-per-il-mago-immortale"
+    },
+    {
+      "title": "Studio Ghibli e Uniqlo: annunciata la nuova collezione di T-shirt \"Live for Today, My Dear\"",
+      "source": "animeclick",
+      "url": "https://www.animeclick.it/news/112356-studio-ghibli-e-uniqlo-annunciata-la-nuova-collezione-di-t-shirt-live-for-today-my-dear"
+    },
+    {
+      "title": "Anime Preview: trailer e novità per Bride of the Barrier Master, Enjoy New Life with My Daughter e molto altro",
+      "source": "animeclick",
+      "url": "https://www.animeclick.it/news/112393-anime-preview-trailer-e-novita-per-bride-of-the-barrier-master-enjoy-new-life-with-my-daughter-e-molto-altro"
+    },
+    {
+      "title": "Il manga Märchen Crown terminerà con il prossimo capitolo",
+      "source": "animeclick",
+      "url": "https://www.animeclick.it/news/112336-il-manga-marchen-crown-terminera-con-il-prossimo-capitolo"
+    },
+    {
+      "title": "Anime Preview: trailer e novità per Tamon's B-Side, BanG Dream! Yume∞Mita e molto altro",
+      "source": "animeclick",
+      "url": "https://www.animeclick.it/news/112367-anime-preview-trailer-e-novita-per-tamons-b-side-bang-dream-yume%25e2%2588%259emita-e-molto-altro"
+    },
+    {
+      "title": "Anime Preview: annunci per Killer Shark in Another World e altro ancora",
+      "source": "animeclick",
+      "url": "https://www.animeclick.it/news/112410-anime-preview-annunci-per-killer-shark-in-another-world-e-altro-ancora"
+    },
+    {
+      "title": "Frieren - Oltre la fine del viaggio: in arrivo lo spin-off manga",
+      "source": "animeclick",
+      "url": "https://www.animeclick.it/news/112396-frieren"
+    },
+    {
+      "title": "Lucca Comics & Games 2026: intervista esclusiva, press café, showcase e conferenza di Paru Itagaki",
+      "source": "animeclick",
+      "url": "https://www.animeclick.it/news/112192-lucca-comics-games-2026-intervista-esclusiva-press-cafe-showcase-e-conferenza-di-paru-itagaki"
+    },
+    {
+      "title": "L'animatore Hidenori Matsubara e il produttore Yoshiro Watanabe al Parma Comics and Games",
+      "source": "animeclick",
+      "url": "https://www.animeclick.it/news/112326-lanimatore-hidenori-matsubara-e-il-produttore-yoshiro-watanabe-al-parma-comics-and-games"
+    },
+    {
+      "title": "Termina Sakamoto Days: uscito l'ultimo capitolo del manga",
+      "source": "animeclick",
+      "url": "https://www.animeclick.it/news/112372-termina-sakamoto-days-uscito-lultimo-capitolo-del-manga"
+    },
+    {
+      "title": "J-POP Manga: le novità dal Direct 148",
+      "source": "animeclick",
+      "url": "https://www.animeclick.it/news/112334-j-pop-manga-le-novita-dal-direct-148"
+    },
+    {
+      "title": "Fable avrà 150.000 linee di dialogo e 100 doppiatori, racconta il CEO di Playground",
+      "source": "animeclick",
+      "url": "https://www.animeclick.it/news/112408-fable-avra-150000-linee-di-dialogo-e-100-doppiatori-racconta-il-ceo-di-playground"
+    },
+    {
+      "title": "Exit 8: il film tratto dal celebre videogioco arriverà nelle sale italiane il 10 dicembre",
+      "source": "animeclick",
+      "url": "https://www.animeclick.it/news/112397-exit-8-il-film-tratto-dal-celebre-videogioco-arrivera-nelle-sale-italiane-il-10-dicembre"
+    },
+    {
+      "title": "Box Office Giappone: Godzilla Minus Zero resta in vetta, debutta il sequel di Expelled from Paradise",
+      "source": "animeclick",
+      "url": "https://www.animeclick.it/news/112323-box-office-giappone-godzilla-minus-zero-resta-in-vetta-debutta-il-sequel-di-expelled-from-paradise"
+    },
+    {
+      "title": "Evangelion da McDonald's: pollo, patatine e Coca-Cola si trasformano in mecha, ma solo in Cina",
+      "source": "animeclick",
+      "url": "https://www.animeclick.it/news/112431-evangelion-da-mcdonalds-pollo-patatine-e-coca-cola-si-trasformano-in-mecha-ma-solo-in-cina"
+    },
+    {
+      "title": "Milan Games Week & Cartoomics 2026: iniziative degli editori",
+      "source": "animeclick",
+      "url": "https://www.animeclick.it/news/112402-milan-games-week-cartoomics-2026-iniziative-degli-editori"
+    },
+    {
+      "title": "Shinji Mikami: nuovo gioco nel 2027? Unbound lavora a due titoli",
+      "source": "animeclick",
+      "url": "https://www.animeclick.it/news/112345-shinji-mikami-nuovo-gioco-nel-2027-unbound-lavora-a-due-titoli"
+    },
+    {
+      "title": "Non solo anime: live action di Metal Slug, teaser di Shrek 5 e altro",
+      "source": "animeclick",
+      "url": "https://www.animeclick.it/news/112413-non-solo-anime-live-action-di-metal-slug-teaser-di-shrek-5-e-altro"
+    },
+    {
+      "title": "Digimon Alysion: il gioco di carte digitale ufficiale è finalmente disponibile",
+      "source": "animeclick",
+      "url": "https://www.animeclick.it/news/112403-digimon-alysion-il-gioco-di-carte-digitale-ufficiale-e-finalmente-disponibile"
+    },
+    {
+      "title": "Daisy’s Life: rilasciata una clip del nuovo film di Masaaki Yuasa",
+      "source": "animeclick",
+      "url": "https://www.animeclick.it/news/112406-daisy%25e2%2580%2599s-life-rilasciata-una-clip-del-nuovo-film-di-masaaki-yuasa"
+    },
+    {
+      "title": "Professor Layton: preordini aperti e trailer italiano per il nuovo capitolo",
+      "source": "animeclick",
+      "url": "https://www.animeclick.it/news/112371-professor-layton-preordini-aperti-e-trailer-italiano-per-il-nuovo-capitolo"
+    },
+    {
+      "title": "The Reincarnated Elf Left on a Journey to Master His Magic: primo trailer per l'anime in arrivo a gennaio 2027",
+      "source": "animeclick",
+      "url": "https://www.animeclick.it/news/112355-the-reincarnated-elf-left-on-a-journey-to-master-his-magic-primo-trailer-per-lanime-in-arrivo-a-gennaio-2027"
+    },
+    {
+      "title": "Netflix ha salvato l’industria degli anime? Per il co-fondatore di Production I.G, forse sì",
+      "source": "animeclick",
+      "url": "https://www.animeclick.it/news/112342-netflix-ha-salvato-l%25e2%2580%2599industria-degli-anime-per-il-co-fondatore-di-production-ig-forse-si"
+    },
+    {
+      "title": "Yamato Video annuncia novità ANiME Generation, nuovi doppiaggi e altro ancora",
+      "source": "animeclick",
+      "url": "https://www.animeclick.it/news/112418-yamato-video-annuncia-novita-anime-generation-nuovi-doppiaggi-e-altro-ancora"
+    },
+    {
+      "title": "LiSA e il doppiatore Tatsuhisa Suzuki annunciano il divorzio",
+      "source": "animeclick",
+      "url": "https://www.animeclick.it/news/112434-lisa-e-il-doppiatore-tatsuhisa-suzuki-annunciano-il-divorzio"
+    },
+    {
+      "title": "Pokémon Pokopia conquista la metropolitana di Milano",
+      "source": "animeclick",
+      "url": "https://www.animeclick.it/news/112398-pokemon-pokopia-conquista-la-metropolitana-di-milano"
+    }
+  ],
   "youtube_trends": [
+    {
+      "title": "[The Poseidon Cabin] the way they ALL ship percabeth 😭 #percyjackson #booktok #pjo | credit: @percyjackss_",
+      "url": "https://www.youtube.com/watch?v=0-OPJ_qK3Ts"
+    },
     {
       "title": "[Manuela🩵] #booktok #booktokitalia #bibliomanzia #books #ilmaggiodeilibri #perte #bookbites #bookworm",
       "url": "https://www.youtube.com/watch?v=j6QCmOC-BKQ"
     },
     {
-      "title": "[The Poseidon Cabin] the way they ALL ship percabeth 😭 #percyjackson #booktok #pjo | credit: @percyjackss_",
-      "url": "https://www.youtube.com/watch?v=0-OPJ_qK3Ts"
+      "title": "[Faeilos ] Classifica libri booktok",
+      "url": "https://www.youtube.com/watch?v=0-nbKqAOTA8"
     },
     {
       "title": "[LalibreriadiGiady📚] I’m back con questa super serie!!!!🤩#booktok #bibliomazia #libri #books #romance #perte",
       "url": "https://www.youtube.com/watch?v=o2PclaRT8f4"
     },
     {
-      "title": "[mmarti nao] Beh, che dire… grazie twilight?! #booktok #booktube #perte #booktubetbr #twilight #books #libri",
-      "url": "https://www.youtube.com/watch?v=jKjpGTKTxgk"
-    },
-    {
       "title": "[Manuela🩵] #booktok #booktokitalia #bibliomanzia #books #ilmaggiodeilibri #perte #bookbites #bookworm",
       "url": "https://www.youtube.com/watch?v=CBiw6Tzwa3E"
     },
     {
-      "title": "[Evol Anna] Romance completo su wattpad #booktube #perte #romance #enemiestolovers #booktok #wattpad #books",
-      "url": "https://www.youtube.com/watch?v=layeAOPcI2s"
-    },
-    {
-      "title": "[Amélie Q.] ALIVE✨️ WATTPAD: AMELIEQBOOKS #booktok #book #libri #storiewattpad #booktube #lovestory #wattpadita",
-      "url": "https://www.youtube.com/watch?v=YQeiQf1KlUw"
+      "title": "[mmarti nao] Beh, che dire… grazie twilight?! #booktok #booktube #perte #booktubetbr #twilight #books #libri",
+      "url": "https://www.youtube.com/watch?v=jKjpGTKTxgk"
     },
     {
       "title": "[Giulia Bifrost] La mia TBR è grande quanto la fossa delle Marianne 🖤 #booktok #libridisturbanti #horror",
@@ -3442,20 +3589,24 @@
       "url": "https://www.youtube.com/watch?v=kzg1ZRuccPY"
     },
     {
-      "title": "[Pop Culture Philosophers] Weekly Comic Book Review 11/25/26",
-      "url": "https://www.youtube.com/watch?v=YKHOS7SpJSQ"
+      "title": "[Elise .L.] &quot;SPERANCE &quot; PROSSIMAMENTE SU WATTPAD  #booktok  #darkromanceitalia #scrittoriemergenti #nuovilibri&quot;",
+      "url": "https://www.youtube.com/watch?v=_Kb2GNAF4WE"
+    },
+    {
+      "title": "[Comic Drops!] She Tried to Save Them…But Made a Fatal Mistake | Feral #28 Review",
+      "url": "https://www.youtube.com/watch?v=QKLbjBEAqD4"
     },
     {
       "title": "[nhgreads] Does Half Price Books Have Good Comics?",
       "url": "https://www.youtube.com/watch?v=HVWMuRAFh7w"
     },
     {
-      "title": "[nhgreads] Are These Comics Worth The Hype?",
-      "url": "https://www.youtube.com/watch?v=E2SSaD2m7kQ"
+      "title": "[Pop Culture Philosophers] Weekly Comic Book Review 11/25/26",
+      "url": "https://www.youtube.com/watch?v=YKHOS7SpJSQ"
     },
     {
-      "title": "[Comic Drops!] She Tried to Save Them…But Made a Fatal Mistake | Feral #28 Review",
-      "url": "https://www.youtube.com/watch?v=QKLbjBEAqD4"
+      "title": "[nhgreads] Are These Comics Worth The Hype?",
+      "url": "https://www.youtube.com/watch?v=E2SSaD2m7kQ"
     },
     {
       "title": "[beluoaverage] New Comic Book Day Haul!",
@@ -3466,8 +3617,8 @@
       "url": "https://www.youtube.com/watch?v=5Alh8zTYONo"
     },
     {
-      "title": "[Deoxy360] Mighty Morphin Power Rangers (2026) #6 REVIEW",
-      "url": "https://www.youtube.com/watch?v=ChfuyRwycdY"
+      "title": "[ItzCardinal] I Got This Flash Comic Haul For $15! ⚡ #dccomics #comicbooks #theflash",
+      "url": "https://www.youtube.com/watch?v=l-fvIDX67T8"
     },
     {
       "title": "[Fumettologica] Uno dei fumetti più sorprendenti dell’anno",
@@ -3478,12 +3629,16 @@
       "url": "https://www.youtube.com/watch?v=Pz2ziY3D2IQ"
     },
     {
-      "title": "[Comics Bazaar] Jim Lee’s First X-Men Comic! Classic X-Men #39!",
-      "url": "https://www.youtube.com/watch?v=u3wAfkxkLog"
+      "title": "[TheComicBookReport] The Flash Omnibus Collection ⚡️ What am I still missing? 😱📚 #flash #dccomics #comics",
+      "url": "https://www.youtube.com/watch?v=YCzRHCKQOyY"
     },
     {
       "title": "[Hana's Romance Journal] [Manga Dub] The Company Card Got New Hires Free Sushi at My Bar! But They Had No Idea... [RomCom]",
       "url": "https://www.youtube.com/watch?v=qclJEyrcevI"
+    },
+    {
+      "title": "[Scalever] Everyone Mocked The &quot;Ugly Orc&quot;... Now They&#39;re REGRETTING | Manga Recap",
+      "url": "https://www.youtube.com/watch?v=9PaoKVxO_fI"
     },
     {
       "title": "[MANGA INFORMATION CHANNEL] ONE PIECE CHAPTER 1200 - REVIEW´S AND NEW SPOILERS - EVIL NIKA?",
@@ -3494,6 +3649,10 @@
       "url": "https://www.youtube.com/watch?v=DrPk4f4_PoI"
     },
     {
+      "title": "[Runa's RomCom Mangas] [Manga Dub] The Recruits Asked About My Diploma. I Asked About Their Job Offers [RomCom]",
+      "url": "https://www.youtube.com/watch?v=XoqCNCECV2Q"
+    },
+    {
       "title": "[Grimsabr] The new Panini Manga haul is insane this month 📦🔥 #mangahaul #paninimanga #books",
       "url": "https://www.youtube.com/watch?v=qoGnFf7JbaE"
     },
@@ -3502,20 +3661,12 @@
       "url": "https://www.youtube.com/watch?v=SEVT33MIzsM"
     },
     {
+      "title": "[Pregianza] FUMETTANZA - ONE PIECE STA SCIMMIANDO e molto altro",
+      "url": "https://www.youtube.com/watch?v=Jd6kSPQUveo"
+    },
+    {
       "title": "[Mas] NEW Frieren Manga Sequel ANNOUCNED 😱 #frierenbeyondjourneysend #frieren",
       "url": "https://www.youtube.com/watch?v=7aTEEURoY5E"
-    },
-    {
-      "title": "[Fanfare Kzoo] New Comics [11/25/2026]",
-      "url": "https://www.youtube.com/watch?v=eU-rYifkkVQ"
-    },
-    {
-      "title": "[Scalever] Everyone Mocked The &quot;Ugly Orc&quot;... Now They&#39;re REGRETTING | Manga Recap",
-      "url": "https://www.youtube.com/watch?v=9PaoKVxO_fI"
-    },
-    {
-      "title": "[Ace Luffy Sabo] nuovi manga",
-      "url": "https://www.youtube.com/watch?v=8OcfJLqWPvs"
     },
     {
       "title": "[Grimsabr] New manga and manhwa drops you can&#39;t miss #manga #mangacollecting #newrelease",
