@@ -1,6 +1,6 @@
 {
   "source": "Radar completo v11.0",
-  "updated_at": "2026-12-04T05:54:40.993145+00:00",
+  "updated_at": "2026-12-04T21:29:01.550785+00:00",
   "rankings": [
     {
       "ean": "9788868364748",
@@ -51,42 +51,10 @@
       "source": "libraccio"
     },
     {
-      "ean": "9788818036763",
-      "title": "Quella mattina di luglio",
-      "author": "",
-      "position": 7,
-      "category": "generale",
-      "source": "libraccio"
-    },
-    {
       "ean": "9788829603442",
       "title": "Il Gruffalò. Un libro da toccare. Con inserti di tattili. Ediz. a colori",
       "author": "",
-      "position": 8,
-      "category": "generale",
-      "source": "libraccio"
-    },
-    {
-      "ean": "9788863114096",
-      "title": "Delitto e castigo. Ediz. integrale",
-      "author": "",
-      "position": 9,
-      "category": "generale",
-      "source": "libraccio"
-    },
-    {
-      "ean": "9788806266851",
-      "title": "La vita s'impara",
-      "author": "",
-      "position": 10,
-      "category": "generale",
-      "source": "libraccio"
-    },
-    {
-      "ean": "9788893097192",
-      "title": "Natale a Hogwarts. Lego Harry Potter. Con mattoncini Lego",
-      "author": "",
-      "position": 11,
+      "position": 7,
       "category": "generale",
       "source": "libraccio"
     },
@@ -94,15 +62,23 @@
       "ean": "9788822756756",
       "title": "La moglie del mercante di stoffe",
       "author": "",
-      "position": 12,
+      "position": 8,
       "category": "generale",
       "source": "libraccio"
     },
     {
-      "ean": "9788858333037",
-      "title": "Il vocabolario della lingua latina. Latino-italiano, italiano-latino-Guida all'uso",
+      "ean": "9788893097192",
+      "title": "Natale a Hogwarts. Lego Harry Potter. Con mattoncini Lego",
       "author": "",
-      "position": 13,
+      "position": 9,
+      "category": "generale",
+      "source": "libraccio"
+    },
+    {
+      "ean": "9788863114096",
+      "title": "Delitto e castigo. Ediz. integrale",
+      "author": "",
+      "position": 10,
       "category": "generale",
       "source": "libraccio"
     },
@@ -110,13 +86,37 @@
       "ean": "9788804753858",
       "title": "Vieni, torniamo a casa",
       "author": "",
-      "position": 14,
+      "position": 11,
+      "category": "generale",
+      "source": "libraccio"
+    },
+    {
+      "ean": "9788858333037",
+      "title": "Il vocabolario della lingua latina. Latino-italiano, italiano-latino-Guida all'uso",
+      "author": "",
+      "position": 12,
       "category": "generale",
       "source": "libraccio"
     },
     {
       "ean": "9788869800825",
       "title": "Il racconto dell'ancella",
+      "author": "",
+      "position": 13,
+      "category": "generale",
+      "source": "libraccio"
+    },
+    {
+      "ean": "9788830465015",
+      "title": "Miss Bee e l'inganno in prima classe",
+      "author": "",
+      "position": 14,
+      "category": "generale",
+      "source": "libraccio"
+    },
+    {
+      "ean": "9788858039243",
+      "title": "Gioca con le fiabe più belle. Ediz. a colori. Con 45 Carte",
       "author": "",
       "position": 15,
       "category": "generale",
@@ -131,24 +131,24 @@
       "source": "libraccio"
     },
     {
-      "ean": "9788858039243",
-      "title": "Gioca con le fiabe più belle. Ediz. a colori. Con 45 Carte",
+      "ean": "9788856672466",
+      "title": "La zuppa di sassi. Ediz. a colori",
       "author": "",
       "position": 17,
       "category": "generale",
       "source": "libraccio"
     },
     {
-      "ean": "9788856672466",
-      "title": "La zuppa di sassi. Ediz. a colori",
+      "ean": "9788854532632",
+      "title": "Yesteryear. Ediz. italiana",
       "author": "",
       "position": 18,
       "category": "generale",
       "source": "libraccio"
     },
     {
-      "ean": "9788830465015",
-      "title": "Miss Bee e l'inganno in prima classe",
+      "ean": "9788863113853",
+      "title": "I fratelli Karamazov. Ediz. integrale",
       "author": "",
       "position": 19,
       "category": "generale",
@@ -179,8 +179,8 @@
       "source": "libraccio"
     },
     {
-      "ean": "9788804186359",
-      "title": "Romanzi sardi",
+      "ean": "9788804185420",
+      "title": "Alla ricerca del tempo perduto. Vol. 1",
       "author": "",
       "position": 3,
       "category": "narrativa",
@@ -347,18 +347,10 @@
       "source": "libraccio"
     },
     {
-      "ean": "9788818036763",
-      "title": "Quella mattina di luglio",
-      "author": "",
-      "position": 24,
-      "category": "narrativa",
-      "source": "libraccio"
-    },
-    {
       "ean": "9788863114096",
       "title": "Delitto e castigo. Ediz. integrale",
       "author": "",
-      "position": 25,
+      "position": 24,
       "category": "narrativa",
       "source": "libraccio"
     },
@@ -366,13 +358,21 @@
       "ean": "9788822756756",
       "title": "La moglie del mercante di stoffe",
       "author": "",
-      "position": 26,
+      "position": 25,
       "category": "narrativa",
       "source": "libraccio"
     },
     {
       "ean": "9788804753858",
       "title": "Vieni, torniamo a casa",
+      "author": "",
+      "position": 26,
+      "category": "narrativa",
+      "source": "libraccio"
+    },
+    {
+      "ean": "9788830465015",
+      "title": "Miss Bee e l'inganno in prima classe",
       "author": "",
       "position": 27,
       "category": "narrativa",
@@ -395,8 +395,8 @@
       "source": "libraccio"
     },
     {
-      "ean": "9788830465015",
-      "title": "Miss Bee e l'inganno in prima classe",
+      "ean": "9788854532632",
+      "title": "Yesteryear. Ediz. italiana",
       "author": "",
       "position": 30,
       "category": "narrativa",
@@ -499,10 +499,18 @@
       "source": "libraccio"
     },
     {
+      "ean": "9781409530046",
+      "title": "Le fiabe dei fratelli Grimm. Ediz. illus...",
+      "author": "",
+      "position": 13,
+      "category": "bambini_ragazzi",
+      "source": "libraccio"
+    },
+    {
       "ean": "9781409542544",
       "title": "Il corpo umano. Ediz. illustrata",
       "author": "",
-      "position": 13,
+      "position": 14,
       "category": "bambini_ragazzi",
       "source": "libraccio"
     },
@@ -510,21 +518,13 @@
       "ean": "9781409560517",
       "title": "Lo spazio. Ediz. illustrata",
       "author": "",
-      "position": 14,
-      "category": "bambini_ragazzi",
-      "source": "libraccio"
-    },
-    {
-      "ean": "9781409578444",
-      "title": "Il corpo umano. Il libro dei perché. Edi...",
-      "author": "",
       "position": 15,
       "category": "bambini_ragazzi",
       "source": "libraccio"
     },
     {
-      "ean": "9781409578796",
-      "title": "Favole di Esopo illustrate. Ediz. illust...",
+      "ean": "9781409561712",
+      "title": "Storie illustrate dai miti greci. Ediz. ...",
       "author": "",
       "position": 16,
       "category": "bambini_ragazzi",
@@ -707,18 +707,10 @@
       "source": "libraccio"
     },
     {
-      "ean": "9788831013826",
-      "title": "Harry Potter. La serie completa. Ediz. C...",
+      "ean": "9788858041994",
+      "title": "Gli adesivi di Lupetto. Arriva il Natale...",
       "author": "",
       "position": 39,
-      "category": "bambini_ragazzi",
-      "source": "libraccio"
-    },
-    {
-      "ean": "9788854041561",
-      "title": "Il mio giardino. Montessori: un mondo di...",
-      "author": "",
-      "position": 40,
       "category": "bambini_ragazzi",
       "source": "libraccio"
     },
@@ -726,13 +718,21 @@
       "ean": "9788858015049",
       "title": "Ti regalo la luna. Ediz. illustrata",
       "author": "",
+      "position": 40,
+      "category": "bambini_ragazzi",
+      "source": "libraccio"
+    },
+    {
+      "ean": "9788854041561",
+      "title": "Il mio giardino. Montessori: un mondo di...",
+      "author": "",
       "position": 41,
       "category": "bambini_ragazzi",
       "source": "libraccio"
     },
     {
-      "ean": "9788858041994",
-      "title": "Gli adesivi di Lupetto. Arriva il Natale...",
+      "ean": "9788831013826",
+      "title": "Harry Potter. La serie completa. Ediz. C...",
       "author": "",
       "position": 42,
       "category": "bambini_ragazzi",
@@ -787,8 +787,8 @@
       "source": "libraccio"
     },
     {
-      "ean": "9788804500025",
-      "title": "I grandi colpi di Diabolik",
+      "ean": "9788804518099",
+      "title": "Dimmi che non vuoi morire",
       "author": "",
       "position": 7,
       "category": "fumetti",
@@ -971,10 +971,18 @@
       "source": "libraccio"
     },
     {
-      "ean": "9788822636775",
-      "title": "Look back",
+      "ean": "9788864201870",
+      "title": "One piece. New edition. Vol. 1",
       "author": "",
       "position": 30,
+      "category": "fumetti",
+      "source": "libraccio"
+    },
+    {
+      "ean": "9791256210848",
+      "title": "La profezia dell'armadillo",
+      "author": "",
+      "position": 31,
       "category": "fumetti",
       "source": "libraccio"
     },
@@ -982,7 +990,7 @@
       "ean": "9788832735512",
       "title": "A Babbo morto. Una storia di Natale",
       "author": "",
-      "position": 31,
+      "position": 32,
       "category": "fumetti",
       "source": "libraccio"
     },
@@ -990,21 +998,13 @@
       "ean": "9788828711551",
       "title": "Proctor Valley Road",
       "author": "",
-      "position": 32,
-      "category": "fumetti",
-      "source": "libraccio"
-    },
-    {
-      "ean": "9788820065966",
-      "title": "Il libraio magico",
-      "author": "",
       "position": 33,
       "category": "fumetti",
       "source": "libraccio"
     },
     {
-      "ean": "9788869139741",
-      "title": "Hellboy presenta: Koshchei all'inferno",
+      "ean": "9788822636775",
+      "title": "Look back",
       "author": "",
       "position": 34,
       "category": "fumetti",
@@ -1043,50 +1043,10 @@
       "source": "libraccio"
     },
     {
-      "ean": "9788817098915",
-      "title": "Un esercito contro il male. La mia verit...",
-      "author": "",
-      "position": 5,
-      "category": "religione",
-      "source": "libraccio"
-    },
-    {
-      "ean": "9788804613657",
-      "title": "Perché avete paura? Una lettura del Vang...",
-      "author": "",
-      "position": 6,
-      "category": "religione",
-      "source": "libraccio"
-    },
-    {
-      "ean": "9788869443121",
-      "title": "Maometto: la sua vita e la sua fede",
-      "author": "",
-      "position": 7,
-      "category": "religione",
-      "source": "libraccio"
-    },
-    {
-      "ean": "9788858128152",
-      "title": "La Chiesa immobile. Francesco e la rivol...",
-      "author": "",
-      "position": 8,
-      "category": "religione",
-      "source": "libraccio"
-    },
-    {
       "ean": "9788801023725",
       "title": "I cinque linguaggi dell'amore. Come dire...",
       "author": "",
-      "position": 9,
-      "category": "religione",
-      "source": "libraccio"
-    },
-    {
-      "ean": "9788801069396",
-      "title": "San Pier Giorgio Frassati. L’uomo delle ...",
-      "author": "",
-      "position": 10,
+      "position": 5,
       "category": "religione",
       "source": "libraccio"
     },
@@ -1094,7 +1054,7 @@
       "ean": "9788804386476",
       "title": "Dio e la nuova fisica",
       "author": "",
-      "position": 11,
+      "position": 6,
       "category": "religione",
       "source": "libraccio"
     },
@@ -1102,7 +1062,7 @@
       "ean": "9788804454311",
       "title": "I grandi miti greci",
       "author": "",
-      "position": 12,
+      "position": 7,
       "category": "religione",
       "source": "libraccio"
     },
@@ -1110,7 +1070,7 @@
       "ean": "9788804486657",
       "title": "Gesù ebreo",
       "author": "",
-      "position": 13,
+      "position": 8,
       "category": "religione",
       "source": "libraccio"
     },
@@ -1118,15 +1078,15 @@
       "ean": "9788804533542",
       "title": "Il gioco delle emozioni. Liberarsi da ra...",
       "author": "",
-      "position": 14,
+      "position": 9,
       "category": "religione",
       "source": "libraccio"
     },
     {
-      "ean": "9788804560012",
-      "title": "Inchiesta su Gesù. Chi era l'uomo che ha...",
+      "ean": "9788804551713",
+      "title": "Storia dell'Inquisizione",
       "author": "",
-      "position": 15,
+      "position": 10,
       "category": "religione",
       "source": "libraccio"
     },
@@ -1134,7 +1094,15 @@
       "ean": "9788804564003",
       "title": "La calma",
       "author": "",
-      "position": 16,
+      "position": 11,
+      "category": "religione",
+      "source": "libraccio"
+    },
+    {
+      "ean": "9788804583035",
+      "title": "Inchiesta sul cristianesimo. Come si cos...",
+      "author": "",
+      "position": 12,
       "category": "religione",
       "source": "libraccio"
     },
@@ -1142,7 +1110,7 @@
       "ean": "9788856692143",
       "title": "Cammina, vivi, amati. Pillole per ripart...",
       "author": "",
-      "position": 17,
+      "position": 13,
       "category": "religione",
       "source": "libraccio"
     },
@@ -1150,7 +1118,7 @@
       "ean": "9788865129562",
       "title": "La luce dell'amore",
       "author": "",
-      "position": 18,
+      "position": 14,
       "category": "religione",
       "source": "libraccio"
     },
@@ -1158,7 +1126,7 @@
       "ean": "9788817184854",
       "title": "Francesco d'Assisi. Una vita inquieta",
       "author": "",
-      "position": 19,
+      "position": 15,
       "category": "religione",
       "source": "libraccio"
     },
@@ -1166,7 +1134,7 @@
       "ean": "9788862623513",
       "title": "Le più belle storie zen. Le 100 storie z...",
       "author": "",
-      "position": 20,
+      "position": 16,
       "category": "religione",
       "source": "libraccio"
     },
@@ -1174,7 +1142,7 @@
       "ean": "9791259753434",
       "title": "12 respiri dell'anima",
       "author": "",
-      "position": 21,
+      "position": 17,
       "category": "religione",
       "source": "libraccio"
     },
@@ -1182,7 +1150,7 @@
       "ean": "9791259624598",
       "title": "Joseph Ratzinger Benedetto XVI. La ragio...",
       "author": "",
-      "position": 22,
+      "position": 18,
       "category": "religione",
       "source": "libraccio"
     },
@@ -1190,7 +1158,7 @@
       "ean": "9788892243552",
       "title": "Il Cristo totale. La vita di Gesù incisa...",
       "author": "",
-      "position": 23,
+      "position": 19,
       "category": "religione",
       "source": "libraccio"
     },
@@ -1198,7 +1166,7 @@
       "ean": "9788868209926",
       "title": "Yogi e santi dell'India",
       "author": "",
-      "position": 24,
+      "position": 20,
       "category": "religione",
       "source": "libraccio"
     },
@@ -1206,7 +1174,7 @@
       "ean": "9788804736721",
       "title": "Francesco il ribelle. Il linguaggio, i g...",
       "author": "",
-      "position": 25,
+      "position": 21,
       "category": "religione",
       "source": "libraccio"
     },
@@ -1214,7 +1182,7 @@
       "ean": "9788823528031",
       "title": "Del buon uso della religione. Una guida ...",
       "author": "",
-      "position": 26,
+      "position": 22,
       "category": "religione",
       "source": "libraccio"
     },
@@ -1222,7 +1190,7 @@
       "ean": "9788858144008",
       "title": "Maometto papa e imperatore",
       "author": "",
-      "position": 27,
+      "position": 23,
       "category": "religione",
       "source": "libraccio"
     },
@@ -1230,7 +1198,7 @@
       "ean": "9788817155632",
       "title": "Io credo, noi crediamo. Una riflessione ...",
       "author": "",
-      "position": 28,
+      "position": 24,
       "category": "religione",
       "source": "libraccio"
     },
@@ -1238,7 +1206,7 @@
       "ean": "9788811817758",
       "title": "Di questi tempi. Un inno alla vita per r...",
       "author": "",
-      "position": 29,
+      "position": 25,
       "category": "religione",
       "source": "libraccio"
     },
@@ -1246,7 +1214,7 @@
       "ean": "9788845298516",
       "title": "La casta dei casti. I preti, il sesso e ...",
       "author": "",
-      "position": 30,
+      "position": 26,
       "category": "religione",
       "source": "libraccio"
     },
@@ -1254,7 +1222,7 @@
       "ean": "9788823524590",
       "title": "Il Ramayana",
       "author": "",
-      "position": 31,
+      "position": 27,
       "category": "religione",
       "source": "libraccio"
     },
@@ -1262,7 +1230,7 @@
       "ean": "9788806248253",
       "title": "Il grande romanzo dei Vangeli",
       "author": "",
-      "position": 32,
+      "position": 28,
       "category": "religione",
       "source": "libraccio"
     },
@@ -1270,7 +1238,7 @@
       "ean": "9788817074247",
       "title": "Tra Cesare e Dio. Come la rivoluzione di...",
       "author": "",
-      "position": 33,
+      "position": 29,
       "category": "religione",
       "source": "libraccio"
     },
@@ -1278,7 +1246,7 @@
       "ean": "9788826610931",
       "title": "Magnifica humanitas. Lettera Enciclica s...",
       "author": "",
-      "position": 34,
+      "position": 30,
       "category": "religione",
       "source": "libraccio"
     },
@@ -1286,15 +1254,7 @@
       "ean": "9788817065894",
       "title": "Inchiesta su Maria. La storia vera della...",
       "author": "",
-      "position": 35,
-      "category": "religione",
-      "source": "libraccio"
-    },
-    {
-      "ean": "9791223800928",
-      "title": "Dio. Può dare senso alla vita un mistero...",
-      "author": "",
-      "position": 36,
+      "position": 31,
       "category": "religione",
       "source": "libraccio"
     },
@@ -1302,7 +1262,7 @@
       "ean": "9788848603836",
       "title": "Gesù di Nazaret",
       "author": "",
-      "position": 37,
+      "position": 32,
       "category": "religione",
       "source": "libraccio"
     },
@@ -1310,7 +1270,15 @@
       "ean": "9788851141356",
       "title": "I giorni del sacro. I riti e le feste de...",
       "author": "",
-      "position": 38,
+      "position": 33,
+      "category": "religione",
+      "source": "libraccio"
+    },
+    {
+      "ean": "9788834432907",
+      "title": "Il piccolo libro delle preghiere. Le più...",
+      "author": "",
+      "position": 34,
       "category": "religione",
       "source": "libraccio"
     },
@@ -1318,7 +1286,7 @@
       "ean": "9788804613657",
       "title": "Perché avete paura? Una lettura del Vang...",
       "author": "",
-      "position": 39,
+      "position": 35,
       "category": "religione",
       "source": "libraccio"
     },
@@ -1326,15 +1294,15 @@
       "ean": "9791223802465",
       "title": "I cardini della vita buona. L'antica art...",
       "author": "",
-      "position": 40,
+      "position": 36,
       "category": "religione",
       "source": "libraccio"
     },
     {
-      "ean": "9788872243046",
-      "title": "Se non credi in Dio, ti do il suo numero...",
+      "ean": "9788892251519",
+      "title": "Solo il vino migliore",
       "author": "",
-      "position": 41,
+      "position": 37,
       "category": "religione",
       "source": "libraccio"
     },
@@ -2517,24 +2485,6 @@
       "source": "sigeric"
     },
     {
-      "title": "TIC TAC- Teatro in scatola in trasferta",
-      "date": null,
-      "url": "https://visitlunigiana.it/events/tic-tac-teatro-in-scatola-in-trasferta/",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "TIC TAC- Opzioni di un Clown",
-      "date": null,
-      "url": "https://visitlunigiana.it/events/tic-tac-opzioni-di-un-clown/",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "Fiera di Sant’Andrea",
-      "date": null,
-      "url": "https://visitlunigiana.it/events/fiera-di-santandrea-pontremoli-2026/",
-      "source": "visitlunigiana"
-    },
-    {
       "title": "Mercatino del Vintage",
       "date": null,
       "url": "https://visitlunigiana.it/events/mercatino-del-vintage/",
@@ -2553,21 +2503,21 @@
       "source": "visitlunigiana"
     },
     {
-      "title": "Mercatino di Natale",
+      "title": "Sapori di Natale 2026",
       "date": null,
-      "url": "https://visitlunigiana.it/events/mercatino-di-natale-fosdinovo-2026/",
+      "url": "https://visitlunigiana.it/events/sapori-di-natale-2026/",
       "source": "visitlunigiana"
     },
     {
-      "title": "Festa di Natale a Tavernelle",
+      "title": "Villaggio di Natale a Mulazzo",
       "date": null,
-      "url": "https://visitlunigiana.it/events/festa-di-natale-a-tavernelle-2026/",
+      "url": "https://visitlunigiana.it/events/villaggio-di-natale-a-mulazzo-2026/",
       "source": "visitlunigiana"
     },
     {
-      "title": "Sfizi e Calici",
+      "title": "Il Fuoco di San Nicolò",
       "date": null,
-      "url": "https://visitlunigiana.it/events/sfizi-e-calici-2026/",
+      "url": "https://visitlunigiana.it/events/il-fuoco-di-san-nicolo-2026/",
       "source": "visitlunigiana"
     },
     {
@@ -2577,189 +2527,33 @@
       "source": "visitlunigiana"
     },
     {
-      "title": "Fiera di Santa Caterina",
-      "date": null,
-      "url": "https://visitlunigiana.it/events/fiera-di-santa-caterina-bagnone-2026/",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "Mercatino dell’Antiquariato di Filetto",
-      "date": null,
-      "url": "https://visitlunigiana.it/events/mercatino-dellantiquariato-di-filetto/",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "8:00 - 13:00Mercatino produttori FivizzanoFivizzano",
-      "date": null,
-      "url": "https://visitlunigiana.it/events/mercatino-produttori-fivizzano/",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "8:00 - 13:00Mercatino produttori di AullaAulla",
-      "date": null,
-      "url": "https://visitlunigiana.it/events/mercatino-produttori-di-aulla/",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "8:30 - 13:30Mercato d’PuntremalPontremoli",
-      "date": null,
-      "url": "https://visitlunigiana.it/events/mercato-dpuntremal/",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "18:00Halloween Village 2026Albiano",
-      "date": null,
-      "url": "https://visitlunigiana.it/events/halloween-village-2026/",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "Tutto il GiornoApertura e visita guidata a Villa Dosi-DelfiniPontremoli",
-      "date": null,
-      "url": "https://visitlunigiana.it/events/apertura-e-visita-guidata-a-villa-dosi-delfini-autunno-2026/",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "9:00Mercatino del VintageAulla",
-      "date": null,
-      "url": "https://visitlunigiana.it/events/mercatino-del-vintage/",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "9:30 - 17:30Apertura Museo Diocesano di PontremoliPontremoli",
-      "date": null,
-      "url": "https://visitlunigiana.it/events/apertura-museo-diocesano-di-pontremoli-autunno-2026/",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "10:00 - 12:00Visita guidata “Pontremoli Barocca”Pontremoli",
-      "date": null,
-      "url": "https://visitlunigiana.it/events/visita-guidata-pontremoli-barocca/",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "10:00 - 18:00Pumpkin Patch 2026Nave di Tresana",
-      "date": null,
-      "url": "https://visitlunigiana.it/events/pumpkin-patch-2026/",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "10:15 - 12:30Apertura Castello di Lusuolo",
-      "date": null,
-      "url": "https://visitlunigiana.it/events/apertura-castello-di-lusuolo-autunno-2026/",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "15:00Halloween al Castello del PiagnaroPontremoli",
-      "date": null,
-      "url": "https://visitlunigiana.it/events/halloween-al-castello-del-piagnaro/",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "17:30La Leggenda del Lupo Mannaro – Speciale HalloweenPontremoli",
-      "date": null,
-      "url": "https://visitlunigiana.it/events/la-leggenda-del-lupo-mannaro-speciale-halloween/",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "18:00Halloween Village 2026Albiano",
-      "date": null,
-      "url": "https://visitlunigiana.it/events/halloween-village-2026/",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "19:00Festa di HalloweenMonzone Alto",
-      "date": null,
-      "url": "https://visitlunigiana.it/events/festa-di-halloween-monzone-2026/",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "Tutto il GiornoApertura e visita guidata a Villa Dosi-Delfini",
-      "date": null,
-      "url": "https://visitlunigiana.it/events/apertura-e-visita-guidata-a-villa-dosi-delfini/",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "8:00 - 12:00Apertura straordinaria Castello di Bastia 2026Bastia",
-      "date": null,
-      "url": "https://visitlunigiana.it/events/apertura-straordinaria-castello-di-bastia-2026/",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "8:00 - 18:00Mercatino dell’AntiquariatoFivizzano",
+      "title": "Mercatino dell’Antiquariato",
       "date": null,
       "url": "https://visitlunigiana.it/events/mercatino-dellantiquariato-fivizzano/",
       "source": "visitlunigiana"
     },
     {
-      "title": "9:00 - 18:00Mercati della Terra di LunigianaPontremoli",
+      "title": "Mercati della Terra di Lunigiana",
       "date": null,
       "url": "https://visitlunigiana.it/events/il-mercato-della-terra/",
       "source": "visitlunigiana"
     },
     {
-      "title": "9:00 - 18:30Mercatino della CreativitàPontremoli",
+      "title": "Mercatino della Creatività",
       "date": null,
       "url": "https://visitlunigiana.it/events/mercatino-della-creativita-2026/",
       "source": "visitlunigiana"
     },
     {
-      "title": "9:30 - 17:30Apertura Museo Diocesano di PontremoliPontremoli",
+      "title": "Apertura Museo Diocesano di Pontremoli",
       "date": null,
       "url": "https://visitlunigiana.it/events/apertura-museo-diocesano-di-pontremoli-autunno-2026/",
       "source": "visitlunigiana"
     },
     {
-      "title": "10:15 - 12:30Apertura Castello di Lusuolo",
+      "title": "Apertura straordinaria Castello di Monti 2026",
       "date": null,
-      "url": "https://visitlunigiana.it/events/apertura-castello-di-lusuolo-autunno-2026/",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "10:30 - 12:00Visita guidata al caseificio del Parmigiano Reggiano",
-      "date": null,
-      "url": "https://visitlunigiana.it/events/visita-guidata-al-caseificio-del-parmigiano-reggiano/",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "11:00 - 19:00Castagnata a PontremoliPontremoli",
-      "date": null,
-      "url": "https://visitlunigiana.it/events/castagnata-a-pontremoli-2026/",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "11:00 - 18:00Festa delle CastagneSassalbo",
-      "date": null,
-      "url": "https://visitlunigiana.it/events/festa-delle-castagne-sassalbo-2026/",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "12:00 - 18:00Castagnata nel BorgoPonticello",
-      "date": null,
-      "url": "https://visitlunigiana.it/events/castagnata-nel-borgo-ponticello-2026/",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "14:00Festa della CastagnaVirgoletta",
-      "date": null,
-      "url": "https://visitlunigiana.it/events/festa-della-castagna-virgoletta-2026/",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "15:00 - 18:00Apertura straordinaria Castello di Monti 2026Monti",
-      "date": null,
-      "url": "https://visitlunigiana.it/events/apertura-straordinaria-castello-di-monti-2026/",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "15:00Alla Scoperta di MulazzoMulazzo",
-      "date": null,
-      "url": "https://visitlunigiana.it/events/alla-scoperta-di-mulazzo-novembre-2026/",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "Nessun evento",
-      "date": null,
-      "url": "",
+      "url": "https://visitlunigiana.it/events/apertura-straordinaria-castello-di-monti-inverno-2026/",
       "source": "visitlunigiana"
     },
     {
@@ -2790,522 +2584,6 @@
       "title": "Nessun evento",
       "date": null,
       "url": "",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "Tutto il GiornoVisita al Castello di Castiglione del TerziereCastiglione del Terziere",
-      "date": null,
-      "url": "https://visitlunigiana.it/events/visita-al-castello-di-castiglione-del-terziere-2026/",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "9:00Mercatino del VintageAulla",
-      "date": null,
-      "url": "https://visitlunigiana.it/events/mercatino-del-vintage/",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "9:30 - 17:30Apertura Museo Diocesano di PontremoliPontremoli",
-      "date": null,
-      "url": "https://visitlunigiana.it/events/apertura-museo-diocesano-di-pontremoli-autunno-2026/",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "10:00 - 12:00Visita guidata “Pontremoli Barocca”Pontremoli",
-      "date": null,
-      "url": "https://visitlunigiana.it/events/visita-guidata-pontremoli-barocca/",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "21:00TIC TAC- Teatro in scatola in trasfertaFivizzano",
-      "date": null,
-      "url": "https://visitlunigiana.it/events/tic-tac-teatro-in-scatola-in-trasferta/",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "Tutto il GiornoApertura e visita guidata a Villa Dosi-Delfini",
-      "date": null,
-      "url": "https://visitlunigiana.it/events/apertura-e-visita-guidata-a-villa-dosi-delfini/",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "8:45Mangialonga delle CastagneFivizzano",
-      "date": null,
-      "url": "https://visitlunigiana.it/events/mangialonga-delle-castagne-2026/",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "9:00Mercatino dell’Antiquariato di FilettoFiletto",
-      "date": null,
-      "url": "https://visitlunigiana.it/events/mercatino-dellantiquariato-di-filetto/",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "9:00 - 19:00Piccolo mercatino dell’artigianato e dei prodotti tipiciFivizzano",
-      "date": null,
-      "url": "https://visitlunigiana.it/events/piccolo-mercatino-dellartigianato-e-dei-prodotti-tipici/",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "9:30 - 17:30Apertura Museo Diocesano di PontremoliPontremoli",
-      "date": null,
-      "url": "https://visitlunigiana.it/events/apertura-museo-diocesano-di-pontremoli-autunno-2026/",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "10:30 - 12:00Visita guidata al caseificio del Parmigiano Reggiano",
-      "date": null,
-      "url": "https://visitlunigiana.it/events/visita-guidata-al-caseificio-del-parmigiano-reggiano/",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "12:00 - 18:00Castagnata nel BorgoPonticello",
-      "date": null,
-      "url": "https://visitlunigiana.it/events/castagnata-nel-borgo-ponticello-2026/",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "Nessun evento",
-      "date": null,
-      "url": "",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "8:00 - 13:00Mercatino produttori FivizzanoFivizzano",
-      "date": null,
-      "url": "https://visitlunigiana.it/events/mercatino-produttori-fivizzano/",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "8:00 - 13:00Mercatino produttori di AullaAulla",
-      "date": null,
-      "url": "https://visitlunigiana.it/events/mercatino-produttori-di-aulla/",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "8:30 - 13:30Mercato d’PuntremalPontremoli",
-      "date": null,
-      "url": "https://visitlunigiana.it/events/mercato-dpuntremal/",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "Nessun evento",
-      "date": null,
-      "url": "",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "Nessun evento",
-      "date": null,
-      "url": "",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "9:00Mercatino del VintageAulla",
-      "date": null,
-      "url": "https://visitlunigiana.it/events/mercatino-del-vintage/",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "9:30 - 17:30Apertura Museo Diocesano di PontremoliPontremoli",
-      "date": null,
-      "url": "https://visitlunigiana.it/events/apertura-museo-diocesano-di-pontremoli-autunno-2026/",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "10:00 - 12:00Visita guidata “Pontremoli Barocca”Pontremoli",
-      "date": null,
-      "url": "https://visitlunigiana.it/events/visita-guidata-pontremoli-barocca/",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "18:00 - 21:00Sfizi e CaliciPodere La Rocca",
-      "date": null,
-      "url": "https://visitlunigiana.it/events/sfizi-e-calici-2026/",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "19:00Note d’AutunnoFivizzano",
-      "date": null,
-      "url": "https://visitlunigiana.it/events/note-dautunno-2026/",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "Tutto il GiornoApertura e visita guidata a Villa Dosi-Delfini",
-      "date": null,
-      "url": "https://visitlunigiana.it/events/apertura-e-visita-guidata-a-villa-dosi-delfini/",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "8:00 - 12:00Apertura straordinaria Castello di Bastia 2026Bastia",
-      "date": null,
-      "url": "https://visitlunigiana.it/events/apertura-straordinaria-castello-di-bastia-2026/",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "8:00Fiera di San MartinoFivizzano",
-      "date": null,
-      "url": "https://visitlunigiana.it/events/fiera-di-san-martino-fivizzano-2026/",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "9:00 - 18:00Mercatino a PontremoliPontremoli",
-      "date": null,
-      "url": "https://visitlunigiana.it/events/mercatino-a-pontremoli/",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "9:30 - 17:30Apertura Museo Diocesano di PontremoliPontremoli",
-      "date": null,
-      "url": "https://visitlunigiana.it/events/apertura-museo-diocesano-di-pontremoli-autunno-2026/",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "10:00 - 17:00Mielerie Aperte 2026Boceda",
-      "date": null,
-      "url": "https://visitlunigiana.it/events/mielerie-aperte-2026/",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "10:30 - 12:00Visita guidata al caseificio del Parmigiano Reggiano",
-      "date": null,
-      "url": "https://visitlunigiana.it/events/visita-guidata-al-caseificio-del-parmigiano-reggiano/",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "14:30 - 18:00Dal Ribollir dei Tini 2026Malgrate",
-      "date": null,
-      "url": "https://visitlunigiana.it/events/dal-ribollir-dei-tini-2026/",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "15:00 - 18:00Apertura straordinaria Castello di Monti 2026Monti",
-      "date": null,
-      "url": "https://visitlunigiana.it/events/apertura-straordinaria-castello-di-monti-2026/",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "Nessun evento",
-      "date": null,
-      "url": "",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "8:00 - 13:00Mercatino produttori FivizzanoFivizzano",
-      "date": null,
-      "url": "https://visitlunigiana.it/events/mercatino-produttori-fivizzano/",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "8:00 - 13:00Mercatino produttori di AullaAulla",
-      "date": null,
-      "url": "https://visitlunigiana.it/events/mercatino-produttori-di-aulla/",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "8:30 - 13:30Mercato d’PuntremalPontremoli",
-      "date": null,
-      "url": "https://visitlunigiana.it/events/mercato-dpuntremal/",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "Nessun evento",
-      "date": null,
-      "url": "",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "Tutto il GiornoFestival del Tartufo 2026Bagnone",
-      "date": null,
-      "url": "https://visitlunigiana.it/events/festival-del-tartufo-2026/",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "Tutto il GiornoVisita al Castello di Castiglione del TerziereCastiglione del Terziere",
-      "date": null,
-      "url": "https://visitlunigiana.it/events/visita-al-castello-di-castiglione-del-terziere-2026/",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "Tutto il GiornoFestival del Tartufo 2026Bagnone",
-      "date": null,
-      "url": "https://visitlunigiana.it/events/festival-del-tartufo-2026/",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "9:00Mercatino del VintageAulla",
-      "date": null,
-      "url": "https://visitlunigiana.it/events/mercatino-del-vintage/",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "9:30 - 17:30Apertura Museo Diocesano di PontremoliPontremoli",
-      "date": null,
-      "url": "https://visitlunigiana.it/events/apertura-museo-diocesano-di-pontremoli-autunno-2026/",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "10:00 - 12:00Visita guidata “Pontremoli Barocca”Pontremoli",
-      "date": null,
-      "url": "https://visitlunigiana.it/events/visita-guidata-pontremoli-barocca/",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "15:00Visita guidata al MulinoTreschietto",
-      "date": null,
-      "url": "https://visitlunigiana.it/events/visita-guidata-al-mulino/",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "16:00Concerto di Santa CeciliaPontremoli",
-      "date": null,
-      "url": "https://visitlunigiana.it/events/concerto-di-santa-cecilia-pontremoli-2026/",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "18:00 - 21:00Sfizi e CaliciPodere La Rocca",
-      "date": null,
-      "url": "https://visitlunigiana.it/events/sfizi-e-calici-2026/",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "21:00Concerto di Musica BaroccaFivizzano",
-      "date": null,
-      "url": "https://visitlunigiana.it/events/concerto-di-musica-barocca-2026/",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "Tutto il GiornoApertura e visita guidata a Villa Dosi-Delfini",
-      "date": null,
-      "url": "https://visitlunigiana.it/events/apertura-e-visita-guidata-a-villa-dosi-delfini/",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "Tutto il GiornoFestival del Tartufo 2026Bagnone",
-      "date": null,
-      "url": "https://visitlunigiana.it/events/festival-del-tartufo-2026/",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "9:30 - 17:30Apertura Museo Diocesano di PontremoliPontremoli",
-      "date": null,
-      "url": "https://visitlunigiana.it/events/apertura-museo-diocesano-di-pontremoli-autunno-2026/",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "10:30 - 12:00Visita guidata al caseificio del Parmigiano Reggiano",
-      "date": null,
-      "url": "https://visitlunigiana.it/events/visita-guidata-al-caseificio-del-parmigiano-reggiano/",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "11:00Visita alla Pieve di Sorano e alla mostra archeologicaFilattiera",
-      "date": null,
-      "url": "https://visitlunigiana.it/events/visita-alla-pieve-di-sorano-e-alla-mostra-archeologica/",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "12:00 - 19:00Aspettando il Natale a EquiEqui Terme",
-      "date": null,
-      "url": "https://visitlunigiana.it/events/aspettando-il-natale-a-equi-2026/",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "14:30 - 18:30La Magica Casa di Babbo NatalePontremoli",
-      "date": null,
-      "url": "https://visitlunigiana.it/events/la-magica-casa-di-babbo-natale-2026/",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "15:00Visita al Museo Etnografico con attività per famiglieVillafranca in Lunigiana",
-      "date": null,
-      "url": "https://visitlunigiana.it/events/visita-al-museo-etnografico-con-attivita-per-famiglie/",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "Nessun evento",
-      "date": null,
-      "url": "",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "8:00 - 13:00Mercatino produttori FivizzanoFivizzano",
-      "date": null,
-      "url": "https://visitlunigiana.it/events/mercatino-produttori-fivizzano/",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "8:00 - 13:00Mercatino produttori di AullaAulla",
-      "date": null,
-      "url": "https://visitlunigiana.it/events/mercatino-produttori-di-aulla/",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "8:30 - 13:30Mercato d’PuntremalPontremoli",
-      "date": null,
-      "url": "https://visitlunigiana.it/events/mercato-dpuntremal/",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "Nessun evento",
-      "date": null,
-      "url": "",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "21:00TIC TAC- Teatro in scatola in trasfertaFivizzano",
-      "date": null,
-      "url": "https://visitlunigiana.it/events/tic-tac-teatro-in-scatola-in-trasferta/",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "21:00TIC TAC- Opzioni di un ClownMonzone",
-      "date": null,
-      "url": "https://visitlunigiana.it/events/tic-tac-opzioni-di-un-clown/",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "8:00 - 19:00Fiera di Sant’AndreaPontremoli",
-      "date": null,
-      "url": "https://visitlunigiana.it/events/fiera-di-santandrea-pontremoli-2026/",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "9:00Mercatino del VintageAulla",
-      "date": null,
-      "url": "https://visitlunigiana.it/events/mercatino-del-vintage/",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "9:30 - 17:30Apertura Museo Diocesano di PontremoliPontremoli",
-      "date": null,
-      "url": "https://visitlunigiana.it/events/apertura-museo-diocesano-di-pontremoli-autunno-2026/",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "10:00 - 12:00Visita guidata “Pontremoli Barocca”Pontremoli",
-      "date": null,
-      "url": "https://visitlunigiana.it/events/visita-guidata-pontremoli-barocca/",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "10:00 - 18:00Mercatino di NataleFosdinovo",
-      "date": null,
-      "url": "https://visitlunigiana.it/events/mercatino-di-natale-fosdinovo-2026/",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "14:30 - 19:00Festa di Natale a TavernelleTavernelle",
-      "date": null,
-      "url": "https://visitlunigiana.it/events/festa-di-natale-a-tavernelle-2026/",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "18:00 - 21:00Sfizi e CaliciPodere La Rocca",
-      "date": null,
-      "url": "https://visitlunigiana.it/events/sfizi-e-calici-2026/",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "Tutto il GiornoApertura e visita guidata a Villa Dosi-Delfini",
-      "date": null,
-      "url": "https://visitlunigiana.it/events/apertura-e-visita-guidata-a-villa-dosi-delfini/",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "8:00 - 19:00Fiera di Santa CaterinaBagnone",
-      "date": null,
-      "url": "https://visitlunigiana.it/events/fiera-di-santa-caterina-bagnone-2026/",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "9:00Mercatino dell’Antiquariato di FilettoFiletto",
-      "date": null,
-      "url": "https://visitlunigiana.it/events/mercatino-dellantiquariato-di-filetto/",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "9:00 - 19:00Accendiamo il Natale… 2026Aulla",
-      "date": null,
-      "url": "https://visitlunigiana.it/events/accendiamo-il-natale-2026/",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "9:30 - 17:30Apertura Museo Diocesano di PontremoliPontremoli",
-      "date": null,
-      "url": "https://visitlunigiana.it/events/apertura-museo-diocesano-di-pontremoli-autunno-2026/",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "10:00Tartufo Walking 2026Bagnone",
-      "date": null,
-      "url": "https://visitlunigiana.it/events/tartufo-trail-2026/",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "10:00 - 18:00Mercatino di NataleFosdinovo",
-      "date": null,
-      "url": "https://visitlunigiana.it/events/mercatino-di-natale-fosdinovo-2026/",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "10:30 - 12:00Visita guidata al caseificio del Parmigiano Reggiano",
-      "date": null,
-      "url": "https://visitlunigiana.it/events/visita-guidata-al-caseificio-del-parmigiano-reggiano/",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "11:00Apertura straordinaria Fortezza della BrunellaAulla",
-      "date": null,
-      "url": "https://visitlunigiana.it/events/apertura-straordinaria-fortezza-della-brunella/",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "12:00 - 19:00Aspettando il Natale a EquiEqui Terme",
-      "date": null,
-      "url": "https://visitlunigiana.it/events/aspettando-il-natale-a-equi-2026/",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "13:00Il Gran Bollito al Podere La RoccaPodere La Rocca",
-      "date": null,
-      "url": "https://visitlunigiana.it/events/il-gran-bollito-al-podere-la-rocca/",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "14:30 - 18:30La Magica Casa di Babbo NatalePontremoli",
-      "date": null,
-      "url": "https://visitlunigiana.it/events/la-magica-casa-di-babbo-natale-2026/",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "14:30 - 19:00Festa di Natale a TavernelleTavernelle",
-      "date": null,
-      "url": "https://visitlunigiana.it/events/festa-di-natale-a-tavernelle-2026/",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "Nessun evento",
-      "date": null,
-      "url": "",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "8:00 - 13:00Mercatino produttori FivizzanoFivizzano",
-      "date": null,
-      "url": "https://visitlunigiana.it/events/mercatino-produttori-fivizzano/",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "8:00 - 13:00Mercatino produttori di AullaAulla",
-      "date": null,
-      "url": "https://visitlunigiana.it/events/mercatino-produttori-di-aulla/",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "8:30 - 13:30Mercato d’PuntremalPontremoli",
-      "date": null,
-      "url": "https://visitlunigiana.it/events/mercato-dpuntremal/",
       "source": "visitlunigiana"
     },
     {
@@ -3336,6 +2614,12 @@
       "title": "14:00 - 19:00Villaggio di Natale a MulazzoArpiola",
       "date": null,
       "url": "https://visitlunigiana.it/events/villaggio-di-natale-a-mulazzo-2026/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "20:00Il Fuoco di San NicolòVillafranca in Lunigiana",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/il-fuoco-di-san-nicolo-2026/",
       "source": "visitlunigiana"
     },
     {
@@ -3396,6 +2680,750 @@
       "title": "14:30 - 18:30La Magica Casa di Babbo NatalePontremoli",
       "date": null,
       "url": "https://visitlunigiana.it/events/la-magica-casa-di-babbo-natale-2026/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "10:00 - 20:00Sapori di Natale 2026Fivizzano",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/sapori-di-natale-2026/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "14:00 - 19:00Villaggio di Natale a MulazzoArpiola",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/villaggio-di-natale-a-mulazzo-2026/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "8:00 - 13:00Mercatino produttori FivizzanoFivizzano",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/mercatino-produttori-fivizzano/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "Tutto il GiornoApertura straordinaria e visita guidata a Villa Dosi-DelfiniPontremoli",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/apertura-straordinaria-e-visita-guidata-a-villa-dosi-delfini/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "8:00I Presepi di FolegnanoFolegnano",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/i-presepi-di-folegnano-2026/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "9:30 - 17:30Apertura straordinaria Museo Diocesano di PontremoliPontremoli",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/apertura-straordinaria-museo-diocesano-di-pontremoli-2026/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "14:00 - 19:00Villaggio di Natale a MulazzoArpiola",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/villaggio-di-natale-a-mulazzo-2026/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "14:30 - 18:30La Magica Casa di Babbo NatalePontremoli",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/la-magica-casa-di-babbo-natale-2026/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "15:00Inaugurazione nuova sala espositiva Presepe di PalleronePallerone",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/inaugurazione-nuova-sala-espositiva-presepe-di-pallerone/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "16:30Accensione dell’albero di NataleTerrarossa",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/accensione-albero-di-natale-terrarossa-2026/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "8:00 - 13:00Mercatino produttori di AullaAulla",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/mercatino-produttori-di-aulla/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "8:00I Presepi di FolegnanoFolegnano",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/i-presepi-di-folegnano-2026/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "8:30 - 13:30Mercato d’PuntremalPontremoli",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/mercato-dpuntremal/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "14:00 - 19:00Presepe artistico e meccanico di PalleronePallerone",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/presepe-artistico-e-meccanico-di-pallerone-2026/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "8:00I Presepi di FolegnanoFolegnano",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/i-presepi-di-folegnano-2026/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "14:00 - 19:00Presepe artistico e meccanico di PalleronePallerone",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/presepe-artistico-e-meccanico-di-pallerone-2026/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "8:00I Presepi di FolegnanoFolegnano",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/i-presepi-di-folegnano-2026/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "14:00 - 19:00Presepe artistico e meccanico di PalleronePallerone",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/presepe-artistico-e-meccanico-di-pallerone-2026/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "8:00I Presepi di FolegnanoFolegnano",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/i-presepi-di-folegnano-2026/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "9:00Mercatino del VintageAulla",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/mercatino-del-vintage/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "9:00 - 19:00Presepe artistico e meccanico di PalleronePallerone",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/presepe-meccanico-pallerone-weekend-2026/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "9:30 - 17:30Apertura Museo Diocesano di PontremoliPontremoli",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/apertura-museo-diocesano-di-pontremoli-autunno-2026/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "10:00 - 12:00Visita guidata “Pontremoli Barocca”Pontremoli",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/visita-guidata-pontremoli-barocca/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "14:00 - 19:00Villaggio di Natale a MulazzoArpiola",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/villaggio-di-natale-a-mulazzo-2026/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "20:30Concerto di NataleAulla",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/concerto-di-natale-aulla-2026/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "Tutto il GiornoApertura e visita guidata a Villa Dosi-Delfini",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/apertura-e-visita-guidata-a-villa-dosi-delfini/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "8:00I Presepi di FolegnanoFolegnano",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/i-presepi-di-folegnano-2026/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "9:00Mercatino dell’Antiquariato di FilettoFiletto",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/mercatino-dellantiquariato-di-filetto/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "9:00 - 19:00Presepe artistico e meccanico di PalleronePallerone",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/presepe-meccanico-pallerone-weekend-2026/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "9:30 - 17:30Apertura Museo Diocesano di PontremoliPontremoli",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/apertura-museo-diocesano-di-pontremoli-autunno-2026/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "10:00C’era una volta Santa LuciaSoliera Apuana",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/cera-una-volta-santa-lucia/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "10:00Aspettando il NataleLicciana Nardi",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/aspettando-il-natale-licciana-2026/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "10:00 - 20:00Il Paese dei 300 PresepiRegnano",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/il-paese-dei-300-presepi-2026/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "10:00Natale in PiazzaVillafranca in Lunigiana",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/natale-in-piazza-villafranca-2026/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "10:30 - 12:00Visita guidata al caseificio del Parmigiano Reggiano",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/visita-guidata-al-caseificio-del-parmigiano-reggiano/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "10:30 - 18:00Mercatino di NataleCaprio",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/mercatino-di-natale-caprio-2026/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "14:00 - 19:00Villaggio di Natale a MulazzoArpiola",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/villaggio-di-natale-a-mulazzo-2026/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "14:30 - 18:30La Magica Casa di Babbo NatalePontremoli",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/la-magica-casa-di-babbo-natale-2026/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "8:00I Presepi di FolegnanoFolegnano",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/i-presepi-di-folegnano-2026/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "14:00 - 19:00Presepe artistico e meccanico di PalleronePallerone",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/presepe-artistico-e-meccanico-di-pallerone-2026/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "8:00 - 13:00Mercatino produttori FivizzanoFivizzano",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/mercatino-produttori-fivizzano/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "8:00I Presepi di FolegnanoFolegnano",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/i-presepi-di-folegnano-2026/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "14:00 - 19:00Presepe artistico e meccanico di PalleronePallerone",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/presepe-artistico-e-meccanico-di-pallerone-2026/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "8:00 - 13:00Mercatino produttori di AullaAulla",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/mercatino-produttori-di-aulla/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "8:00I Presepi di FolegnanoFolegnano",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/i-presepi-di-folegnano-2026/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "8:30 - 13:30Mercato d’PuntremalPontremoli",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/mercato-dpuntremal/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "14:00 - 19:00Presepe artistico e meccanico di PalleronePallerone",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/presepe-artistico-e-meccanico-di-pallerone-2026/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "8:00I Presepi di FolegnanoFolegnano",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/i-presepi-di-folegnano-2026/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "14:00 - 19:00Presepe artistico e meccanico di PalleronePallerone",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/presepe-artistico-e-meccanico-di-pallerone-2026/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "8:00I Presepi di FolegnanoFolegnano",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/i-presepi-di-folegnano-2026/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "14:00 - 19:00Presepe artistico e meccanico di PalleronePallerone",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/presepe-artistico-e-meccanico-di-pallerone-2026/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "8:00I Presepi di FolegnanoFolegnano",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/i-presepi-di-folegnano-2026/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "9:00Mercatino del VintageAulla",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/mercatino-del-vintage/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "9:00 - 19:00Presepe artistico e meccanico di PalleronePallerone",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/presepe-meccanico-pallerone-weekend-2026/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "9:30 - 17:30Apertura Museo Diocesano di PontremoliPontremoli",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/apertura-museo-diocesano-di-pontremoli-autunno-2026/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "10:00 - 12:00Visita guidata “Pontremoli Barocca”Pontremoli",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/visita-guidata-pontremoli-barocca/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "14:00 - 19:00Villaggio di Natale a MulazzoArpiola",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/villaggio-di-natale-a-mulazzo-2026/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "14:30 - 18:30La Magica Casa di Babbo NatalePontremoli",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/la-magica-casa-di-babbo-natale-2026/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "14:30Presepe vivente di Villecchia 2026Villecchia",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/presepe-vivente-di-villecchia-2026/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "21:00TIC TAC- Teatro in scatola in trasfertaFivizzano",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/tic-tac-teatro-in-scatola-in-trasferta/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "Tutto il GiornoApertura e visita guidata a Villa Dosi-Delfini",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/apertura-e-visita-guidata-a-villa-dosi-delfini/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "8:00I Presepi di FolegnanoFolegnano",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/i-presepi-di-folegnano-2026/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "9:00 - 18:00Mercatino a PontremoliPontremoli",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/mercatino-a-pontremoli/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "9:00 - 19:00Presepe artistico e meccanico di PalleronePallerone",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/presepe-meccanico-pallerone-weekend-2026/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "9:30 - 17:30Apertura Museo Diocesano di PontremoliPontremoli",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/apertura-museo-diocesano-di-pontremoli-autunno-2026/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "10:30 - 12:00Visita guidata al caseificio del Parmigiano Reggiano",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/visita-guidata-al-caseificio-del-parmigiano-reggiano/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "14:00 - 19:00Villaggio di Natale a MulazzoArpiola",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/villaggio-di-natale-a-mulazzo-2026/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "14:30 - 18:30La Magica Casa di Babbo NatalePontremoli",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/la-magica-casa-di-babbo-natale-2026/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "14:30Presepe vivente di Villecchia 2026Villecchia",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/presepe-vivente-di-villecchia-2026/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "8:00I Presepi di FolegnanoFolegnano",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/i-presepi-di-folegnano-2026/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "14:00 - 19:00Presepe artistico e meccanico di PalleronePallerone",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/presepe-artistico-e-meccanico-di-pallerone-2026/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "8:00 - 13:00Mercatino produttori FivizzanoFivizzano",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/mercatino-produttori-fivizzano/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "8:00I Presepi di FolegnanoFolegnano",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/i-presepi-di-folegnano-2026/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "14:00 - 19:00Presepe artistico e meccanico di PalleronePallerone",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/presepe-artistico-e-meccanico-di-pallerone-2026/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "8:00 - 13:00Mercatino produttori di AullaAulla",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/mercatino-produttori-di-aulla/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "8:00I Presepi di FolegnanoFolegnano",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/i-presepi-di-folegnano-2026/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "8:30 - 13:30Mercato d’PuntremalPontremoli",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/mercato-dpuntremal/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "14:00 - 19:00Villaggio di Natale a MulazzoArpiola",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/villaggio-di-natale-a-mulazzo-2026/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "14:00 - 19:00Presepe artistico e meccanico di PalleronePallerone",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/presepe-artistico-e-meccanico-di-pallerone-2026/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "8:00I Presepi di FolegnanoFolegnano",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/i-presepi-di-folegnano-2026/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "14:00 - 19:00Presepe artistico e meccanico di PalleronePallerone",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/presepe-artistico-e-meccanico-di-pallerone-2026/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "8:00I Presepi di FolegnanoFolegnano",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/i-presepi-di-folegnano-2026/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "14:00 - 19:00Presepe artistico e meccanico di PalleronePallerone",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/presepe-artistico-e-meccanico-di-pallerone-2026/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "20:30 - 23:30Presepe Vivente di Equi Terme 2026Equi Terme",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/presepe-vivente-di-equi-terme-2026/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "8:00I Presepi di FolegnanoFolegnano",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/i-presepi-di-folegnano-2026/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "9:00Mercatino del VintageAulla",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/mercatino-del-vintage/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "9:00 - 19:00Presepe artistico e meccanico di PalleronePallerone",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/presepe-meccanico-pallerone-weekend-2026/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "10:00 - 12:00Visita guidata “Pontremoli Barocca”Pontremoli",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/visita-guidata-pontremoli-barocca/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "14:00 - 19:00Villaggio di Natale a MulazzoArpiola",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/villaggio-di-natale-a-mulazzo-2026/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "14:30 - 17:30Apertura straordinaria Museo Diocesano di PontremoliPontremoli",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/apertura-straordinaria-museo-diocesano-di-pontremoli-2026/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "18:00 - 21:00Presepe Vivente di Equi Terme 2026Equi Terme",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/presepe-vivente-di-equi-terme-2026/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "Tutto il GiornoApertura e visita guidata a Villa Dosi-Delfini",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/apertura-e-visita-guidata-a-villa-dosi-delfini/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "8:00I Presepi di FolegnanoFolegnano",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/i-presepi-di-folegnano-2026/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "9:00Mercatino dell’Antiquariato di FilettoFiletto",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/mercatino-dellantiquariato-di-filetto/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "9:00 - 19:00Presepe artistico e meccanico di PalleronePallerone",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/presepe-meccanico-pallerone-weekend-2026/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "9:30 - 17:30Apertura straordinaria Museo Diocesano di PontremoliPontremoli",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/apertura-straordinaria-museo-diocesano-di-pontremoli-2026/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "10:30 - 12:00Visita guidata al caseificio del Parmigiano Reggiano",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/visita-guidata-al-caseificio-del-parmigiano-reggiano/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "14:00 - 19:00Villaggio di Natale a MulazzoArpiola",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/villaggio-di-natale-a-mulazzo-2026/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "18:00 - 21:00Presepe Vivente di Equi Terme 2026Equi Terme",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/presepe-vivente-di-equi-terme-2026/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "8:00I Presepi di FolegnanoFolegnano",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/i-presepi-di-folegnano-2026/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "14:00 - 19:00Villaggio di Natale a MulazzoArpiola",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/villaggio-di-natale-a-mulazzo-2026/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "14:00 - 19:00Presepe artistico e meccanico di PalleronePallerone",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/presepe-artistico-e-meccanico-di-pallerone-2026/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "8:00 - 13:00Mercatino produttori FivizzanoFivizzano",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/mercatino-produttori-fivizzano/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "8:00I Presepi di FolegnanoFolegnano",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/i-presepi-di-folegnano-2026/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "14:00 - 19:00Villaggio di Natale a MulazzoArpiola",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/villaggio-di-natale-a-mulazzo-2026/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "14:00 - 19:00Presepe artistico e meccanico di PalleronePallerone",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/presepe-artistico-e-meccanico-di-pallerone-2026/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "8:00 - 13:00Mercatino produttori di AullaAulla",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/mercatino-produttori-di-aulla/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "8:00I Presepi di FolegnanoFolegnano",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/i-presepi-di-folegnano-2026/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "8:30 - 13:30Mercato d’PuntremalPontremoli",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/mercato-dpuntremal/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "14:00 - 19:00Villaggio di Natale a MulazzoArpiola",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/villaggio-di-natale-a-mulazzo-2026/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "14:00 - 19:00Presepe artistico e meccanico di PalleronePallerone",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/presepe-artistico-e-meccanico-di-pallerone-2026/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "Tutto il GiornoApertura straordinaria e visita guidata a Villa Dosi-DelfiniPontremoli",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/apertura-straordinaria-e-visita-guidata-a-villa-dosi-delfini/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "8:00I Presepi di FolegnanoFolegnano",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/i-presepi-di-folegnano-2026/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "14:00 - 19:00Villaggio di Natale a MulazzoArpiola",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/villaggio-di-natale-a-mulazzo-2026/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "14:00 - 19:00Presepe artistico e meccanico di PalleronePallerone",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/presepe-artistico-e-meccanico-di-pallerone-2026/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "8:00I Presepi di FolegnanoFolegnano",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/i-presepi-di-folegnano-2026/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "14:00 - 19:00Villaggio di Natale a MulazzoArpiola",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/villaggio-di-natale-a-mulazzo-2026/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "14:00 - 19:00Presepe artistico e meccanico di PalleronePallerone",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/presepe-artistico-e-meccanico-di-pallerone-2026/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "8:00I Presepi di FolegnanoFolegnano",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/i-presepi-di-folegnano-2026/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "9:00 - 19:00Presepe artistico e meccanico di PalleronePallerone",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/presepe-meccanico-pallerone-weekend-2026/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "14:00 - 19:00Villaggio di Natale a MulazzoArpiola",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/villaggio-di-natale-a-mulazzo-2026/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "8:00I Presepi di FolegnanoFolegnano",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/i-presepi-di-folegnano-2026/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "9:00 - 19:00Presepe artistico e meccanico di PalleronePallerone",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/presepe-meccanico-pallerone-weekend-2026/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "14:00 - 19:00Villaggio di Natale a MulazzoArpiola",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/villaggio-di-natale-a-mulazzo-2026/",
       "source": "visitlunigiana"
     },
     {
@@ -3695,69 +3723,44 @@
   ],
   "manga_trends": [
     {
-      "title": "Maid cafe, Akihabara cambia volto: addio alle ragazze che fermano i passanti in strada?",
+      "title": "Hollow Knight: Silksong, Sea of Sorrow ha una data d'uscita: arriva l'11 dicembre",
       "source": "animeclick",
-      "url": "https://www.animeclick.it/news/112412-maid-cafe-akihabara-cambia-volto-addio-alle-ragazze-che-fermano-i-passanti-in-strada"
+      "url": "https://www.animeclick.it/news/112415-hollow-knight-silksong-sea-of-sorrow-ha-una-data-duscita-arriva-l11-dicembre"
     },
     {
-      "title": "Tamagotchi compie 30 anni: da uovo digitale del 1996 a fenomeno da oltre 100 milioni di pezzi",
+      "title": "Anime Preview: trailer per One-Punch Man, Dengeki Daisy e molto altro",
       "source": "animeclick",
-      "url": "https://www.animeclick.it/news/112374-tamagotchi-compie-30-anni-da-uovo-digitale-del-1996-a-fenomeno-da-oltre-100-milioni-di-pezzi"
+      "url": "https://www.animeclick.it/news/112463-anime-preview-trailer-per-one-punch-man-dengeki-daisy-e-molto-altro"
     },
     {
-      "title": "MARRIAGETOXIN: rivelata la data di debutto e altre novità sulla seconda stagione",
+      "title": "Anime Factory: le novità home video di dicembre 2026",
       "source": "animeclick",
-      "url": "https://www.animeclick.it/news/112462-marriagetoxin-rivelata-la-data-di-debutto-e-altre-novita-sulla-seconda-stagione"
+      "url": "https://www.animeclick.it/news/112479-anime-factory-le-novita-home-video-di-dicembre-2026"
     },
     {
-      "title": "A Pen, Handcuffs, and a Common-Law Marriage: nuovo trailer per l'anime in arrivo",
+      "title": "Eventi e fiere di dicembre 2026",
       "source": "animeclick",
-      "url": "https://www.animeclick.it/news/112377-a-pen-handcuffs-and-a-common-law-marriage-nuovo-trailer-per-l-anime-in-arrivo"
+      "url": "https://www.animeclick.it/news/112445-eventi-e-fiere-di-dicembre-2026"
     },
     {
-      "title": "Orbitals: il creative director svela i 5 anime che hanno ispirato il gioco",
+      "title": "Amv: la compilation a tutta musica di novembre 2026",
       "source": "animeclick",
-      "url": "https://www.animeclick.it/news/112351-orbitals-il-creative-director-svela-i-5-anime-che-hanno-ispirato-il-gioco"
+      "url": "https://www.animeclick.it/news/112327-amv-la-compilation-a-tutta-musica-di-novembre-2026"
     },
     {
-      "title": "Kono Light Novel ga Sugoi! 2027: ecco le migliori novel dell'anno",
+      "title": "COMICON Napoli 2027: Kamome Shirahama ospite di Planet Manga",
       "source": "animeclick",
-      "url": "https://www.animeclick.it/news/112453-kono-light-novel-ga-sugoi-2027-ecco-le-migliori-novel-dell-anno"
+      "url": "https://www.animeclick.it/news/112466-comicon-napoli-2027-kamome-shirahama-ospite-di-planet-manga"
     },
     {
-      "title": "Evangelion da McDonald's: pollo, patatine e Coca-Cola si trasformano in mecha, ma solo in Cina",
+      "title": "COMICON Napoli 2027: Junji Ito ospite di J-POP Manga",
       "source": "animeclick",
-      "url": "https://www.animeclick.it/news/112431-evangelion-da-mcdonalds-pollo-patatine-e-coca-cola-si-trasformano-in-mecha-ma-solo-in-cina"
+      "url": "https://www.animeclick.it/news/112457-comicon-napoli-2027-junji-ito-ospite-di-j-pop-manga"
     },
     {
-      "title": "Daisy’s Life: rilasciata una clip del nuovo film di Masaaki Yuasa",
+      "title": "The Cat and the Dragon: svelato il primo teaser della seconda stagione dell'anime",
       "source": "animeclick",
-      "url": "https://www.animeclick.it/news/112406-daisy%25e2%2580%2599s-life-rilasciata-una-clip-del-nuovo-film-di-masaaki-yuasa"
-    },
-    {
-      "title": "Evangelion, i quattro film Rebuild su Netflix dal 18 dicembre: tutta la saga è in streaming",
-      "source": "animeclick",
-      "url": "https://www.animeclick.it/news/112455-evangelion-i-quattro-film-rebuild-su-netflix-dal-18-dicembre-tutta-la-saga-e-in-streaming"
-    },
-    {
-      "title": "Milan Games Week & Cartoomics 2026: iniziative degli editori",
-      "source": "animeclick",
-      "url": "https://www.animeclick.it/news/112402-milan-games-week-cartoomics-2026-iniziative-degli-editori"
-    },
-    {
-      "title": "Frieren - Oltre la fine del viaggio: in arrivo lo spin-off manga",
-      "source": "animeclick",
-      "url": "https://www.animeclick.it/news/112396-frieren"
-    },
-    {
-      "title": "Digimon Alysion: il gioco di carte digitale ufficiale è finalmente disponibile",
-      "source": "animeclick",
-      "url": "https://www.animeclick.it/news/112403-digimon-alysion-il-gioco-di-carte-digitale-ufficiale-e-finalmente-disponibile"
-    },
-    {
-      "title": "Frieren - Oltre la fine del viaggio: il manga riprenderà nel 2027",
-      "source": "animeclick",
-      "url": "https://www.animeclick.it/news/112474-frieren-oltre-la-fine-del-viaggio-il-manga-riprendera-nel-2027"
+      "url": "https://www.animeclick.it/news/112429-the-cat-and-the-dragon-svelato-il-primo-teaser-della-seconda-stagione-dell-anime"
     },
     {
       "title": "Non solo anime: live action di Metal Slug, teaser di Shrek 5 e altro",
@@ -3765,19 +3768,9 @@
       "url": "https://www.animeclick.it/news/112413-non-solo-anime-live-action-di-metal-slug-teaser-di-shrek-5-e-altro"
     },
     {
-      "title": "Free Fire Daybreak: rilasciato un secondo video e confermata la data di uscita per l'anime",
+      "title": "Fable avrà 150.000 linee di dialogo e 100 doppiatori, racconta il CEO di Playground",
       "source": "animeclick",
-      "url": "https://www.animeclick.it/news/112448-free-fire-daybreak-rilasciato-un-secondo-video-e-confermata-la-data-di-uscita-per-lanime"
-    },
-    {
-      "title": "Blue Lock: trailer per il film, in arrivo nelle sale italiane a gennaio",
-      "source": "animeclick",
-      "url": "https://www.animeclick.it/news/112470-blue-lock-trailer-per-il-film-in-arrivo-nelle-sale-italiane-a-gennaio"
-    },
-    {
-      "title": "GTA 6: la colonna sonora conquista la Billboard 200, è la prima volta per un videogioco",
-      "source": "animeclick",
-      "url": "https://www.animeclick.it/news/112452-gta-6-la-colonna-sonora-conquista-la-billboard-200-e-la-prima-volta-per-un-videogioco"
+      "url": "https://www.animeclick.it/news/112408-fable-avra-150000-linee-di-dialogo-e-100-doppiatori-racconta-il-ceo-di-playground"
     },
     {
       "title": "Anime Preview: annunci per Killer Shark in Another World e altro ancora",
@@ -3785,49 +3778,44 @@
       "url": "https://www.animeclick.it/news/112410-anime-preview-annunci-per-killer-shark-in-another-world-e-altro-ancora"
     },
     {
-      "title": "Lucca Comics & Games 2026: Yoko Kanno, press café e panel",
-      "source": "animeclick",
-      "url": "https://www.animeclick.it/news/112309-lucca-comics-games-2026-yoko-kanno-press-cafe-e-panel"
-    },
-    {
-      "title": "Addio a Nami Akimoto: ci lascia a 58 anni l'autrice di Miracle Girls",
-      "source": "animeclick",
-      "url": "https://www.animeclick.it/news/112464-addio-a-nami-akimoto-ci-lascia-a-58-anni-lautrice-di-miracle-girls"
-    },
-    {
       "title": "Sensei Manga apre la propria piattaforma per i Manga digitali",
       "source": "animeclick",
       "url": "https://www.animeclick.it/news/112399-sensei-manga-apre-la-propria-piattaforma-per-i-manga-digitali"
     },
     {
-      "title": "Professor Layton: preordini aperti e trailer italiano per il nuovo capitolo",
+      "title": "Frieren - Oltre la fine del viaggio: in arrivo lo spin-off manga",
       "source": "animeclick",
-      "url": "https://www.animeclick.it/news/112371-professor-layton-preordini-aperti-e-trailer-italiano-per-il-nuovo-capitolo"
+      "url": "https://www.animeclick.it/news/112396-frieren"
     },
     {
-      "title": "Lucca Comics & Games 2026: tutti gli incontri con lo staff di Madoka Magica- Il risveglio di Walpurgis",
+      "title": "Gli occhi di Nerona Imu su Tokyo: One Piece illumina la Tokyo Tower per l'uscita del volume 116",
       "source": "animeclick",
-      "url": "https://www.animeclick.it/news/112253-lucca-comics-games-2026-tutti-gli-incontri-con-lo-staff-di-madoka-magica-il-risveglio-di-walpurgis"
+      "url": "https://www.animeclick.it/news/112483-gli-occhi-di-nerona-imu-su-tokyo-one-piece-illumina-la-tokyo-tower-per-luscita-del-volume-116"
     },
     {
-      "title": "Box Office Giappone: Godzilla Minus Zero senza rivali, secondo posto per il nuovo film di Ufotable",
+      "title": "Magic Press: le uscite di dicembre 2026",
       "source": "animeclick",
-      "url": "https://www.animeclick.it/news/112391-box-office-giappone-godzilla-minus-zero-senza-rivali-secondo-posto-per-il-nuovo-film-di-ufotable"
+      "url": "https://www.animeclick.it/news/112476-magic-press-le-uscite-di-dicembre-2026"
     },
     {
-      "title": "Fool Night: informazioni sul doppiaggio di Netflix",
+      "title": "Anime Preview: annunci e novità per SHIBOYUGI, Classroom of the Elite 5 e molto altro",
       "source": "animeclick",
-      "url": "https://www.animeclick.it/news/112404-fool-night-informazioni-sul-doppiaggio-di-netflix"
+      "url": "https://www.animeclick.it/news/112395-anime-preview-annunci-e-novita-per-shiboyugi-classroom-of-the-elite-5-e-molto-altro"
     },
     {
-      "title": "Anime Preview: nuovo anime per Umineko - When They Cry, il ritorno di Precure e molto altro",
+      "title": "Frieren - Oltre la fine del viaggio: il manga riprenderà nel 2027",
       "source": "animeclick",
-      "url": "https://www.animeclick.it/news/112440-anime-preview-nuovo-anime-per-umineko-when-they-cry-il-ritorno-di-precure-e-molto-altro"
+      "url": "https://www.animeclick.it/news/112474-frieren-oltre-la-fine-del-viaggio-il-manga-riprendera-nel-2027"
     },
     {
-      "title": "Medaka Kuroiwa: trailer e altre novità per la seconda stagione",
+      "title": "LiSA e il doppiatore Tatsuhisa Suzuki annunciano il divorzio",
       "source": "animeclick",
-      "url": "https://www.animeclick.it/news/112436-medaka-kuroiwa-nuovo-video-e-svelata-la-data-di-uscita-della-seconda-stagione"
+      "url": "https://www.animeclick.it/news/112434-lisa-e-il-doppiatore-tatsuhisa-suzuki-annunciano-il-divorzio"
+    },
+    {
+      "title": "Kindergarden Wars: nuovo trailer e informazioni per l'anime primaverile",
+      "source": "animeclick",
+      "url": "https://www.animeclick.it/news/112414-kindergarden-wars-nuovo-trailer-e-informazioni-per-l-anime-primaverile"
     },
     {
       "title": "Exit 8: il film tratto dal celebre videogioco arriverà nelle sale italiane il 10 dicembre",
@@ -3835,14 +3823,54 @@
       "url": "https://www.animeclick.it/news/112397-exit-8-il-film-tratto-dal-celebre-videogioco-arrivera-nelle-sale-italiane-il-10-dicembre"
     },
     {
-      "title": "Kojima è nel film di Votoms: il cameo svelato e il tributo a Oshii, mentore di vita",
+      "title": "Melty Blood: Twi-Lumina: nuovo personaggio e altre novità per il picchiaduro Type-Moon",
       "source": "animeclick",
-      "url": "https://www.animeclick.it/news/112388-kojima-e-nel-film-di-votoms-il-cameo-svelato-e-il-tributo-a-oshii-mentore-di-vita"
+      "url": "https://www.animeclick.it/news/112400-melty-blood-twi-lumina-nuovo-personaggio-e-altre-novita-per-il-picchiaduro-type-moon"
     },
     {
-      "title": "Eventi e fiere di dicembre 2026",
+      "title": "Digimon Alysion: il gioco di carte digitale ufficiale è finalmente disponibile",
       "source": "animeclick",
-      "url": "https://www.animeclick.it/news/112445-eventi-e-fiere-di-dicembre-2026"
+      "url": "https://www.animeclick.it/news/112403-digimon-alysion-il-gioco-di-carte-digitale-ufficiale-e-finalmente-disponibile"
+    },
+    {
+      "title": "A Pen, Handcuffs, and a Common-Law Marriage: nuovo trailer per l'anime in arrivo",
+      "source": "animeclick",
+      "url": "https://www.animeclick.it/news/112377-a-pen-handcuffs-and-a-common-law-marriage-nuovo-trailer-per-l-anime-in-arrivo"
+    },
+    {
+      "title": "Yamato Video annuncia novità ANiME Generation, nuovi doppiaggi e altro ancora",
+      "source": "animeclick",
+      "url": "https://www.animeclick.it/news/112418-yamato-video-annuncia-novita-anime-generation-nuovi-doppiaggi-e-altro-ancora"
+    },
+    {
+      "title": "Netflix lancia a livello globale il nuovo hub ”A Tutto Anime”",
+      "source": "animeclick",
+      "url": "https://www.animeclick.it/news/112422-netflix-lancia-a-livello-globale-il-nuovo-hub-%25e2%2580%259da-tutto-anime%25e2%2580%259d"
+    },
+    {
+      "title": "Lucca Comics & Games 2026: tutti gli incontri con lo staff di Madoka Magica- Il risveglio di Walpurgis",
+      "source": "animeclick",
+      "url": "https://www.animeclick.it/news/112253-lucca-comics-games-2026-tutti-gli-incontri-con-lo-staff-di-madoka-magica-il-risveglio-di-walpurgis"
+    },
+    {
+      "title": "Blue Lock: trailer per il film, in arrivo nelle sale italiane a gennaio",
+      "source": "animeclick",
+      "url": "https://www.animeclick.it/news/112470-blue-lock-trailer-per-il-film-in-arrivo-nelle-sale-italiane-a-gennaio"
+    },
+    {
+      "title": "Box Office Giappone: Godzilla Minus Zero primo per la quarta settimana, debutta il film di Takopi",
+      "source": "animeclick",
+      "url": "https://www.animeclick.it/news/112460-box-office-giappone-godzilla-minus-zero-primo-per-la-quarta-settimana-debutta-il-film-di-takopi"
+    },
+    {
+      "title": "Fool Night: informazioni sul doppiaggio di Netflix",
+      "source": "animeclick",
+      "url": "https://www.animeclick.it/news/112404-fool-night-informazioni-sul-doppiaggio-di-netflix"
+    },
+    {
+      "title": "J-POP Manga: gli annunci dal Milan Games Week & Cartoomics 2026",
+      "source": "animeclick",
+      "url": "https://www.animeclick.it/news/112430-j-pop-manga-gli-annunci-dal-milan-games-week-cartoomics-2026"
     }
   ],
   "youtube_trends": [
@@ -3863,28 +3891,28 @@
       "url": "https://www.youtube.com/watch?v=j_G2ZQCK2Gc"
     },
     {
-      "title": "[Manuela🩵] #booktok #booktokitalia #bibliomanzia #books #ilmaggiodeilibri #perte #bookbites #bookworm",
-      "url": "https://www.youtube.com/watch?v=J9W4JXOpUY0"
+      "title": "[Zemelda] Spoiler romance wattpad #bibliomanzia #wattpad #wattpaditalia #booktok #booktokitalia #romancebooks",
+      "url": "https://www.youtube.com/watch?v=t4OAEaqMDmk"
     },
     {
       "title": "[Elaya Lyn] #wattpaditalia #bibliomanzia #consigliostoriewattpad #booktok #wattpadforyou #booktube #bookstagram",
       "url": "https://www.youtube.com/watch?v=b5DdB-EkGEY"
     },
     {
+      "title": "[Attraversalibri] 🦊😏 #authortube #booktok #autriciitaliane #books #writingcommunity #romantasybooktok #romantasy",
+      "url": "https://www.youtube.com/watch?v=gQkibIhfnIw"
+    },
+    {
       "title": "[AudioCast Presents] Faking dating does something to me 🫡 #booktok #shorts #fyp",
       "url": "https://www.youtube.com/watch?v=QYQ24wfz-v0"
     },
     {
-      "title": "[Philippa L. Andersson] #booktube #sportsromance #bodyguardromance  #booktok #liebesroman #bookstagram",
-      "url": "https://www.youtube.com/watch?v=jOw5M49Ofls"
+      "title": "[rubysreads] Just finished! 📖 #booktok #books #bookish",
+      "url": "https://www.youtube.com/watch?v=NxlMcMt3JHk"
     },
     {
       "title": "[Barbara Sá] Fiz comprinhas!!!  #booktok #livros #booktubetbr",
       "url": "https://www.youtube.com/watch?v=DmWH2xppPww"
-    },
-    {
-      "title": "[Attraversalibri] 🦊😏 #authortube #booktok #autriciitaliane #books #writingcommunity #romantasybooktok #romantasy",
-      "url": "https://www.youtube.com/watch?v=gQkibIhfnIw"
     },
     {
       "title": "[nhgreads] Does Half Price Books Have Good Comics?",
@@ -3899,40 +3927,36 @@
       "url": "https://www.youtube.com/watch?v=JJk0aRg1ECQ"
     },
     {
-      "title": "[RatedComics] Why Everyone Is Talking About Dungeon Crawler Carl Comics!",
-      "url": "https://www.youtube.com/watch?v=_xssg2g_0hk"
+      "title": "[nhgreads] Comics I Will ALWAYS Recommend",
+      "url": "https://www.youtube.com/watch?v=HQz1m6HbU0E"
     },
     {
       "title": "[Kody Collects] 📚 NEW COMIC BOOK DAY 12/2",
       "url": "https://www.youtube.com/watch?v=Y5V3zYvor3g"
     },
     {
-      "title": "[ItzCardinal] I Got This Flash Comic Haul For $15! ⚡ #dccomics #comicbooks #theflash",
-      "url": "https://www.youtube.com/watch?v=l-fvIDX67T8"
+      "title": "[beluoaverage] New Comic Book Day Haul!",
+      "url": "https://www.youtube.com/watch?v=DGVUrxvXBo8"
+    },
+    {
+      "title": "[dancreads] The BEST Comics for each Robin (part 3) #comics #comicbooks #dccomics #robin",
+      "url": "https://www.youtube.com/watch?v=ATmrJ3pO7po"
     },
     {
       "title": "[Yuhoo Comic Review] Every Comic I Read In November!",
       "url": "https://www.youtube.com/watch?v=VNxaflm8BnQ"
     },
     {
-      "title": "[beluoaverage] New Comic Book Day Haul!",
-      "url": "https://www.youtube.com/watch?v=DGVUrxvXBo8"
+      "title": "[ItzCardinal] I Got This Flash Comic Haul For $15! ⚡ #dccomics #comicbooks #theflash",
+      "url": "https://www.youtube.com/watch?v=l-fvIDX67T8"
     },
     {
       "title": "[beluoaverage] These are my TOP 5 new or ongoing comics that I think deserve a little more hype!",
       "url": "https://www.youtube.com/watch?v=FRKHq-rNNhw"
     },
     {
-      "title": "[TheComicBookReport] The Flash Omnibus Collection ⚡️ What am I still missing? 😱📚 #flash #dccomics #comics",
-      "url": "https://www.youtube.com/watch?v=YCzRHCKQOyY"
-    },
-    {
       "title": "[Starshock Channel] I nuovi vetri del negozio #starshock #starshoproma #fumetteria #manga #anime #negozio #clienti",
       "url": "https://www.youtube.com/watch?v=du3pSONvju4"
-    },
-    {
-      "title": "[Hana's Romance Journal] [Manga Dub] The Company Card Got New Hires Free Sushi at My Bar! But They Had No Idea... [RomCom]",
-      "url": "https://www.youtube.com/watch?v=qclJEyrcevI"
     },
     {
       "title": "[Runa's RomCom Mangas] [Manga Dub] Our New Hires Walked Out for Double Pay. I Let Them [RomCom]",
@@ -3941,6 +3965,10 @@
     {
       "title": "[Runa's RomCom Mangas] [Manga Dub] The Recruits Asked About My Diploma. I Asked About Their Job Offers [RomCom]",
       "url": "https://www.youtube.com/watch?v=XoqCNCECV2Q"
+    },
+    {
+      "title": "[Scalever] He Sacrificed Himself For The Girls... Now They Are Obsessed With Him | Manga Recap",
+      "url": "https://www.youtube.com/watch?v=pvNfiOWQ3lk"
     },
     {
       "title": "[endo ] UNBOXING • Nana, Urasawa, nuovi box",
@@ -3963,8 +3991,8 @@
       "url": "https://www.youtube.com/watch?v=7aTEEURoY5E"
     },
     {
-      "title": "[Fanfare Kzoo] New Comics [12/2/2026]",
-      "url": "https://www.youtube.com/watch?v=tMwbwOgRvH4"
+      "title": "[Scalever] A Man Who Trusts No One... Somehow Find Love | Manga Recap",
+      "url": "https://www.youtube.com/watch?v=uJe-wZCzMPY"
     }
   ]
 }
