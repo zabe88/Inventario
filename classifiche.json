@@ -1,6 +1,6 @@
 {
   "source": "Radar completo v11.0",
-  "updated_at": "2026-12-17T11:39:12.643593+00:00",
+  "updated_at": "2026-12-17T18:23:54.324363+00:00",
   "rankings": [
     {
       "ean": "9788868364748",
@@ -59,10 +59,18 @@
       "source": "libraccio"
     },
     {
+      "ean": "9788851168506",
+      "title": "Orsetto. Sono queste le mie orecchie? Ediz. a colori",
+      "author": "",
+      "position": 8,
+      "category": "generale",
+      "source": "libraccio"
+    },
+    {
       "ean": "9788863114096",
       "title": "Delitto e castigo. Ediz. integrale",
       "author": "",
-      "position": 8,
+      "position": 9,
       "category": "generale",
       "source": "libraccio"
     },
@@ -70,23 +78,7 @@
       "ean": "9788804753858",
       "title": "Vieni, torniamo a casa",
       "author": "",
-      "position": 9,
-      "category": "generale",
-      "source": "libraccio"
-    },
-    {
-      "ean": "9788851168506",
-      "title": "Orsetto. Sono queste le mie orecchie? Ediz. a colori",
-      "author": "",
       "position": 10,
-      "category": "generale",
-      "source": "libraccio"
-    },
-    {
-      "ean": "9788893097192",
-      "title": "Natale a Hogwarts. Lego Harry Potter. Con mattoncini Lego",
-      "author": "",
-      "position": 11,
       "category": "generale",
       "source": "libraccio"
     },
@@ -94,13 +86,21 @@
       "ean": "9788850241910",
       "title": "Fiori per Algernon",
       "author": "",
-      "position": 12,
+      "position": 11,
       "category": "generale",
       "source": "libraccio"
     },
     {
       "ean": "9788822756756",
       "title": "La moglie del mercante di stoffe",
+      "author": "",
+      "position": 12,
+      "category": "generale",
+      "source": "libraccio"
+    },
+    {
+      "ean": "9788893097192",
+      "title": "Natale a Hogwarts. Lego Harry Potter. Con mattoncini Lego",
       "author": "",
       "position": 13,
       "category": "generale",
@@ -123,16 +123,16 @@
       "source": "libraccio"
     },
     {
-      "ean": "9788854532632",
-      "title": "Yesteryear. Ediz. italiana",
+      "ean": "9788829603442",
+      "title": "Il Gruffalò. Un libro da toccare. Con inserti di tattili. Ediz. a colori",
       "author": "",
       "position": 16,
       "category": "generale",
       "source": "libraccio"
     },
     {
-      "ean": "9788829603442",
-      "title": "Il Gruffalò. Un libro da toccare. Con inserti di tattili. Ediz. a colori",
+      "ean": "9788854532632",
+      "title": "Yesteryear. Ediz. italiana",
       "author": "",
       "position": 17,
       "category": "generale",
@@ -723,16 +723,16 @@
       "source": "libraccio"
     },
     {
-      "ean": "9788831013826",
-      "title": "Harry Potter. La serie completa. Ediz. C...",
+      "ean": "9788847742109",
+      "title": "Natale scintillante. Libro da colorare. ...",
       "author": "",
       "position": 41,
       "category": "bambini_ragazzi",
       "source": "libraccio"
     },
     {
-      "ean": "9788847742109",
-      "title": "Natale scintillante. Libro da colorare. ...",
+      "ean": "9788891586261",
+      "title": "La fattoria. Le mie prime 100 parole da ...",
       "author": "",
       "position": 42,
       "category": "bambini_ragazzi",
@@ -939,18 +939,10 @@
       "source": "libraccio"
     },
     {
-      "ean": "9788822762610",
-      "title": "50 manga da leggere almeno una volta nel...",
-      "author": "",
-      "position": 26,
-      "category": "fumetti",
-      "source": "libraccio"
-    },
-    {
       "ean": "9788828770572",
       "title": "Jujutsu Kaisen. Sorcery Fight. Vol. 22: ...",
       "author": "",
-      "position": 27,
+      "position": 26,
       "category": "fumetti",
       "source": "libraccio"
     },
@@ -958,7 +950,7 @@
       "ean": "9788832735512",
       "title": "A Babbo morto. Una storia di Natale",
       "author": "",
-      "position": 28,
+      "position": 27,
       "category": "fumetti",
       "source": "libraccio"
     },
@@ -966,15 +958,15 @@
       "ean": "9788828756323",
       "title": "Jujutsu Kaisen. Sorcery Fight. Vol. 21: ...",
       "author": "",
-      "position": 29,
+      "position": 28,
       "category": "fumetti",
       "source": "libraccio"
     },
     {
-      "ean": "9788828775126",
-      "title": "Jujutsu Kaisen. Sorcery Fight. Vol. 23: ...",
+      "ean": "9788822762610",
+      "title": "50 manga da leggere almeno una volta nel...",
       "author": "",
-      "position": 30,
+      "position": 29,
       "category": "fumetti",
       "source": "libraccio"
     },
@@ -982,29 +974,37 @@
       "ean": "9791259577924",
       "title": "Peanuts. Calendario da parete 2027",
       "author": "",
+      "position": 30,
+      "category": "fumetti",
+      "source": "libraccio"
+    },
+    {
+      "ean": "9788828775126",
+      "title": "Jujutsu Kaisen. Sorcery Fight. Vol. 23: ...",
+      "author": "",
       "position": 31,
       "category": "fumetti",
       "source": "libraccio"
     },
     {
-      "ean": "9791221960983",
-      "title": "Secret wars. La fine dei giorni",
+      "ean": "9788828781462",
+      "title": "Jujutsu Kaisen. Sorcery Fight. Vol. 24: ...",
       "author": "",
       "position": 32,
       "category": "fumetti",
       "source": "libraccio"
     },
     {
-      "ean": "9791221961300",
-      "title": "Spy x Family. Vol. 17",
+      "ean": "9788828785026",
+      "title": "Jujutsu Kaisen. Sorcery Fight. Vol. 3: P...",
       "author": "",
       "position": 33,
       "category": "fumetti",
       "source": "libraccio"
     },
     {
-      "ean": "9791256210848",
-      "title": "La profezia dell'armadillo",
+      "ean": "9788828789505",
+      "title": "Jujutsu Kaisen. Vol. 25: Resa dei conti ...",
       "author": "",
       "position": 34,
       "category": "fumetti",
@@ -1291,24 +1291,24 @@
       "source": "libraccio"
     },
     {
-      "ean": "9788804745440",
-      "title": "Profondo come il mare, leggero come il c...",
+      "ean": "9791256393558",
+      "title": "Sulla tua parola. Messalino. Letture del...",
       "author": "",
       "position": 36,
       "category": "religione",
       "source": "libraccio"
     },
     {
-      "ean": "9788804780588",
-      "title": "Natuzza Evolo. Il miracolo di una vita",
+      "ean": "9788892251519",
+      "title": "Solo il vino migliore",
       "author": "",
       "position": 37,
       "category": "religione",
       "source": "libraccio"
     },
     {
-      "ean": "9788892251519",
-      "title": "Solo il vino migliore",
+      "ean": "9788804745440",
+      "title": "Profondo come il mare, leggero come il c...",
       "author": "",
       "position": 38,
       "category": "religione",
@@ -3535,123 +3535,277 @@
       "date": null,
       "url": "https://visitlunigiana.it/events/il-presepe-vivente-di-san-francesco/",
       "source": "visitlunigiana"
+    },
+    {
+      "title": "Eventi in Lunigiana",
+      "date": null,
+      "url": "https://cdnlunigiana2-202f8.kxcdn.com/wp-content/uploads/2026/12/IMG_3059.jpeg",
+      "source": "lunigianaworld"
+    },
+    {
+      "title": "Categorie Eventi",
+      "date": null,
+      "url": "https://cdnlunigiana2-202f8.kxcdn.com/wp-content/uploads/2026/12/IMG_3059.jpeg",
+      "source": "lunigianaworld"
+    },
+    {
+      "title": "9a Edizione di Dolce e Farina",
+      "date": null,
+      "url": "https://cdnlunigiana2-202f8.kxcdn.com/wp-content/uploads/2026/12/IMG_3059.jpeg",
+      "source": "lunigianaworld"
+    },
+    {
+      "title": "La Calza della Befana di Quercia",
+      "date": null,
+      "url": "https://cdnlunigiana2-202f8.kxcdn.com/wp-content/uploads/2026/12/IMG_3064.jpeg",
+      "source": "lunigianaworld"
+    },
+    {
+      "title": "La Befana parte da Regnano",
+      "date": null,
+      "url": "https://cdnlunigiana2-202f8.kxcdn.com/wp-content/uploads/2026/11/2026-11-18_22-19-08_185.jpeg",
+      "source": "lunigianaworld"
+    },
+    {
+      "title": "Il Presepe Vivente di San Francesco",
+      "date": null,
+      "url": "https://cdnlunigiana2-202f8.kxcdn.com/wp-content/uploads/2026/12/3EB8FCDE-EFE6-4DC2-AC65-F3857CDD53DD2026-12-15_14-01-27_027.jpeg",
+      "source": "lunigianaworld"
+    },
+    {
+      "title": "Capodanno Resistente",
+      "date": null,
+      "url": "https://cdnlunigiana2-202f8.kxcdn.com/wp-content/uploads/2026/12/IMG_3052.jpeg",
+      "source": "lunigianaworld"
+    },
+    {
+      "title": "Dal Manoscritto al Gesto",
+      "date": null,
+      "url": "https://cdnlunigiana2-202f8.kxcdn.com/wp-content/uploads/2026/12/IMG_2849.jpeg",
+      "source": "lunigianaworld"
+    },
+    {
+      "title": "Teatro nelle Foglie ad Aulla",
+      "date": null,
+      "url": "https://cdnlunigiana2-202f8.kxcdn.com/wp-content/uploads/2026/12/1EC0D7FB-6099-4182-B01A-3750C656D4142026-12-03_20-18-07_473.jpeg",
+      "source": "lunigianaworld"
+    },
+    {
+      "title": "Christmas Party al Country club",
+      "date": null,
+      "url": "https://cdnlunigiana2-202f8.kxcdn.com/wp-content/uploads/2026/12/482EC202-CAEB-4B36-9E35-2DC48798D97B.jpeg",
+      "source": "lunigianaworld"
+    },
+    {
+      "title": "Concerto di Natale a Bagnone",
+      "date": null,
+      "url": "https://cdnlunigiana2-202f8.kxcdn.com/wp-content/uploads/2026/12/IMG_3061.jpeg",
+      "source": "lunigianaworld"
+    },
+    {
+      "title": "Presepe Vivente di Equi Terme",
+      "date": null,
+      "url": "https://cdnlunigiana2-202f8.kxcdn.com/wp-content/uploads/2026/11/2026-11-10_23-23-38_610.jpeg",
+      "source": "lunigianaworld"
+    },
+    {
+      "title": "Concerto di Natale a Moncigoli",
+      "date": null,
+      "url": "https://cdnlunigiana2-202f8.kxcdn.com/wp-content/uploads/2026/12/IMG_3058.jpeg",
+      "source": "lunigianaworld"
+    },
+    {
+      "title": "Concerto della Filarmonica Albianese",
+      "date": null,
+      "url": "https://cdnlunigiana2-202f8.kxcdn.com/wp-content/uploads/2026/12/IMG_2806.jpeg",
+      "source": "lunigianaworld"
+    },
+    {
+      "title": "Concerto di Natale",
+      "date": null,
+      "url": "https://cdnlunigiana2-202f8.kxcdn.com/wp-content/uploads/2026/12/80EDB77E-EC28-467A-86B2-C0AD68F28D3E2026-12-03_20-17-11_131.jpeg",
+      "source": "lunigianaworld"
+    },
+    {
+      "title": "Concerto di Natale a Pontremoli",
+      "date": null,
+      "url": "https://cdnlunigiana2-202f8.kxcdn.com/wp-content/uploads/2026/12/IMG_3056.jpeg",
+      "source": "lunigianaworld"
+    },
+    {
+      "title": "Festa di Natale a Officine Tok",
+      "date": null,
+      "url": "https://cdnlunigiana2-202f8.kxcdn.com/wp-content/uploads/2026/12/9E6994BB-4DFD-4F17-8E52-4C159ABB0AE12026-12-15_13-59-41_850.jpeg",
+      "source": "lunigianaworld"
+    },
+    {
+      "title": "Festa di Natale a Treschietto",
+      "date": null,
+      "url": "https://cdnlunigiana2-202f8.kxcdn.com/wp-content/uploads/2026/12/888A1166-372A-41D2-AAEC-1DC533C81F4F2026-12-15_13-59-27_283.jpeg",
+      "source": "lunigianaworld"
+    },
+    {
+      "title": "Concerto di Natale a Casola",
+      "date": null,
+      "url": "https://cdnlunigiana2-202f8.kxcdn.com/wp-content/uploads/2026/12/DA3CE835-F852-4C89-81FA-06181E65E2E52026-12-15_13-59-14_868.jpeg",
+      "source": "lunigianaworld"
+    },
+    {
+      "title": "Presepe vivente nel borgo di Castello di Villa",
+      "date": null,
+      "url": "https://cdnlunigiana2-202f8.kxcdn.com/wp-content/uploads/2026/11/2026-11-04_11-01-18_389.jpeg",
+      "source": "lunigianaworld"
+    },
+    {
+      "title": "Mercatino di Natale a Filetto",
+      "date": null,
+      "url": "https://cdnlunigiana2-202f8.kxcdn.com/wp-content/uploads/2026/12/5C4CB048-22CE-453B-9F1D-29E8C51FB959.jpeg",
+      "source": "lunigianaworld"
+    },
+    {
+      "title": "Concerto “Pace sulla Terra”",
+      "date": null,
+      "url": "https://cdnlunigiana2-202f8.kxcdn.com/wp-content/uploads/2026/12/IMG_3051.jpeg",
+      "source": "lunigianaworld"
+    },
+    {
+      "title": "Presentazione libro di Camilla Pometti",
+      "date": null,
+      "url": "https://cdnlunigiana2-202f8.kxcdn.com/wp-content/uploads/2026/12/IMG_3057.jpeg",
+      "source": "lunigianaworld"
+    },
+    {
+      "title": "Spettacolo teatrale a Officine Tok",
+      "date": null,
+      "url": "https://cdnlunigiana2-202f8.kxcdn.com/wp-content/uploads/2026/12/IMG_2814.jpeg",
+      "source": "lunigianaworld"
+    },
+    {
+      "title": "Torneo di beneficenza",
+      "date": null,
+      "url": "https://cdnlunigiana2-202f8.kxcdn.com/wp-content/uploads/2026/12/5CC56532-2DCE-4603-AB34-B84861371F142026-12-03_20-17-56_187.jpeg",
+      "source": "lunigianaworld"
+    },
+    {
+      "title": "Orfeo e Euridice",
+      "date": null,
+      "url": "https://cdnlunigiana2-202f8.kxcdn.com/wp-content/uploads/2026/12/E2A168B2-0907-4E81-99FA-8E5AAB6C2B6E2026-12-15_13-59-07_580.jpeg",
+      "source": "lunigianaworld"
+    },
+    {
+      "title": "Auguri di Natale a Fivizzano",
+      "date": null,
+      "url": "https://cdnlunigiana2-202f8.kxcdn.com/wp-content/uploads/2026/12/IMG_3053.jpeg",
+      "source": "lunigianaworld"
+    },
+    {
+      "title": "Livingospel christmas tour",
+      "date": null,
+      "url": "https://cdnlunigiana2-202f8.kxcdn.com/wp-content/uploads/2026/12/IMG_3054.jpeg",
+      "source": "lunigianaworld"
+    },
+    {
+      "title": "Concerto di Natale a Fosdinovo",
+      "date": null,
+      "url": "https://cdnlunigiana2-202f8.kxcdn.com/wp-content/uploads/2026/12/IMG_3055.jpeg",
+      "source": "lunigianaworld"
+    },
+    {
+      "title": "Mercatini di Natale a Pontremoli",
+      "date": null,
+      "url": "https://cdnlunigiana2-202f8.kxcdn.com/wp-content/uploads/2026/12/IMG_2847.jpeg",
+      "source": "lunigianaworld"
+    },
+    {
+      "title": "Mostra d’arte di Silvia Masini",
+      "date": null,
+      "url": "https://cdnlunigiana2-202f8.kxcdn.com/wp-content/uploads/2026/12/IMG_2811.jpeg",
+      "source": "lunigianaworld"
+    },
+    {
+      "title": "Presepe Meccanico di Viano",
+      "date": null,
+      "url": "https://cdnlunigiana2-202f8.kxcdn.com/wp-content/uploads/2026/12/IMG_2809.jpeg",
+      "source": "lunigianaworld"
+    },
+    {
+      "title": "Presepi di Folegnano",
+      "date": null,
+      "url": "https://cdnlunigiana2-202f8.kxcdn.com/wp-content/uploads/2026/12/E181E433-4C13-4FE4-B290-9D1A088B69092026-12-03_20-17-45_861.jpeg",
+      "source": "lunigianaworld"
+    },
+    {
+      "title": "Presepe Meccanico di Pallerone",
+      "date": null,
+      "url": "https://cdnlunigiana2-202f8.kxcdn.com/wp-content/uploads/2026/12/626FDCBF-CF0F-4293-A8AA-EC1C0D5E17212026-12-01_16-34-16_000.jpeg",
+      "source": "lunigianaworld"
+    },
+    {
+      "title": "Stagione teatrale al Teatro della Rosa",
+      "date": null,
+      "url": "",
+      "source": "lunigianaworld"
+    },
+    {
+      "title": "Scintille di luci e suoni",
+      "date": null,
+      "url": "https://cdnlunigiana2-202f8.kxcdn.com/wp-content/uploads/2026/11/2026-11-18_22-18-32_211.jpeg",
+      "source": "lunigianaworld"
+    },
+    {
+      "title": "Il villaggio di Natale di Mulazzo",
+      "date": null,
+      "url": "https://cdnlunigiana2-202f8.kxcdn.com/wp-content/uploads/2026/11/2026-11-18_22-22-15_062.jpeg",
+      "source": "lunigianaworld"
+    },
+    {
+      "title": "La Magica Casa di Babbo Natale",
+      "date": null,
+      "url": "https://cdnlunigiana2-202f8.kxcdn.com/wp-content/uploads/2026/11/2026-11-10_23-22-38_723.jpeg",
+      "source": "lunigianaworld"
+    },
+    {
+      "title": "Corso di dialetto pontremolese",
+      "date": null,
+      "url": "https://cdnlunigiana2-202f8.kxcdn.com/wp-content/uploads/2026/11/2026-11-04_11-03-25_369.jpeg",
+      "source": "lunigianaworld"
+    },
+    {
+      "title": "Book club di Start Working",
+      "date": null,
+      "url": "https://cdnlunigiana2-202f8.kxcdn.com/wp-content/uploads/2026/09/2026-09-01_02-18-39_325.jpeg",
+      "source": "lunigianaworld"
+    },
+    {
+      "title": "Visita alle Grotte di Equi Terme",
+      "date": null,
+      "url": "https://cdnlunigiana2-202f8.kxcdn.com/wp-content/uploads/2026/04/2026-04-01_09-35-22_187.jpeg",
+      "source": "lunigianaworld"
+    },
+    {
+      "title": "Visite guidate alla Fortezza della Brunella",
+      "date": null,
+      "url": "https://cdnlunigiana2-202f8.kxcdn.com/wp-content/uploads/2026/01/WhatsApp-Image-2026-01-07-at-20.54.57.jpeg",
+      "source": "lunigianaworld"
+    },
+    {
+      "title": "Visite guidate a Villa Dosi Delfini",
+      "date": null,
+      "url": "https://cdnlunigiana2-202f8.kxcdn.com/wp-content/uploads/2026/01/WhatsApp-Image-2026-01-03-at-23.38.22.jpeg",
+      "source": "lunigianaworld"
+    },
+    {
+      "title": "Visite guidate al Museo Diocesano di Pontremoli",
+      "date": null,
+      "url": "https://cdnlunigiana2-202f8.kxcdn.com/wp-content/uploads/2026/01/WhatsApp-Image-2026-01-03-at-23.38.21.jpeg",
+      "source": "lunigianaworld"
     }
   ],
   "manga_trends": [
     {
-      "title": "Anime Preview: trailer per Though I am an Inept Villainess, The World's Finest Assassin 2 e molto altro",
+      "title": "BioShock Memento Mori è il nuovo capitolo della serie: trailer e prime informazioni",
       "source": "animeclick",
-      "url": "https://www.animeclick.it/news/112589-anime-preview-trailer-per-though-i-am-an-inept-villainess-the-worlds-finest-assassin-2-e-molto-altro"
-    },
-    {
-      "title": "Living It Up in Another World Until I Get Bored: trailer per l'anime in arrivo",
-      "source": "animeclick",
-      "url": "https://www.animeclick.it/news/112505-living-it-up-in-another-world-until-i-get-bored-trailer-per-l-anime-in-arrivo"
-    },
-    {
-      "title": "Stranger Than Heaven: pubblicato l’ultimo trailer della storia, il 17 dicembre uno Special Show",
-      "source": "animeclick",
-      "url": "https://www.animeclick.it/news/112523-stranger-than-heaven-pubblicato-l%25e2%2580%2599ultimo-trailer-della-storia-il-17-dicembre-uno-special-show"
-    },
-    {
-      "title": "The Game Awards 2026: tutti gli annunci, i trailer e i giochi presentati",
-      "source": "animeclick",
-      "url": "https://www.animeclick.it/news/112543-the-game-awards-2026-tutti-gli-annunci-i-trailer-e-i-giochi-presentati"
-    },
-    {
-      "title": "Girl Meets Rock!: il pluripremiato manga musicale avrà un adattamento anime a luglio",
-      "source": "animeclick",
-      "url": "https://www.animeclick.it/news/112564-girl-meets-rock-il-pluripremiato-manga-musicale-avra-un-adattamento-anime-a-luglio"
-    },
-    {
-      "title": "The Witcher 4 tutto quello che sappiamo: uscita nel 2028 e una nuova Congiunzione delle Sfere",
-      "source": "animeclick",
-      "url": "https://www.animeclick.it/news/112545-the-witcher-4-tutto-quello-che-sappiamo-uscita-nel-2028-e-una-nuova-congiunzione-delle-sfere"
-    },
-    {
-      "title": "Murciélago: trailer per l'anime in arrivo a gennaio",
-      "source": "animeclick",
-      "url": "https://www.animeclick.it/news/112521-murcielago-trailer-per-lanime-in-arrivo-a-gennaio"
-    },
-    {
-      "title": "Creative Commons Attribuzione - Non commerciale - Non opere derivate 4.0 Internazionale (CC BY-NC-ND 4.0)",
-      "source": "animeclick",
-      "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/deed.it"
-    },
-    {
-      "title": "Ichi the Killer: in sviluppo un anime fatto con l'IA",
-      "source": "animeclick",
-      "url": "https://www.animeclick.it/news/112509-ichi-the-killer-in-sviluppo-un-anime-fatto-con-lia"
-    },
-    {
-      "title": "The Walking Dead diventa anime: AMC ordina una serie ambientata a Tokyo",
-      "source": "animeclick",
-      "url": "https://www.animeclick.it/news/112579-the-walking-dead-diventa-anime-amc-ordina-una-serie-ambientata-a-tokyo"
-    },
-    {
-      "title": "Demon Slayer arriva su smartphone: Kengeki, il nuovo gioco mobile, esce nella primavera",
-      "source": "animeclick",
-      "url": "https://www.animeclick.it/news/112586-demon-slayer-arriva-su-smartphone-kengeki-il-nuovo-gioco-mobile-esce-nella-primavera"
-    },
-    {
-      "title": "Red Riding Hood: A Detective Story - Trailer per l'anime in arrivo",
-      "source": "animeclick",
-      "url": "https://www.animeclick.it/news/112528-red-riding-hood-a-detective-story-trailer-per-l-anime-in-arrivo"
-    },
-    {
-      "title": "Final Fantasy VII Revelation: data d'uscita, novità e dettagli sul capitolo finale",
-      "source": "animeclick",
-      "url": "https://www.animeclick.it/news/112546-final-fantasy-vii-revelation-data-duscita-novita-e-dettagli-sul-capitolo-finale"
-    },
-    {
-      "title": "Lucca Comics & Games 2026: Masterclass di Yoshinori Kitase",
-      "source": "animeclick",
-      "url": "https://www.animeclick.it/news/112468-lucca-comics-games-2026-masterclass-di-yoshinori-kitase"
-    },
-    {
-      "title": "Addio a Punch, il macaco dello zoo di Ichikawa diventato virale con il suo peluche di orango",
-      "source": "animeclick",
-      "url": "https://www.animeclick.it/news/112556-addio-a-punch-il-macaco-dello-zoo-di-ichikawa-diventato-virale-con-il-suo-peluche-di-orango"
-    },
-    {
-      "title": "Shirobako e Blue Box arrivano al cinema come live-action in Giappone nel 2027",
-      "source": "animeclick",
-      "url": "https://www.animeclick.it/news/112527-shirobako-e-blue-box-arrivano-al-cinema-come-live-action-in-giappone-nel-2027"
-    },
-    {
-      "title": "Cyberpunk 2077: Night City Stories: nuova serie animata tratta dal videogame",
-      "source": "animeclick",
-      "url": "https://www.animeclick.it/news/112547-cyberpunk-2077-night-city-stories-nuova-serie-animata-tratta-dal-videogame"
-    },
-    {
-      "title": "PlayStation, la sfida dei costi: giochi più contenuti e aiuto dell’IA",
-      "source": "animeclick",
-      "url": "https://www.animeclick.it/news/112577-playstation-la-sfida-dei-costi-giochi-piu-contenuti-e-aiuto-dell%25e2%2580%2599ia"
-    },
-    {
-      "title": "Addio a Jun Maeda: storica firma di Key e co-creatore di Clannad e Kanon",
-      "source": "animeclick",
-      "url": "https://www.animeclick.it/news/112516-addio-a-jun-maeda-storica-firma-di-key-e-co-creatore-di-clannad-e-kanon"
-    },
-    {
-      "title": "Addio a Kazuhisa Kondō, autore dei manga di Gundam 0079 e Zeta, aveva 67 anni",
-      "source": "animeclick",
-      "url": "https://www.animeclick.it/news/112584-addio-a-kazuhisa-kondo-autore-dei-manga-di-gundam-0079-e-zeta-aveva-67-anni"
-    },
-    {
-      "title": "Anime Preview: trailer per Hirayasumi, Spirit Circle e altre serie",
-      "source": "animeclick",
-      "url": "https://www.animeclick.it/news/112553-anime-preview-trailer-per-hirayasumi-spirit-circle-e-altre-serie"
-    },
-    {
-      "title": "Kuro Games annuncia il suo primo gioco multiplayer: Burn Nor Blaze",
-      "source": "animeclick",
-      "url": "https://www.animeclick.it/news/112486-kuro-games-annuncia-il-suo-primo-gioco-multiplayer-burn-nor-blaze"
-    },
-    {
-      "title": "Drunken Goddess Reflux: il titolo indie a base di shottini fa impazzire il web",
-      "source": "animeclick",
-      "url": "https://www.animeclick.it/news/112590-drunken-goddess-reflux-il-titolo-indie-a-base-di-shottini-fa-impazzire-il-web"
+      "url": "https://www.animeclick.it/news/112552-bioshock-memento-mori-cosa-ci-dice-il-primo-trailer-del-nuovo-capitolo"
     },
     {
       "title": "Me and Older Brother Yu: trailer e altre novità per l'anime invernale",
@@ -3659,24 +3813,44 @@
       "url": "https://www.animeclick.it/news/112557-me-and-older-brother-yu-trailer-e-altre-novita-per-lanime-invernale"
     },
     {
-      "title": "Box Office Giappone: debutto da record per Vivant, superato Demon Slayer",
+      "title": "Jump Festa 2027: il programma dell'evento",
       "source": "animeclick",
-      "url": "https://www.animeclick.it/news/112565-box-office-giappone-debutto-da-record-per-vivant-superato-demon-slayer"
+      "url": "https://www.animeclick.it/news/112575-jump-festa-2027-il-programma-dell-evento"
     },
     {
-      "title": "Non solo anime: trailer per Blue Eye Samurai, Godzilla, Simpson e altro",
+      "title": "Il remake di Tales of the Abyss non avrà la scena alle terme: il produttore spiega perché",
       "source": "animeclick",
-      "url": "https://www.animeclick.it/news/112520-non-solo-anime-trailer-per-blue-eye-samurai-godzilla-simpson-e-altro"
+      "url": "https://www.animeclick.it/news/112580-il-remake-di-tales-of-the-abyss-non-avra-la-scena-alle-terme-il-produttore-spiega-perche"
     },
     {
-      "title": "SSS-Class Revival Hunter: trailer per l'adattamento anime del webtoon action",
+      "title": "Echoes of Aincrad: Sword Art Online, il DLC Genesis Maidens arriva il 18 dicembre",
       "source": "animeclick",
-      "url": "https://www.animeclick.it/news/112538-sss-class-revival-hunter-trailer-per-adattamento-anime-del-webtoon-action"
+      "url": "https://www.animeclick.it/news/112532-echoes-of-aincrad-sword-art-online-il-dlc-genesis-maidens-arriva-il-18-dicembre"
     },
     {
-      "title": "BioShock Memento Mori è il nuovo capitolo della serie: trailer e prime informazioni",
+      "title": "Red Riding Hood: A Detective Story - Trailer per l'anime in arrivo",
       "source": "animeclick",
-      "url": "https://www.animeclick.it/news/112552-bioshock-memento-mori-cosa-ci-dice-il-primo-trailer-del-nuovo-capitolo"
+      "url": "https://www.animeclick.it/news/112528-red-riding-hood-a-detective-story-trailer-per-l-anime-in-arrivo"
+    },
+    {
+      "title": "Anime Preview: trailer e novità per Spice & Wolf, Giant Ojō-sama e altro ancora",
+      "source": "animeclick",
+      "url": "https://www.animeclick.it/news/112510-anime-preview-trailer-e-novita-per-spice-wolf-giant-ojo-sama-e-altro-ancora"
+    },
+    {
+      "title": "Makoto Shinkai torna con un nuovo film nel 2027:  Window between us",
+      "source": "animeclick",
+      "url": "https://www.animeclick.it/news/112593-makoto-shinkai-torna-con-un-nuovo-film-nel-2027-window-between-us"
+    },
+    {
+      "title": "Girl Meets Rock!: il pluripremiato manga musicale avrà un adattamento anime a luglio",
+      "source": "animeclick",
+      "url": "https://www.animeclick.it/news/112564-girl-meets-rock-il-pluripremiato-manga-musicale-avra-un-adattamento-anime-a-luglio"
+    },
+    {
+      "title": "Shirobako e Blue Box arrivano al cinema come live-action in Giappone nel 2027",
+      "source": "animeclick",
+      "url": "https://www.animeclick.it/news/112527-shirobako-e-blue-box-arrivano-al-cinema-come-live-action-in-giappone-nel-2027"
     },
     {
       "title": "Il monologo della Speziale: il tesoro della dama scomparsa - Il film arriverà il 25 marzo al cinema",
@@ -3684,9 +3858,99 @@
       "url": "https://www.animeclick.it/news/112530-il-monologo-della-speziale-il-tesoro-della-dama-scomparsa-il-film-arrivera-il-25-marzo-al-cinema"
     },
     {
-      "title": "My Hero Academia: lo spettacolo arriva per la prima volta in Italia",
+      "title": "Ultimate Exorcist Kiyoshi: in arrivo l'anime sull'esorcista edito da J-POP",
       "source": "animeclick",
-      "url": "https://www.animeclick.it/news/112536-my-hero-academia-lo-spettacolo-arriva-per-la-prima-volta-in-italia"
+      "url": "https://www.animeclick.it/news/112570-ultimate-exorcist-kiyoshi-in-arrivo-lanime-sullesorcista-edito-da-j-pop"
+    },
+    {
+      "title": "JFF Theater, film giapponesi gratis: tra mystery e commedia, quali guardare?",
+      "source": "animeclick",
+      "url": "https://www.animeclick.it/news/112370-jff-theater-i-nostri-pareri-sui-film-giapponesi-in-streaming-gratuito-autunno-2026"
+    },
+    {
+      "title": "Witch on the Holy Night: trailer doppiato in italiano per il film",
+      "source": "animeclick",
+      "url": "https://www.animeclick.it/news/112571-witch-on-the-holy-night-trailer-doppiato-in-italiano-per-il-film"
+    },
+    {
+      "title": "McDonald's Japan lancia il Demon Slayer Crew Set con Tanjiro, Zenitsu e Inosuke",
+      "source": "animeclick",
+      "url": "https://www.animeclick.it/news/112596-mcdonalds-japan-lancia-il-demon-slayer-crew-set-con-tanjiro-zenitsu-e-inosuke"
+    },
+    {
+      "title": "Demon Slayer arriva su smartphone: Kengeki, il nuovo gioco mobile, esce nella primavera",
+      "source": "animeclick",
+      "url": "https://www.animeclick.it/news/112586-demon-slayer-arriva-su-smartphone-kengeki-il-nuovo-gioco-mobile-esce-nella-primavera"
+    },
+    {
+      "title": "Anime Preview: novità per Code Geass Star Chaser Aspal e Patlabor EZY",
+      "source": "animeclick",
+      "url": "https://www.animeclick.it/news/112454-anime-preview-novita-per-code-geass-star-chaser-aspal-e-patlabor-ezy"
+    },
+    {
+      "title": "Goldrake finisce nel panettone: Bauli accontenta la Goldrake Generation anche a Natale",
+      "source": "animeclick",
+      "url": "https://www.animeclick.it/news/112555-goldrake-finisce-nel-panettone-bauli-accontenta-la-goldrake-generation-anche-a-natale"
+    },
+    {
+      "title": "Drunken Goddess Reflux: il titolo indie a base di shottini fa impazzire il web",
+      "source": "animeclick",
+      "url": "https://www.animeclick.it/news/112590-drunken-goddess-reflux-il-titolo-indie-a-base-di-shottini-fa-impazzire-il-web"
+    },
+    {
+      "title": "Suikoden Star Leap: bonus per chi fa la pre-registrazione al negozio",
+      "source": "animeclick",
+      "url": "https://www.animeclick.it/news/112582-suikoden-star-leap-bonus-per-chi-fa-la-pre-registrazione-al-negozio"
+    },
+    {
+      "title": "Crunchyroll annuncia nuove serie per il 2027",
+      "source": "animeclick",
+      "url": "https://www.animeclick.it/news/112514-crunchyroll-annuncia-nuove-serie-per-il-2027"
+    },
+    {
+      "title": "Because I, the True Saint, was Banished: trailer per l'anime",
+      "source": "animeclick",
+      "url": "https://www.animeclick.it/news/112535-because-i-the-true-saint-was-banished-trailer-per-l-anime"
+    },
+    {
+      "title": "Anime Preview: trailer per Hirayasumi, Spirit Circle e altre serie",
+      "source": "animeclick",
+      "url": "https://www.animeclick.it/news/112553-anime-preview-trailer-per-hirayasumi-spirit-circle-e-altre-serie"
+    },
+    {
+      "title": "Honkai: Star Rail presenta ufficialmente le novità della versione 4.8 (e non solo)",
+      "source": "animeclick",
+      "url": "https://www.animeclick.it/news/112549-honkai-star-rail-presenta-ufficialmente-le-novita-della-versione-48-e-non-solo"
+    },
+    {
+      "title": "Silver Palace: il livestream di lancio rivela tante novità sul nuovo gacha open world",
+      "source": "animeclick",
+      "url": "https://www.animeclick.it/news/112511-silver-palace-il-livestream-di-lancio-rivela-tante-novita-sul-nuovo-gacha-open-world"
+    },
+    {
+      "title": "Pikmin 4 – Nintendo Switch 2 Edition + Accademia Dandori: La Recensione",
+      "source": "animeclick",
+      "url": "https://www.animeclick.it/news/112507-pikmin-4-%25e2%2580%2593-nintendo-switch-2-edition-accademia-dandori-la-recensione"
+    },
+    {
+      "title": "Non solo anime: trailer per Blue Eye Samurai, Godzilla, Simpson e altro",
+      "source": "animeclick",
+      "url": "https://www.animeclick.it/news/112520-non-solo-anime-trailer-per-blue-eye-samurai-godzilla-simpson-e-altro"
+    },
+    {
+      "title": "Murciélago: trailer per l'anime in arrivo a gennaio",
+      "source": "animeclick",
+      "url": "https://www.animeclick.it/news/112521-murcielago-trailer-per-lanime-in-arrivo-a-gennaio"
+    },
+    {
+      "title": "The Game Awards 2026: tutti gli annunci, i trailer e i giochi presentati",
+      "source": "animeclick",
+      "url": "https://www.animeclick.it/news/112543-the-game-awards-2026-tutti-gli-annunci-i-trailer-e-i-giochi-presentati"
+    },
+    {
+      "title": "Ubisoft riceve 448 milioni da Tencent: un nuovo accordo per sostenere il rilancio",
+      "source": "animeclick",
+      "url": "https://www.animeclick.it/news/112551-ubisoft-dalla-cinese-tencent-altri-448-milioni-per-alleggerire-il-debito"
     }
   ],
   "youtube_trends": [
@@ -3695,8 +3959,16 @@
       "url": "https://www.youtube.com/watch?v=InTKfVtJ_vw"
     },
     {
+      "title": "[Victoria📚🎀] #booktok #bibliomanzia #books #booktokitalia #bookish #bookbites #bookworm #bookrecommendations",
+      "url": "https://www.youtube.com/watch?v=Vhfb7G1-QCo"
+    },
+    {
       "title": "[mmarti nao] 3 libri fantasy che per me sono un po’ meh… #booktok #booktube #perte #librifantasy #libridaleggere",
       "url": "https://www.youtube.com/watch?v=wq4ON4Ri3Xc"
+    },
+    {
+      "title": "[Niki’s reads] A grande richiesta la mamma in libreria 😂 #booktok #booktokitalia #libri #booktube",
+      "url": "https://www.youtube.com/watch?v=nhAWBZ8s-Yo"
     },
     {
       "title": "[LalibreriadiGiady📚] Sembra banale,ma per me è incredibile 😭✨#booktok #books #bibliomazia #libri #thenaturals #perte",
@@ -3707,28 +3979,20 @@
       "url": "https://www.youtube.com/watch?v=NUPLvCQoGto"
     },
     {
-      "title": "[Niki’s reads] A grande richiesta la mamma in libreria 😂 #booktok #booktokitalia #libri #booktube",
-      "url": "https://www.youtube.com/watch?v=nhAWBZ8s-Yo"
-    },
-    {
-      "title": "[libreriadigiadaa__] Italia #perteeeeeeeeeeeeeeeeee #book #libri #BookTok #fypppppppppppppp",
-      "url": "https://www.youtube.com/watch?v=H8VgJn1QRgA"
+      "title": "[Manuela🩵] #booktok #booktokitalia #bibliomanzia #books #ilmaggiodeilibri #perte #bookbites #bookworm",
+      "url": "https://www.youtube.com/watch?v=bI6RlJWDpLM"
     },
     {
       "title": "[Chaimaa] Il BookTok italiano ha finalmente la sua notte.... #shorts #short #Chaimaa",
       "url": "https://www.youtube.com/watch?v=TlTP174eik8"
     },
     {
-      "title": "[Grazia Pieruzzi ] 10 dicembre! #booktok #booktubetbr #books #libri #review #booktube",
-      "url": "https://www.youtube.com/watch?v=kUzPymWF9VU"
+      "title": "[libreriadigiadaa__] Italia #perteeeeeeeeeeeeeeeeee #book #libri #BookTok #fypppppppppppppp",
+      "url": "https://www.youtube.com/watch?v=H8VgJn1QRgA"
     },
     {
-      "title": "[Nicole] Casella n.3 ✨ del calendario dell’avvento di Felicia Kingsley",
-      "url": "https://www.youtube.com/watch?v=d-TSLdouaMo"
-    },
-    {
-      "title": "[Manuela🩵] #booktok #booktokitalia #bibliomanzia #books #ilmaggiodeilibri #perte #bookbites #bookworm",
-      "url": "https://www.youtube.com/watch?v=bI6RlJWDpLM"
+      "title": "[Essiejk] #bibliomanzia #wattpaditalia #enemiestolovers #booktok #booktube #libridaleggere",
+      "url": "https://www.youtube.com/watch?v=C3BW732W768"
     },
     {
       "title": "[Manga King] New Manhwa of Fall 2026 Vol #2",
@@ -3747,40 +4011,44 @@
       "url": "https://www.youtube.com/watch?v=G9W_tNDw-Vg"
     },
     {
+      "title": "[nhgreads] 10/10 Comics",
+      "url": "https://www.youtube.com/watch?v=zZ9FOXS7pn0"
+    },
+    {
+      "title": "[Captain Diesel's Dojo] Bitter Root Explained: Why This Image Comics Series Is a Modern Comic Book Classic",
+      "url": "https://www.youtube.com/watch?v=w3BN9CdYktY"
+    },
+    {
       "title": "[TheComicBookReport] BATMAN: Detective Comics The New 52 Omnibus Vol. 1 🦇 #comics #dccomics #batman",
       "url": "https://www.youtube.com/watch?v=ycKO0FLvAUU"
-    },
-    {
-      "title": "[TheComicBookReport] HULK: Return of the Monster Omnibus 😱📚 #hulk #marvel #comics",
-      "url": "https://www.youtube.com/watch?v=ZXg1mnX7p_g"
-    },
-    {
-      "title": "[TheComicBookReport] Comic Book Shorts! What would you like to see? 📚🤔 #comics #comicbooks",
-      "url": "https://www.youtube.com/watch?v=1bj7so5-PVs"
     },
     {
       "title": "[TheComicBookReport] What are your HONEST thoughts on the Spider-Man Clone Saga era? 🕷️🕷️ #spiderman #marvel #comics",
       "url": "https://www.youtube.com/watch?v=8NHdmQSl018"
     },
     {
-      "title": "[DANI DARK COMICS] NUOVE LETTURE MARVEL POCKET: #marvel #comics #fumetti #letture #passione #youtube #recensione",
-      "url": "https://www.youtube.com/watch?v=1RDNZEK7PIo"
+      "title": "[TheComicBookReport] HULK: Return of the Monster Omnibus 😱📚 #hulk #marvel #comics",
+      "url": "https://www.youtube.com/watch?v=ZXg1mnX7p_g"
     },
     {
       "title": "[Pandy Pap 🫟] Topolino 3707: perché dovresti leggerlo subito! 🎄📚",
       "url": "https://www.youtube.com/watch?v=Bvlfed3wvv4"
     },
     {
+      "title": "[DANI DARK COMICS] NUOVE LETTURE MARVEL POCKET: #marvel #comics #fumetti #letture #passione #youtube #recensione",
+      "url": "https://www.youtube.com/watch?v=1RDNZEK7PIo"
+    },
+    {
       "title": "[Affari da Nerd] Io sono Doom: la raccolta di fumetti da recuperare per Doomsday!",
       "url": "https://www.youtube.com/watch?v=32wKWmReICs"
     },
     {
-      "title": "[Badaboom Podcast] Some people would murder for art..#patron #ignitionpress #comics #indiecomics #comicsreview",
-      "url": "https://www.youtube.com/watch?v=YxI1ctH7J-Y"
+      "title": "[Marco a Fumetti] FUMETTI DOTTOR DOOM #doom #doomsday #avengersdoomsday #fumetti",
+      "url": "https://www.youtube.com/watch?v=OpGsvV3_Yq8"
     },
     {
-      "title": "[Mariphobia] COME SONO DAVVERO I FUMETTI DEI RAPPER?",
-      "url": "https://www.youtube.com/watch?v=pNvASsoCYGg"
+      "title": "[Etra chan saw it!] A single ray of light shining into days that had been nothing but hell... [Manga Dub]",
+      "url": "https://www.youtube.com/watch?v=kZCMDnagSMU"
     },
     {
       "title": "[Ayasaki-san] [Manga Dub] She bought condoms when I asked for rubber bands... [RomCom]",
@@ -3803,20 +4071,12 @@
       "url": "https://www.youtube.com/watch?v=4xDbhXfb32w"
     },
     {
-      "title": "[Universo Fumetto  (Mad Mitch)] MERITANO? I NUOVI FUMETTI di Edizioni Lancio e la NUOVA linea Sprea Manga #fumetti #manga #sprea",
-      "url": "https://www.youtube.com/watch?v=tKl2w99kGIM"
-    },
-    {
       "title": "[Shibuya Café] FUMETTERIA INSIEME PRIMA DI NATALE",
       "url": "https://www.youtube.com/watch?v=kcgWkGdFBMM"
     },
     {
       "title": "[Aurora Sofia] i miei nuovi disegni manga volti femminili",
       "url": "https://www.youtube.com/watch?v=5xBy3_7hgJU"
-    },
-    {
-      "title": "[Aurora Sofia] 2 nuovi manga: Hanako Kun e Omori",
-      "url": "https://www.youtube.com/watch?v=692mLQR0j_8"
     },
     {
       "title": "[Star Shop] Ecco i nuovi segnalibri magnetici natalizi!",
