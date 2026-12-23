@@ -1,6 +1,6 @@
 {
   "source": "Radar completo v11.0",
-  "updated_at": "2026-12-22T19:55:04.275111+00:00",
+  "updated_at": "2026-12-23T12:15:07.667303+00:00",
   "rankings": [
     {
       "ean": "9788868364748",
@@ -43,34 +43,18 @@
       "source": "libraccio"
     },
     {
-      "ean": "9788850241910",
-      "title": "Fiori per Algernon",
+      "ean": "9788817201254",
+      "title": "La mia storia",
       "author": "",
       "position": 6,
       "category": "generale",
       "source": "libraccio"
     },
     {
-      "ean": "9788817201254",
-      "title": "La mia storia",
+      "ean": "9788850241910",
+      "title": "Fiori per Algernon",
       "author": "",
       "position": 7,
-      "category": "generale",
-      "source": "libraccio"
-    },
-    {
-      "ean": "9788858040591",
-      "title": "Missione Natale. Le mie primissime letture con lupo. Amico lupo",
-      "author": "",
-      "position": 8,
-      "category": "generale",
-      "source": "libraccio"
-    },
-    {
-      "ean": "9788804753858",
-      "title": "Vieni, torniamo a casa",
-      "author": "",
-      "position": 9,
       "category": "generale",
       "source": "libraccio"
     },
@@ -78,21 +62,37 @@
       "ean": "9788826611228",
       "title": "Il diario personale di papa Francesco",
       "author": "",
-      "position": 10,
+      "position": 8,
       "category": "generale",
       "source": "libraccio"
     },
     {
-      "ean": "9791255431640",
-      "title": "Storia della prossima guerra mondiale",
+      "ean": "9788858040591",
+      "title": "Missione Natale. Le mie primissime letture con lupo. Amico lupo",
       "author": "",
-      "position": 11,
+      "position": 9,
+      "category": "generale",
+      "source": "libraccio"
+    },
+    {
+      "ean": "9788804753858",
+      "title": "Vieni, torniamo a casa",
+      "author": "",
+      "position": 10,
       "category": "generale",
       "source": "libraccio"
     },
     {
       "ean": "9788851168506",
       "title": "Orsetto. Sono queste le mie orecchie? Ediz. a colori",
+      "author": "",
+      "position": 11,
+      "category": "generale",
+      "source": "libraccio"
+    },
+    {
+      "ean": "9791255431640",
+      "title": "Storia della prossima guerra mondiale",
       "author": "",
       "position": 12,
       "category": "generale",
@@ -123,16 +123,16 @@
       "source": "libraccio"
     },
     {
-      "ean": "9788863114126",
-      "title": "Memorie del sottosuolo. Ediz. integrale",
+      "ean": "9791259856265",
+      "title": "Quando l'Italia rinacque. Il nostro Rinascimento",
       "author": "",
       "position": 16,
       "category": "generale",
       "source": "libraccio"
     },
     {
-      "ean": "9791259856265",
-      "title": "Quando l'Italia rinacque. Il nostro Rinascimento",
+      "ean": "9788863114126",
+      "title": "Memorie del sottosuolo. Ediz. integrale",
       "author": "",
       "position": 17,
       "category": "generale",
@@ -155,8 +155,8 @@
       "source": "libraccio"
     },
     {
-      "ean": "9788863113853",
-      "title": "I fratelli Karamazov. Ediz. integrale",
+      "ean": "9788806266851",
+      "title": "La vita s'impara",
       "author": "",
       "position": 20,
       "category": "generale",
@@ -395,8 +395,8 @@
       "source": "libraccio"
     },
     {
-      "ean": "9788869800825",
-      "title": "Il racconto dell'ancella",
+      "ean": "9788863115666",
+      "title": "La morte di Ivan Il'ic. Ediz. integrale",
       "author": "",
       "position": 30,
       "category": "narrativa",
@@ -483,18 +483,10 @@
       "source": "libraccio"
     },
     {
-      "ean": "9781409515449",
-      "title": "Il mio primo carezzalibro. Ediz. illustrata",
-      "author": "",
-      "position": 11,
-      "category": "bambini_ragazzi",
-      "source": "libraccio"
-    },
-    {
       "ean": "9781409515470",
       "title": "Atlante illustrato. Ediz. a colori. Con ...",
       "author": "",
-      "position": 12,
+      "position": 11,
       "category": "bambini_ragazzi",
       "source": "libraccio"
     },
@@ -502,7 +494,7 @@
       "ean": "9781409530046",
       "title": "Le fiabe dei fratelli Grimm. Ediz. illus...",
       "author": "",
-      "position": 13,
+      "position": 12,
       "category": "bambini_ragazzi",
       "source": "libraccio"
     },
@@ -510,7 +502,7 @@
       "ean": "9781409542544",
       "title": "Il corpo umano. Ediz. illustrata",
       "author": "",
-      "position": 14,
+      "position": 13,
       "category": "bambini_ragazzi",
       "source": "libraccio"
     },
@@ -518,13 +510,21 @@
       "ean": "9781409560128",
       "title": "Il grande libro dei labirinti. Ediz. ill...",
       "author": "",
-      "position": 15,
+      "position": 14,
       "category": "bambini_ragazzi",
       "source": "libraccio"
     },
     {
       "ean": "9781409561712",
       "title": "Storie illustrate dai miti greci. Ediz. ...",
+      "author": "",
+      "position": 15,
+      "category": "bambini_ragazzi",
+      "source": "libraccio"
+    },
+    {
+      "ean": "9781409578390",
+      "title": "La nascita di Gesù. Ediz. illustrata",
       "author": "",
       "position": 16,
       "category": "bambini_ragazzi",
@@ -723,16 +723,16 @@
       "source": "libraccio"
     },
     {
-      "ean": "9788893097192",
-      "title": "Natale a Hogwarts. Lego Harry Potter. Co...",
+      "ean": "9788867908356",
+      "title": "Miss kappa da ridere",
       "author": "",
       "position": 41,
       "category": "bambini_ragazzi",
       "source": "libraccio"
     },
     {
-      "ean": "9788891586261",
-      "title": "La fattoria. Le mie prime 100 parole da ...",
+      "ean": "9788893097192",
+      "title": "Natale a Hogwarts. Lego Harry Potter. Co...",
       "author": "",
       "position": 42,
       "category": "bambini_ragazzi",
@@ -971,10 +971,18 @@
       "source": "libraccio"
     },
     {
+      "ean": "9788864201917",
+      "title": "One piece. New edition. Vol. 5",
+      "author": "",
+      "position": 30,
+      "category": "fumetti",
+      "source": "libraccio"
+    },
+    {
       "ean": "9788828756323",
       "title": "Jujutsu Kaisen. Sorcery Fight. Vol. 21: ...",
       "author": "",
-      "position": 30,
+      "position": 31,
       "category": "fumetti",
       "source": "libraccio"
     },
@@ -982,7 +990,7 @@
       "ean": "9788828770572",
       "title": "Jujutsu Kaisen. Sorcery Fight. Vol. 22: ...",
       "author": "",
-      "position": 31,
+      "position": 32,
       "category": "fumetti",
       "source": "libraccio"
     },
@@ -990,21 +998,13 @@
       "ean": "9788864201900",
       "title": "One piece. New edition. Vol. 4",
       "author": "",
-      "position": 32,
-      "category": "fumetti",
-      "source": "libraccio"
-    },
-    {
-      "ean": "9788864201917",
-      "title": "One piece. New edition. Vol. 5",
-      "author": "",
       "position": 33,
       "category": "fumetti",
       "source": "libraccio"
     },
     {
-      "ean": "9791221961300",
-      "title": "Spy x Family. Vol. 17",
+      "ean": "9788864201870",
+      "title": "One piece. New edition. Vol. 1",
       "author": "",
       "position": 34,
       "category": "fumetti",
@@ -1275,8 +1275,8 @@
       "source": "libraccio"
     },
     {
-      "ean": "9788858155325",
-      "title": "San Francesco",
+      "ean": "9788817065894",
+      "title": "Inchiesta su Maria. La storia vera della...",
       "author": "",
       "position": 34,
       "category": "religione",
@@ -1299,16 +1299,16 @@
       "source": "libraccio"
     },
     {
-      "ean": "9788868574734",
-      "title": "Tra guerra e pace. I Natali che hanno fa...",
+      "ean": "9788804745440",
+      "title": "Profondo come il mare, leggero come il c...",
       "author": "",
       "position": 37,
       "category": "religione",
       "source": "libraccio"
     },
     {
-      "ean": "9788804745440",
-      "title": "Profondo come il mare, leggero come il c...",
+      "ean": "9788851141356",
+      "title": "I giorni del sacro. I riti e le feste de...",
       "author": "",
       "position": 38,
       "category": "religione",
@@ -2501,30 +2501,6 @@
       "source": "sigeric"
     },
     {
-      "title": "Mercatino produttori Fivizzano",
-      "date": null,
-      "url": "https://visitlunigiana.it/events/mercatino-produttori-fivizzano/",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "I Presepi di Folegnano",
-      "date": null,
-      "url": "https://visitlunigiana.it/events/i-presepi-di-folegnano-2026/",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "Presepe artistico e meccanico di Pallerone",
-      "date": null,
-      "url": "https://visitlunigiana.it/events/presepe-artistico-e-meccanico-di-pallerone-2026/",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "Concerto di Musica Barocca",
-      "date": null,
-      "url": "https://visitlunigiana.it/events/concerto-di-musica-barocca-2/",
-      "source": "visitlunigiana"
-    },
-    {
       "title": "Mercatino produttori di Aulla",
       "date": null,
       "url": "https://visitlunigiana.it/events/mercatino-produttori-di-aulla/",
@@ -2570,6 +2546,30 @@
       "title": "Presepe artistico e meccanico di Pallerone",
       "date": null,
       "url": "https://visitlunigiana.it/events/presepe-artistico-e-meccanico-di-pallerone-2026/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "I Presepi di Folegnano",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/i-presepi-di-folegnano-2026/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "Presepe meccanico di Viano",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/presepe-meccanico-di-viano-2026/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "Presepe artistico e meccanico di Pallerone",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/presepe-artistico-e-meccanico-di-pallerone-2026/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "Presepe Vivente di Equi Terme 2026",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/presepe-vivente-di-equi-terme-2026/",
       "source": "visitlunigiana"
     },
     {
@@ -3607,13 +3607,25 @@
     {
       "title": "Eventi in Lunigiana",
       "date": null,
-      "url": "https://cdnlunigiana2-202f8.kxcdn.com/wp-content/uploads/2026/12/BF482D62-2C34-456B-93D1-3B6436CAD9042026-12-20_09-57-25_891.jpeg",
+      "url": "https://cdnlunigiana2-202f8.kxcdn.com/wp-content/uploads/2026/12/IMG_3108.jpeg",
       "source": "lunigianaworld"
     },
     {
       "title": "Categorie Eventi",
       "date": null,
-      "url": "https://cdnlunigiana2-202f8.kxcdn.com/wp-content/uploads/2026/12/BF482D62-2C34-456B-93D1-3B6436CAD9042026-12-20_09-57-25_891.jpeg",
+      "url": "https://cdnlunigiana2-202f8.kxcdn.com/wp-content/uploads/2026/12/IMG_3108.jpeg",
+      "source": "lunigianaworld"
+    },
+    {
+      "title": "Stagione teatrale al Teatro della Rosa",
+      "date": null,
+      "url": "https://cdnlunigiana2-202f8.kxcdn.com/wp-content/uploads/2026/11/IMG_3108-1.jpeg",
+      "source": "lunigianaworld"
+    },
+    {
+      "title": "Corso di dialetto pontremolese",
+      "date": null,
+      "url": "https://cdnlunigiana2-202f8.kxcdn.com/wp-content/uploads/2026/11/2026-11-04_11-03-25_369.jpeg",
       "source": "lunigianaworld"
     },
     {
@@ -3626,6 +3638,18 @@
       "title": "9a Edizione di Dolce e Farina",
       "date": null,
       "url": "https://cdnlunigiana2-202f8.kxcdn.com/wp-content/uploads/2026/12/IMG_3059.jpeg",
+      "source": "lunigianaworld"
+    },
+    {
+      "title": "Presepe Meccanico di Viano",
+      "date": null,
+      "url": "https://cdnlunigiana2-202f8.kxcdn.com/wp-content/uploads/2026/12/IMG_2809.jpeg",
+      "source": "lunigianaworld"
+    },
+    {
+      "title": "La Magica Casa di Babbo Natale",
+      "date": null,
+      "url": "https://cdnlunigiana2-202f8.kxcdn.com/wp-content/uploads/2026/11/2026-11-10_23-22-38_723.jpeg",
       "source": "lunigianaworld"
     },
     {
@@ -3653,21 +3677,15 @@
       "source": "lunigianaworld"
     },
     {
-      "title": "Partita di basket e tombolata",
-      "date": null,
-      "url": "https://cdnlunigiana2-202f8.kxcdn.com/wp-content/uploads/2026/12/BA39C825-567B-4D7F-A2DF-B2BB8F9C848C2026-12-20_09-55-27_224.jpeg",
-      "source": "lunigianaworld"
-    },
-    {
       "title": "Apericinema a Officine Tok",
       "date": null,
       "url": "https://cdnlunigiana2-202f8.kxcdn.com/wp-content/uploads/2026/12/93B712A9-603B-4E11-963E-D2A9E5AE16792026-12-21_21-56-37_366.jpeg",
       "source": "lunigianaworld"
     },
     {
-      "title": "Presepe Vivente di Vico – Bagnone",
+      "title": "Partita di basket e tombolata",
       "date": null,
-      "url": "https://cdnlunigiana2-202f8.kxcdn.com/wp-content/uploads/2026/12/196e74c6-8d1a-4190-a90c-bcc837e353b4.jpeg",
+      "url": "https://cdnlunigiana2-202f8.kxcdn.com/wp-content/uploads/2026/12/BA39C825-567B-4D7F-A2DF-B2BB8F9C848C2026-12-20_09-55-27_224.jpeg",
       "source": "lunigianaworld"
     },
     {
@@ -3677,9 +3695,27 @@
       "source": "lunigianaworld"
     },
     {
+      "title": "Presepe Vivente di Vico – Bagnone",
+      "date": null,
+      "url": "https://cdnlunigiana2-202f8.kxcdn.com/wp-content/uploads/2026/12/196e74c6-8d1a-4190-a90c-bcc837e353b4.jpeg",
+      "source": "lunigianaworld"
+    },
+    {
+      "title": "Visite guidate a Villa Dosi Delfini",
+      "date": null,
+      "url": "https://cdnlunigiana2-202f8.kxcdn.com/wp-content/uploads/2026/01/WhatsApp-Image-2026-01-03-at-23.38.22.jpeg",
+      "source": "lunigianaworld"
+    },
+    {
       "title": "Capodanno Resistente",
       "date": null,
       "url": "https://cdnlunigiana2-202f8.kxcdn.com/wp-content/uploads/2026/12/IMG_3052.jpeg",
+      "source": "lunigianaworld"
+    },
+    {
+      "title": "Concerto di Natale",
+      "date": null,
+      "url": "https://cdnlunigiana2-202f8.kxcdn.com/wp-content/uploads/2026/12/E527F955-14C5-4B92-BD69-192CD8C9A1582026-12-22_20-50-06_606.jpeg",
       "source": "lunigianaworld"
     },
     {
@@ -3689,27 +3725,57 @@
       "source": "lunigianaworld"
     },
     {
-      "title": "Christmas Party al Country club",
-      "date": null,
-      "url": "https://cdnlunigiana2-202f8.kxcdn.com/wp-content/uploads/2026/12/482EC202-CAEB-4B36-9E35-2DC48798D97B.jpeg",
-      "source": "lunigianaworld"
-    },
-    {
       "title": "Concerto di Natale a Bagnone",
       "date": null,
       "url": "https://cdnlunigiana2-202f8.kxcdn.com/wp-content/uploads/2026/12/IMG_3061.jpeg",
       "source": "lunigianaworld"
     },
     {
+      "title": "Christmas Party al Country club",
+      "date": null,
+      "url": "https://cdnlunigiana2-202f8.kxcdn.com/wp-content/uploads/2026/12/482EC202-CAEB-4B36-9E35-2DC48798D97B.jpeg",
+      "source": "lunigianaworld"
+    },
+    {
+      "title": "Visite guidate al Museo Diocesano di Pontremoli",
+      "date": null,
+      "url": "https://cdnlunigiana2-202f8.kxcdn.com/wp-content/uploads/2026/01/WhatsApp-Image-2026-01-03-at-23.38.21.jpeg",
+      "source": "lunigianaworld"
+    },
+    {
+      "title": "Visite guidate alla Fortezza della Brunella",
+      "date": null,
+      "url": "https://cdnlunigiana2-202f8.kxcdn.com/wp-content/uploads/2026/01/WhatsApp-Image-2026-01-07-at-20.54.57.jpeg",
+      "source": "lunigianaworld"
+    },
+    {
       "title": "Teatro nelle Foglie ad Aulla",
       "date": null,
-      "url": "https://cdnlunigiana2-202f8.kxcdn.com/wp-content/uploads/2026/12/1EC0D7FB-6099-4182-B01A-3750C656D4142026-12-03_20-18-07_473.jpeg",
+      "url": "https://cdnlunigiana2-202f8.kxcdn.com/wp-content/uploads/2026/12/IMG_3109.jpeg",
+      "source": "lunigianaworld"
+    },
+    {
+      "title": "Il villaggio di Natale di Mulazzo",
+      "date": null,
+      "url": "https://cdnlunigiana2-202f8.kxcdn.com/wp-content/uploads/2026/11/2026-11-18_22-22-15_062.jpeg",
+      "source": "lunigianaworld"
+    },
+    {
+      "title": "Visita alle Grotte di Equi Terme",
+      "date": null,
+      "url": "https://cdnlunigiana2-202f8.kxcdn.com/wp-content/uploads/2026/04/2026-04-01_09-35-22_187.jpeg",
       "source": "lunigianaworld"
     },
     {
       "title": "Presepe Vivente di Equi Terme",
       "date": null,
       "url": "https://cdnlunigiana2-202f8.kxcdn.com/wp-content/uploads/2026/11/2026-11-10_23-23-38_610.jpeg",
+      "source": "lunigianaworld"
+    },
+    {
+      "title": "Presentazione almanacco Pontremolese",
+      "date": null,
+      "url": "https://cdnlunigiana2-202f8.kxcdn.com/wp-content/uploads/2026/12/ECB8B837-D9E2-4B8D-BCB8-C9038F2322602026-12-22_20-49-14_686.jpeg",
       "source": "lunigianaworld"
     },
     {
@@ -3725,21 +3791,15 @@
       "source": "lunigianaworld"
     },
     {
-      "title": "Concerto della Filarmonica Albianese",
-      "date": null,
-      "url": "https://cdnlunigiana2-202f8.kxcdn.com/wp-content/uploads/2026/12/IMG_2806.jpeg",
-      "source": "lunigianaworld"
-    },
-    {
       "title": "Winter Nemoland christmas party",
       "date": null,
       "url": "https://cdnlunigiana2-202f8.kxcdn.com/wp-content/uploads/2026/12/IMG_3363.jpeg",
       "source": "lunigianaworld"
     },
     {
-      "title": "Serata di musica Barocca",
+      "title": "Concerto della Filarmonica Albianese",
       "date": null,
-      "url": "https://cdnlunigiana2-202f8.kxcdn.com/wp-content/uploads/2026/12/IMG_3066.jpeg",
+      "url": "https://cdnlunigiana2-202f8.kxcdn.com/wp-content/uploads/2026/12/IMG_2806.jpeg",
       "source": "lunigianaworld"
     },
     {
@@ -3755,9 +3815,9 @@
       "source": "lunigianaworld"
     },
     {
-      "title": "Presepe Meccanico di Viano",
+      "title": "Presepe Meccanico di Pallerone",
       "date": null,
-      "url": "https://cdnlunigiana2-202f8.kxcdn.com/wp-content/uploads/2026/12/IMG_2809.jpeg",
+      "url": "https://cdnlunigiana2-202f8.kxcdn.com/wp-content/uploads/2026/12/626FDCBF-CF0F-4293-A8AA-EC1C0D5E17212026-12-01_16-34-16_000.jpeg",
       "source": "lunigianaworld"
     },
     {
@@ -3765,142 +3825,23 @@
       "date": null,
       "url": "https://cdnlunigiana2-202f8.kxcdn.com/wp-content/uploads/2026/12/19E2D412-680D-49B3-8368-62779CCE22532026-12-21_21-56-24_437.jpeg",
       "source": "lunigianaworld"
-    },
-    {
-      "title": "Presepe Meccanico di Pallerone",
-      "date": null,
-      "url": "https://cdnlunigiana2-202f8.kxcdn.com/wp-content/uploads/2026/12/626FDCBF-CF0F-4293-A8AA-EC1C0D5E17212026-12-01_16-34-16_000.jpeg",
-      "source": "lunigianaworld"
-    },
-    {
-      "title": "Stagione teatrale al Teatro della Rosa",
-      "date": null,
-      "url": "",
-      "source": "lunigianaworld"
-    },
-    {
-      "title": "Il villaggio di Natale di Mulazzo",
-      "date": null,
-      "url": "https://cdnlunigiana2-202f8.kxcdn.com/wp-content/uploads/2026/11/2026-11-18_22-22-15_062.jpeg",
-      "source": "lunigianaworld"
-    },
-    {
-      "title": "La Magica Casa di Babbo Natale",
-      "date": null,
-      "url": "https://cdnlunigiana2-202f8.kxcdn.com/wp-content/uploads/2026/11/2026-11-10_23-22-38_723.jpeg",
-      "source": "lunigianaworld"
-    },
-    {
-      "title": "Corso di dialetto pontremolese",
-      "date": null,
-      "url": "https://cdnlunigiana2-202f8.kxcdn.com/wp-content/uploads/2026/11/2026-11-04_11-03-25_369.jpeg",
-      "source": "lunigianaworld"
-    },
-    {
-      "title": "Visita alle Grotte di Equi Terme",
-      "date": null,
-      "url": "https://cdnlunigiana2-202f8.kxcdn.com/wp-content/uploads/2026/04/2026-04-01_09-35-22_187.jpeg",
-      "source": "lunigianaworld"
-    },
-    {
-      "title": "Visite guidate alla Fortezza della Brunella",
-      "date": null,
-      "url": "https://cdnlunigiana2-202f8.kxcdn.com/wp-content/uploads/2026/01/WhatsApp-Image-2026-01-07-at-20.54.57.jpeg",
-      "source": "lunigianaworld"
-    },
-    {
-      "title": "Visite guidate a Villa Dosi Delfini",
-      "date": null,
-      "url": "https://cdnlunigiana2-202f8.kxcdn.com/wp-content/uploads/2026/01/WhatsApp-Image-2026-01-03-at-23.38.22.jpeg",
-      "source": "lunigianaworld"
-    },
-    {
-      "title": "Visite guidate al Museo Diocesano di Pontremoli",
-      "date": null,
-      "url": "https://cdnlunigiana2-202f8.kxcdn.com/wp-content/uploads/2026/01/WhatsApp-Image-2026-01-03-at-23.38.21.jpeg",
-      "source": "lunigianaworld"
     }
   ],
   "manga_trends": [
     {
-      "title": "Lucca Comics & Games 2026: Masterclass di Yoshinori Kitase",
+      "title": "World Trigger 1st Season: rivelata la data di uscita del REBOOT Project",
       "source": "animeclick",
-      "url": "https://www.animeclick.it/news/112468-lucca-comics-games-2026-masterclass-di-yoshinori-kitase"
+      "url": "https://www.animeclick.it/news/112617-world-trigger-1st-season-rivelata-la-data-di-uscita-del-reboot-project"
     },
     {
-      "title": "Xbox Game Pass: ecco i giochi in arrivo a gennaio 2027 e la demo di Stranger Than Heaven",
+      "title": "Anime Preview: novità per SpyxFamily, Witch Watch e altri anime",
       "source": "animeclick",
-      "url": "https://www.animeclick.it/news/112083-xbox-game-pass-i-giochi-confermati-in-arrivo-a-novembre-2026"
+      "url": "https://www.animeclick.it/news/112630-anime-preview-novita-per-spyxfamily-witch-watch-e-altri-anime"
     },
     {
-      "title": "Jump Festa 2027: il programma dell'evento",
+      "title": "Getting Shots on a Frying Pan: trailer e altre novità per l'anime",
       "source": "animeclick",
-      "url": "https://www.animeclick.it/news/112575-jump-festa-2027-il-programma-dell-evento"
-    },
-    {
-      "title": "Pikmin 4 – Nintendo Switch 2 Edition + Accademia Dandori: La Recensione",
-      "source": "animeclick",
-      "url": "https://www.animeclick.it/news/112507-pikmin-4-%25e2%2580%2593-nintendo-switch-2-edition-accademia-dandori-la-recensione"
-    },
-    {
-      "title": "Nintendo dichiara guerra allo shovelware: nuove regole per ripulire l'eShop di Switch 2",
-      "source": "animeclick",
-      "url": "https://www.animeclick.it/news/112603-nintendo-dichiara-guerra-allo-shovelware-nuove-regole-per-ripulire-leshop-di-switch-2"
-    },
-    {
-      "title": "Kono Manga ga Sugoi! 2027: ecco i vincitori di quest'anno",
-      "source": "animeclick",
-      "url": "https://www.animeclick.it/news/112578-kono-manga-ga-sugoi-2027-ecco-i-vincitori-di-questanno"
-    },
-    {
-      "title": "Jujutsu Kaisen 4: The Culling Game Part 2 debutta a ottobre 2027 - teaser video e nuovi doppiatori",
-      "source": "animeclick",
-      "url": "https://www.animeclick.it/news/112613-jujutsu-kaisen-4-the-culling-game-part-2-debutta-a-ottobre-2027-teaser-video-e-nuovi-doppiatori"
-    },
-    {
-      "title": "Girl Meets Rock!: il pluripremiato manga musicale avrà un adattamento anime a luglio",
-      "source": "animeclick",
-      "url": "https://www.animeclick.it/news/112564-girl-meets-rock-il-pluripremiato-manga-musicale-avra-un-adattamento-anime-a-luglio"
-    },
-    {
-      "title": "Anime Preview: novità per Code Geass Star Chaser Aspal e Patlabor EZY",
-      "source": "animeclick",
-      "url": "https://www.animeclick.it/news/112454-anime-preview-novita-per-code-geass-star-chaser-aspal-e-patlabor-ezy"
-    },
-    {
-      "title": "Anime Preview: adattamento animato per Walking Home With You e altro",
-      "source": "animeclick",
-      "url": "https://www.animeclick.it/news/112591-anime-preview-adattamento-animato-per-walking-home-with-you-e-altro"
-    },
-    {
-      "title": "Naruto Shadow Rising: il nuovo manga di Kishimoto debutterà su Weekly Shonen Jump nel 2027",
-      "source": "animeclick",
-      "url": "https://www.animeclick.it/news/112618-naruto"
-    },
-    {
-      "title": "Crunchyroll annuncia il palinsesto dell'inverno 2027 e nuovi doppiaggi",
-      "source": "animeclick",
-      "url": "https://www.animeclick.it/news/112585-crunchyroll-annuncia-il-palinsesto-dell-inverno-2027-e-nuovi-doppiaggi"
-    },
-    {
-      "title": "Kagurabachi: trailer per l'anime in arrivo il prossimo aprile",
-      "source": "animeclick",
-      "url": "https://www.animeclick.it/news/112612-kagurabachi-trailer-per-l-anime-in-arrivo-il-prossimo-aprile"
-    },
-    {
-      "title": "Drunken Goddess Reflux: il titolo indie a base di shottini fa impazzire il web",
-      "source": "animeclick",
-      "url": "https://www.animeclick.it/news/112590-drunken-goddess-reflux-il-titolo-indie-a-base-di-shottini-fa-impazzire-il-web"
-    },
-    {
-      "title": "Steam, boom di giochi nel 2026: 35.000 uscite e il caso Slotbound",
-      "source": "animeclick",
-      "url": "https://www.animeclick.it/news/112643-steam-boom-di-giochi-nel-2026-35000-uscite-e-il-caso-slotbound"
-    },
-    {
-      "title": "Haikyū!!: il secondo film uscirà in Giappone il 4 giugno con una sorpresa",
-      "source": "animeclick",
-      "url": "https://www.animeclick.it/news/112628-haikyu-il-secondo-film-uscira-in-giappone-il-4-giugno-con-una-sorpresa"
+      "url": "https://www.animeclick.it/news/112573-getting-shots-on-a-frying-pan-trailer-e-altre-novita-per-l-anime"
     },
     {
       "title": "Heavily Armed High School Girls: trailer per l'anime original",
@@ -3908,19 +3849,9 @@
       "url": "https://www.animeclick.it/news/112601-heavily-armed-high-school-girls-trailer-per-lanime-original"
     },
     {
-      "title": "Star Comics: le novità previste per marzo dall'anteprima dell'editore",
+      "title": "Anime Preview: trailer per BanG Dream!, Pole Princess!! e molto altro",
       "source": "animeclick",
-      "url": "https://www.animeclick.it/news/112608-star-comics-le-novita-previste-per-marzo-dall-anteprima-dell-editore"
-    },
-    {
-      "title": "The Walking Dead diventa anime: AMC ordina una serie ambientata a Tokyo",
-      "source": "animeclick",
-      "url": "https://www.animeclick.it/news/112579-the-walking-dead-diventa-anime-amc-ordina-una-serie-ambientata-a-tokyo"
-    },
-    {
-      "title": "Anime Preview: trailer per Shangri-La Frontier 3, Bless e molto altro",
-      "source": "animeclick",
-      "url": "https://www.animeclick.it/news/112567-anime-preview-trailer-per-shangri-la-frontier-3-bless-e-molto-altro"
+      "url": "https://www.animeclick.it/news/112599-anime-preview-trailer-per-bang-dream-pole-princess-e-molto-altro"
     },
     {
       "title": "Gintama the Movie 2026: Yoshiwara in fiamme - il film arriverà nei cinema italiani a gennaio",
@@ -3928,14 +3859,34 @@
       "url": "https://www.animeclick.it/news/112592-gintama-the-movie-2026-yoshiwara-in-fiamme-il-film-arrivera-nei-cinema-italiani-a-gennaio"
     },
     {
-      "title": "Il remake di Tales of the Abyss non avrà la scena alle terme: il produttore spiega perché",
+      "title": "Anime Preview: annunci per Star Tripper, Black Night Parade e molto altro",
       "source": "animeclick",
-      "url": "https://www.animeclick.it/news/112580-il-remake-di-tales-of-the-abyss-non-avra-la-scena-alle-terme-il-produttore-spiega-perche"
+      "url": "https://www.animeclick.it/news/112640-anime-preview-annunci-per-star-tripper-black-night-parade-e-molto-altro"
     },
     {
-      "title": "McDonald's Japan lancia il Demon Slayer Crew Set con Tanjiro, Zenitsu e Inosuke",
+      "title": "Anime Preview: trailer per la seconda stagione di Yaiba: Samurai Legend, The Cat and the Dragon e molto altro",
       "source": "animeclick",
-      "url": "https://www.animeclick.it/news/112596-mcdonalds-japan-lancia-il-demon-slayer-crew-set-con-tanjiro-zenitsu-e-inosuke"
+      "url": "https://www.animeclick.it/news/112588-anime-preview-trailer-per-la-seconda-stagione-di-yaiba-samurai-legend-the-cat-and-the-dragon-e-molto-altro"
+    },
+    {
+      "title": "Anime Preview: adattamento animato per Walking Home With You e altro",
+      "source": "animeclick",
+      "url": "https://www.animeclick.it/news/112591-anime-preview-adattamento-animato-per-walking-home-with-you-e-altro"
+    },
+    {
+      "title": "Anime Preview: novità per Code Geass Star Chaser Aspal e Patlabor EZY",
+      "source": "animeclick",
+      "url": "https://www.animeclick.it/news/112454-anime-preview-novita-per-code-geass-star-chaser-aspal-e-patlabor-ezy"
+    },
+    {
+      "title": "PlayStation, la sfida dei costi: giochi più contenuti e aiuto dell’IA",
+      "source": "animeclick",
+      "url": "https://www.animeclick.it/news/112577-playstation-la-sfida-dei-costi-giochi-piu-contenuti-e-aiuto-dell%25e2%2580%2599ia"
+    },
+    {
+      "title": "Ultimate Exorcist Kiyoshi: in arrivo l'anime sull'esorcista edito da J-POP",
+      "source": "animeclick",
+      "url": "https://www.animeclick.it/news/112570-ultimate-exorcist-kiyoshi-in-arrivo-lanime-sullesorcista-edito-da-j-pop"
     },
     {
       "title": "Chainsaw Man: l'anime tornerà nell'estate 2027 con l'Arco degli Assassini",
@@ -3943,34 +3894,89 @@
       "url": "https://www.animeclick.it/news/112627-chainsaw-man-lanime-tornera-nellestate-2027-con-larco-degli-assassini"
     },
     {
-      "title": "The Legend of Zelda: ecco il trailer del film in uscita ad aprile 2027",
+      "title": "Girl Meets Rock!: il pluripremiato manga musicale avrà un adattamento anime a luglio",
       "source": "animeclick",
-      "url": "https://www.animeclick.it/news/112646-the-legend-of-zelda-ecco-il-trailer-del-film-in-uscita-ad-aprile-2027"
+      "url": "https://www.animeclick.it/news/112564-girl-meets-rock-il-pluripremiato-manga-musicale-avra-un-adattamento-anime-a-luglio"
     },
     {
-      "title": "Non solo anime: tornano Fallout  e Secret Level",
+      "title": "Jump Festa 2027: il programma dell'evento",
       "source": "animeclick",
-      "url": "https://www.animeclick.it/news/112558-non-solo-anime-tornano-fallout-e-secret-level"
+      "url": "https://www.animeclick.it/news/112575-jump-festa-2027-il-programma-dell-evento"
     },
     {
-      "title": "Box Office Giappone: Vivant ancora in vetta, debutta il film de Il monologo della speziale",
+      "title": "Suikoden Star Leap: bonus per chi fa la pre-registrazione al negozio",
       "source": "animeclick",
-      "url": "https://www.animeclick.it/news/112597-box-office-giappone-vivant-ancora-in-vetta-debutta-il-film-de-il-monologo-della-speziale"
+      "url": "https://www.animeclick.it/news/112582-suikoden-star-leap-bonus-per-chi-fa-la-pre-registrazione-al-negozio"
     },
     {
-      "title": "Tales of Reincarnation in Maydare: The World's Worst Witch: in arrivo la serie anime",
+      "title": "Lucca Comics & Games 2026: Press cafè e incontro con Hideki Kamiya",
       "source": "animeclick",
-      "url": "https://www.animeclick.it/news/112587-tales-of-reincarnation-in-maydare-the-worlds-worst-witch-in-arrivo-la-serie-anime"
+      "url": "https://www.animeclick.it/news/112250-lucca-comics-games-2026-press-cafe-e-incontro-con-hideki-kamiya"
     },
     {
-      "title": "Anime e videogiochi trainano il Giappone: record da 37 miliardi di euro all'estero nel 2025",
+      "title": "Kagurabachi: trailer per l'anime in arrivo il prossimo aprile",
       "source": "animeclick",
-      "url": "https://www.animeclick.it/news/112647-anime-e-videogiochi-trainano-il-giappone-record-da-37-miliardi-di-euro-allestero-nel-2025"
+      "url": "https://www.animeclick.it/news/112612-kagurabachi-trailer-per-l-anime-in-arrivo-il-prossimo-aprile"
+    },
+    {
+      "title": "L'Attacco dei Giganti sbarca a Hollywood: Warner Bros. al lavoro sul film live-action",
+      "source": "animeclick",
+      "url": "https://www.animeclick.it/news/112607-lattacco-dei-giganti-sbarca-a-hollywood-warner-bros-al-lavoro-sul-film-live-action"
+    },
+    {
+      "title": "Anteprima 424: annunci e altre novità per Planet Manga",
+      "source": "animeclick",
+      "url": "https://www.animeclick.it/news/112581-anteprima-424-annunci-e-altre-novita-per-planet-manga"
+    },
+    {
+      "title": "PlayStation: due giochi Xbox nella top 5 dei preordini del 2027",
+      "source": "animeclick",
+      "url": "https://www.animeclick.it/news/112642-playstation-ha-due-giochi-xbox-nella-top-5-dei-preordini-del-2027"
+    },
+    {
+      "title": "Drunken Goddess Reflux: il titolo indie a base di shottini fa impazzire il web",
+      "source": "animeclick",
+      "url": "https://www.animeclick.it/news/112590-drunken-goddess-reflux-il-titolo-indie-a-base-di-shottini-fa-impazzire-il-web"
+    },
+    {
+      "title": "Naruto Shadow Rising: il nuovo manga di Kishimoto debutterà su Weekly Shonen Jump nel 2027",
+      "source": "animeclick",
+      "url": "https://www.animeclick.it/news/112618-naruto"
     },
     {
       "title": "Un mangaka giapponese confessa di aver usato l’IA e si scusa preventivamente con i fan",
       "source": "animeclick",
       "url": "https://www.animeclick.it/news/112641-un-mangaka-giapponese-confessa-di-aver-usato-l%25e2%2580%2599ia-e-si-scusa-preventivamente-con-i-fan"
+    },
+    {
+      "title": "Anime Preview: novità per One Piece, Tutor Hitman Reborn e altro ancora",
+      "source": "animeclick",
+      "url": "https://www.animeclick.it/news/112629-anime-preview-novita-per-one-piece-tutor-hitman-reborn-e-altro-ancora"
+    },
+    {
+      "title": "Naruto Card Game: data di lancio e mazzi introduttivi svelati al Jump Festa",
+      "source": "animeclick",
+      "url": "https://www.animeclick.it/news/112624-naruto-card-game-data-di-lancio-e-mazzi-introduttivi-svelati-al-jump-festa"
+    },
+    {
+      "title": "The Legend of Zelda: ecco il trailer del film in uscita ad aprile 2027",
+      "source": "animeclick",
+      "url": "https://www.animeclick.it/news/112646-the-legend-of-zelda-ecco-il-trailer-del-film-in-uscita-ad-aprile-2027"
+    },
+    {
+      "title": "Haikyū!!: il secondo film uscirà in Giappone il 4 giugno con una sorpresa",
+      "source": "animeclick",
+      "url": "https://www.animeclick.it/news/112628-haikyu-il-secondo-film-uscira-in-giappone-il-4-giugno-con-una-sorpresa"
+    },
+    {
+      "title": "Kadokawa e Mantra provano l'IA per tradurre in inglese oltre 60.000 pagine di manga",
+      "source": "animeclick",
+      "url": "https://www.animeclick.it/news/112644-kadokawa-e-mantra-provano-lia-per-tradurre-in-inglese-oltre-60000-pagine-di-manga"
+    },
+    {
+      "title": "Dan Da Dan: terza stagione a luglio 2027 e un film nel 2028 sull'arco di Zuma",
+      "source": "animeclick",
+      "url": "https://www.animeclick.it/news/112626-dandadan"
     }
   ],
   "youtube_trends": [
@@ -3991,20 +3997,16 @@
       "url": "https://www.youtube.com/watch?v=Vhfb7G1-QCo"
     },
     {
-      "title": "[mmarti nao] Ti giudico in base a DOVE LEGGI! #booktok #booktube #perte #books #tigiudico #leggere #libro",
-      "url": "https://www.youtube.com/watch?v=0yD0mCAY1R0"
-    },
-    {
       "title": "[Yves B. Hawke] Partners in crush su wattpad #bibliomancy #bibliomanzia #booktok #wattpad #wattpaditalia",
       "url": "https://www.youtube.com/watch?v=wV8fQc53IKI"
     },
     {
-      "title": "[𐙚 Altomare] Evidence of you su Wattpad #bibliomanzia #wattpaditalia #booktok #books #bibliomancy #wattpad",
-      "url": "https://www.youtube.com/watch?v=edvdhGYMD8w"
-    },
-    {
       "title": "[Me and Books] #bookstagram #books #booktok #booktube #booktubeitalia",
       "url": "https://www.youtube.com/watch?v=FUKxBmzggsk"
+    },
+    {
+      "title": "[𐙚 Altomare] Evidence of you su Wattpad #bibliomanzia #wattpaditalia #booktok #books #bibliomancy #wattpad",
+      "url": "https://www.youtube.com/watch?v=edvdhGYMD8w"
     },
     {
       "title": "[Niki’s reads] A grande richiesta la mamma in libreria 😂 #booktok #booktokitalia #libri #booktube",
@@ -4015,24 +4017,28 @@
       "url": "https://www.youtube.com/watch?v=bI6RlJWDpLM"
     },
     {
+      "title": "[tricelblossom] #booktok #consigliostoriewattpad #wattpad #wattpaditalia #wattpadviral #booktokita #consigliolibri",
+      "url": "https://www.youtube.com/watch?v=4EIuBzYbkL8"
+    },
+    {
       "title": "[Francesco Ceresa] Lyla e la Bestia che Voleva Morire | Il Manga che in Italia NON è ANCORA uscito",
       "url": "https://www.youtube.com/watch?v=1vPtAS-SdHo"
+    },
+    {
+      "title": "[nhgreads] Best Marvel Comics for Beginners",
+      "url": "https://www.youtube.com/watch?v=rSFIyLUboI8"
     },
     {
       "title": "[nhgreads] 10 Comics EVERYONE Should Read",
       "url": "https://www.youtube.com/watch?v=0CttCWZvdsE"
     },
     {
+      "title": "[dancreads] Comics that your bookshelf needs #comics #comicbooks #dccomics #marvelcomics",
+      "url": "https://www.youtube.com/watch?v=BYlf_Cb2hr0"
+    },
+    {
       "title": "[ASMR Retro] ASMR - DOOM Marvel Comic Review (One World Under DOOM) - Whispers &amp; page flipping",
       "url": "https://www.youtube.com/watch?v=sxWINLAkg5M"
-    },
-    {
-      "title": "[Sloan Tempest] Avengers Doomsday Review (Spoiler Free) #comics #marvel #avengersdoomsday #mcu",
-      "url": "https://www.youtube.com/watch?v=yHrzcdgb_kQ"
-    },
-    {
-      "title": "[Affari da Nerd] Io sono Doom: la raccolta di fumetti da recuperare per Doomsday!",
-      "url": "https://www.youtube.com/watch?v=32wKWmReICs"
     },
     {
       "title": "[Pandy Pap 🫟] Topolino 3708: sorprese e misteri nella WeeXmas! 🎅",
@@ -4043,32 +4049,36 @@
       "url": "https://www.youtube.com/watch?v=-WAZFeFxX9k"
     },
     {
-      "title": "[Pandy Pap 🫟] Il mio autoregalo di Natale da Vinted: I Grandi Classici Disney! 🎄📚",
-      "url": "https://www.youtube.com/watch?v=1mIMBC6Iqr0"
+      "title": "[Kody Collects] New Image Comics 12/16/26",
+      "url": "https://www.youtube.com/watch?v=f2yYwQIO7-U"
     },
     {
       "title": "[Manuel Calisti] Se ti senti bloccato nel posto da cui provieni questo è il fumetto per te!",
       "url": "https://www.youtube.com/watch?v=XgWq5ul11Xo"
     },
     {
-      "title": "[Lucadeejay Storie dell'Altra Vita] Dylan Dog 483: l’ascensore scende. Nessuno riesce più a risalire",
-      "url": "https://www.youtube.com/watch?v=cigQt9IXjGw"
+      "title": "[OrgoglioNerd] DROME, il fumetto QUASI MUTO che racconta la creazione del mondo 📖✨",
+      "url": "https://www.youtube.com/watch?v=lkJttlcV4iA"
     },
     {
-      "title": "[Comic Book Theatre] Doomsday review!!! No spoilers! #avengersdoomsday #doomsday #avengers #comics #marvel #drdoom",
-      "url": "https://www.youtube.com/watch?v=cp7pWyb5ERM"
+      "title": "[Lucadeejay Storie dell'Altra Vita] Dylan Dog 483: l’ascensore scende. Nessuno riesce più a risalire",
+      "url": "https://www.youtube.com/watch?v=cigQt9IXjGw"
     },
     {
       "title": "[Alli_bugg] 4 New Romance Anime 💕 #yandere #romanceanime #animerecommendations #newanime #anime2027",
       "url": "https://www.youtube.com/watch?v=PDS8Fsc6uAc"
     },
     {
-      "title": "[Yomeko's Manga] [Manga Dub] My Husband Ignored Me Before a Huge Business Deal…",
-      "url": "https://www.youtube.com/watch?v=GXNqUE33A2U"
+      "title": "[Kanon's RomCom Mangas] [Manga Dub] The aloof flower of our school was secretly lonely",
+      "url": "https://www.youtube.com/watch?v=n8VYZUrNti0"
     },
     {
-      "title": "[ActuallyJays ] The Insane Alien Eating Manga gets even CRAZIER...",
-      "url": "https://www.youtube.com/watch?v=qBAzOjlddnU"
+      "title": "[Yomeko's Manga] [Manga Dub] I Took In My Late Sister&#39;s Son &amp; My Husband Divorced Me Over It. 10 Years Later…",
+      "url": "https://www.youtube.com/watch?v=5PEnspadH04"
+    },
+    {
+      "title": "[Yomeko's Manga] [Manga Dub] My Husband Ignored Me Before a Huge Business Deal…",
+      "url": "https://www.youtube.com/watch?v=GXNqUE33A2U"
     },
     {
       "title": "[Yomeko's Manga] [Manga Dub] My Fiancé Threw Away My Mom&#39;s Cooking…",
@@ -4079,10 +4089,6 @@
       "url": "https://www.youtube.com/watch?v=B2-AIssDjwM"
     },
     {
-      "title": "[Yomeko's Manga] [Manga Dub] I Took In My Late Sister&#39;s Son &amp; My Husband Divorced Me Over It. 10 Years Later…",
-      "url": "https://www.youtube.com/watch?v=5PEnspadH04"
-    },
-    {
       "title": "[LoreGallagher | Soul Society Ita] I NUOVI MANGA 2027 DA BLEACH A NARUTO! - TUTTE LE NOVITA&#39; ANIME DELLO JUMP FESTA 2026!",
       "url": "https://www.youtube.com/watch?v=FLCdudjOd6M"
     },
@@ -4091,12 +4097,12 @@
       "url": "https://www.youtube.com/watch?v=RvctHFV7YJ4"
     },
     {
-      "title": "[Nitro Track Syndicate] Mad Manga vs Crazy Cars – Insane Loop Racing Challenge! 🔥 | Hot Wheels Unlimited",
-      "url": "https://www.youtube.com/watch?v=T2Ew_vlGcWU"
-    },
-    {
       "title": "[Be Steve Brown] 11 New Manga and Digital Platform!",
       "url": "https://www.youtube.com/watch?v=Z9cI7OmzS14"
+    },
+    {
+      "title": "[Nitro Track Syndicate] Mad Manga vs Crazy Cars – Insane Loop Racing Challenge! 🔥 | Hot Wheels Unlimited",
+      "url": "https://www.youtube.com/watch?v=T2Ew_vlGcWU"
     }
   ]
 }
