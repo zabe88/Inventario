@@ -1,6 +1,6 @@
 {
   "source": "Radar completo v11.0",
-  "updated_at": "2026-12-23T19:34:55.622341+00:00",
+  "updated_at": "2026-12-24T12:23:21.738767+00:00",
   "rankings": [
     {
       "ean": "9788868364748",
@@ -59,10 +59,18 @@
       "source": "libraccio"
     },
     {
+      "ean": "9788804753858",
+      "title": "Vieni, torniamo a casa",
+      "author": "",
+      "position": 8,
+      "category": "generale",
+      "source": "libraccio"
+    },
+    {
       "ean": "9788858040591",
       "title": "Missione Natale. Le mie primissime letture con lupo. Amico lupo",
       "author": "",
-      "position": 8,
+      "position": 9,
       "category": "generale",
       "source": "libraccio"
     },
@@ -70,7 +78,7 @@
       "ean": "9788826611228",
       "title": "Il diario personale di papa Francesco",
       "author": "",
-      "position": 9,
+      "position": 10,
       "category": "generale",
       "source": "libraccio"
     },
@@ -78,23 +86,7 @@
       "ean": "9791255431640",
       "title": "Storia della prossima guerra mondiale",
       "author": "",
-      "position": 10,
-      "category": "generale",
-      "source": "libraccio"
-    },
-    {
-      "ean": "9788804753858",
-      "title": "Vieni, torniamo a casa",
-      "author": "",
       "position": 11,
-      "category": "generale",
-      "source": "libraccio"
-    },
-    {
-      "ean": "9788851168506",
-      "title": "Orsetto. Sono queste le mie orecchie? Ediz. a colori",
-      "author": "",
-      "position": 12,
       "category": "generale",
       "source": "libraccio"
     },
@@ -102,7 +94,7 @@
       "ean": "9788822756756",
       "title": "La moglie del mercante di stoffe",
       "author": "",
-      "position": 13,
+      "position": 12,
       "category": "generale",
       "source": "libraccio"
     },
@@ -110,7 +102,7 @@
       "ean": "9791259578839",
       "title": "Murdoku. 80 omicidi misteriosi da risolvere con la logica. Il primo libro che unisce crime e sudoku. L'originale. Vol. 1",
       "author": "",
-      "position": 14,
+      "position": 13,
       "category": "generale",
       "source": "libraccio"
     },
@@ -118,21 +110,29 @@
       "ean": "9791259856265",
       "title": "Quando l'Italia rinacque. Il nostro Rinascimento",
       "author": "",
-      "position": 15,
-      "category": "generale",
-      "source": "libraccio"
-    },
-    {
-      "ean": "9788858039243",
-      "title": "Gioca con le fiabe più belle. Ediz. a colori. Con 45 Carte",
-      "author": "",
-      "position": 16,
+      "position": 14,
       "category": "generale",
       "source": "libraccio"
     },
     {
       "ean": "9788863114126",
       "title": "Memorie del sottosuolo. Ediz. integrale",
+      "author": "",
+      "position": 15,
+      "category": "generale",
+      "source": "libraccio"
+    },
+    {
+      "ean": "9788851168506",
+      "title": "Orsetto. Sono queste le mie orecchie? Ediz. a colori",
+      "author": "",
+      "position": 16,
+      "category": "generale",
+      "source": "libraccio"
+    },
+    {
+      "ean": "9788858039243",
+      "title": "Gioca con le fiabe più belle. Ediz. a colori. Con 45 Carte",
       "author": "",
       "position": 17,
       "category": "generale",
@@ -155,8 +155,8 @@
       "source": "libraccio"
     },
     {
-      "ean": "9788829603442",
-      "title": "Il Gruffalò. Un libro da toccare. Con inserti di tattili. Ediz. a colori",
+      "ean": "9788863115666",
+      "title": "La morte di Ivan Il'ic. Ediz. integrale",
       "author": "",
       "position": 20,
       "category": "generale",
@@ -203,24 +203,24 @@
       "source": "libraccio"
     },
     {
-      "ean": "9788804271611",
-      "title": "Tutte le opere. Vol. 2",
+      "ean": "9788804276913",
+      "title": "Sulle ali delle aquile",
       "author": "",
       "position": 6,
       "category": "narrativa",
       "source": "libraccio"
     },
     {
-      "ean": "9788804276913",
-      "title": "Sulle ali delle aquile",
+      "ean": "9788804284284",
+      "title": "Il quarto protocollo",
       "author": "",
       "position": 7,
       "category": "narrativa",
       "source": "libraccio"
     },
     {
-      "ean": "9788804284284",
-      "title": "Il quarto protocollo",
+      "ean": "9788804284741",
+      "title": "Così parlò Bellavista. Napoli, amore e l...",
       "author": "",
       "position": 8,
       "category": "narrativa",
@@ -379,16 +379,16 @@
       "source": "libraccio"
     },
     {
-      "ean": "9788854532632",
-      "title": "Yesteryear. Ediz. italiana",
+      "ean": "9788863113853",
+      "title": "I fratelli Karamazov. Ediz. integrale",
       "author": "",
       "position": 28,
       "category": "narrativa",
       "source": "libraccio"
     },
     {
-      "ean": "9788863113853",
-      "title": "I fratelli Karamazov. Ediz. integrale",
+      "ean": "9788854532632",
+      "title": "Yesteryear. Ediz. italiana",
       "author": "",
       "position": 29,
       "category": "narrativa",
@@ -707,16 +707,16 @@
       "source": "libraccio"
     },
     {
-      "ean": "9788816575486",
-      "title": "La casa fantastica. Ediz. a colori",
+      "ean": "9788804780403",
+      "title": "Hunger games",
       "author": "",
       "position": 39,
       "category": "bambini_ragazzi",
       "source": "libraccio"
     },
     {
-      "ean": "9788804780403",
-      "title": "Hunger games",
+      "ean": "9788858015049",
+      "title": "Ti regalo la luna. Ediz. illustrata",
       "author": "",
       "position": 40,
       "category": "bambini_ragazzi",
@@ -779,18 +779,10 @@
       "source": "libraccio"
     },
     {
-      "ean": "9788467490831",
-      "title": "Rinascita. Flash",
-      "author": "",
-      "position": 6,
-      "category": "fumetti",
-      "source": "libraccio"
-    },
-    {
       "ean": "9788804415886",
       "title": "Tex. Sangue navajo",
       "author": "",
-      "position": 7,
+      "position": 6,
       "category": "fumetti",
       "source": "libraccio"
     },
@@ -798,7 +790,7 @@
       "ean": "9788804455653",
       "title": "Tex e il figlio di Mefisto",
       "author": "",
-      "position": 8,
+      "position": 7,
       "category": "fumetti",
       "source": "libraccio"
     },
@@ -806,7 +798,7 @@
       "ean": "9788804500025",
       "title": "I grandi colpi di Diabolik",
       "author": "",
-      "position": 9,
+      "position": 8,
       "category": "fumetti",
       "source": "libraccio"
     },
@@ -814,7 +806,7 @@
       "ean": "9788804607779",
       "title": "L'abbraccio",
       "author": "",
-      "position": 10,
+      "position": 9,
       "category": "fumetti",
       "source": "libraccio"
     },
@@ -822,13 +814,21 @@
       "ean": "9788804723967",
       "title": "Heartstopper. Vol. 1",
       "author": "",
-      "position": 11,
+      "position": 10,
       "category": "fumetti",
       "source": "libraccio"
     },
     {
       "ean": "9788804728818",
       "title": "Heartstopper. Vol. 2",
+      "author": "",
+      "position": 11,
+      "category": "fumetti",
+      "source": "libraccio"
+    },
+    {
+      "ean": "9788804734307",
+      "title": "Heartstopper. Vol. 3",
       "author": "",
       "position": 12,
       "category": "fumetti",
@@ -939,32 +939,32 @@
       "source": "libraccio"
     },
     {
-      "ean": "9782889750948",
-      "title": "Manga. Storie di yokai. Racconti di spir...",
+      "ean": "9788864201894",
+      "title": "One piece. New edition. Vol. 3",
       "author": "",
       "position": 26,
       "category": "fumetti",
       "source": "libraccio"
     },
     {
-      "ean": "9788832735512",
-      "title": "A Babbo morto. Una storia di Natale",
+      "ean": "9788864201917",
+      "title": "One piece. New edition. Vol. 5",
       "author": "",
       "position": 27,
       "category": "fumetti",
       "source": "libraccio"
     },
     {
-      "ean": "9788864201894",
-      "title": "One piece. New edition. Vol. 3",
+      "ean": "9782889750948",
+      "title": "Manga. Storie di yokai. Racconti di spir...",
       "author": "",
       "position": 28,
       "category": "fumetti",
       "source": "libraccio"
     },
     {
-      "ean": "9788864201917",
-      "title": "One piece. New edition. Vol. 5",
+      "ean": "9788832735512",
+      "title": "A Babbo morto. Una storia di Natale",
       "author": "",
       "position": 29,
       "category": "fumetti",
@@ -987,24 +987,24 @@
       "source": "libraccio"
     },
     {
-      "ean": "9788828770572",
-      "title": "Jujutsu Kaisen. Sorcery Fight. Vol. 22: ...",
+      "ean": "9788864201900",
+      "title": "One piece. New edition. Vol. 4",
       "author": "",
       "position": 32,
       "category": "fumetti",
       "source": "libraccio"
     },
     {
-      "ean": "9788864201900",
-      "title": "One piece. New edition. Vol. 4",
+      "ean": "9788864201870",
+      "title": "One piece. New edition. Vol. 1",
       "author": "",
       "position": 33,
       "category": "fumetti",
       "source": "libraccio"
     },
     {
-      "ean": "9788864201870",
-      "title": "One piece. New edition. Vol. 1",
+      "ean": "9788864201887",
+      "title": "One piece. New edition. Vol. 2",
       "author": "",
       "position": 34,
       "category": "fumetti",
@@ -1043,18 +1043,10 @@
       "source": "libraccio"
     },
     {
-      "ean": "9788776884901",
-      "title": "Dianetics. La forza del pensiero sul corpo",
-      "author": "",
-      "position": 5,
-      "category": "religione",
-      "source": "libraccio"
-    },
-    {
       "ean": "9788801054064",
       "title": "Carlo Acutis. La vita oltre il confine",
       "author": "",
-      "position": 6,
+      "position": 5,
       "category": "religione",
       "source": "libraccio"
     },
@@ -1062,7 +1054,7 @@
       "ean": "9788804386476",
       "title": "Dio e la nuova fisica",
       "author": "",
-      "position": 7,
+      "position": 6,
       "category": "religione",
       "source": "libraccio"
     },
@@ -1070,7 +1062,7 @@
       "ean": "9788804533542",
       "title": "Il gioco delle emozioni. Liberarsi da ra...",
       "author": "",
-      "position": 8,
+      "position": 7,
       "category": "religione",
       "source": "libraccio"
     },
@@ -1078,7 +1070,7 @@
       "ean": "9788804534457",
       "title": "OM. 365 meditazioni quotidiane del Dalai...",
       "author": "",
-      "position": 9,
+      "position": 8,
       "category": "religione",
       "source": "libraccio"
     },
@@ -1086,7 +1078,7 @@
       "ean": "9788804560012",
       "title": "Inchiesta su Gesù. Chi era l'uomo che ha...",
       "author": "",
-      "position": 10,
+      "position": 9,
       "category": "religione",
       "source": "libraccio"
     },
@@ -1094,13 +1086,21 @@
       "ean": "9788804576648",
       "title": "Liberi di essere. Il libro della compren...",
       "author": "",
-      "position": 11,
+      "position": 10,
       "category": "religione",
       "source": "libraccio"
     },
     {
       "ean": "9788804583035",
       "title": "Inchiesta sul cristianesimo. Come si cos...",
+      "author": "",
+      "position": 11,
+      "category": "religione",
+      "source": "libraccio"
+    },
+    {
+      "ean": "9788804583912",
+      "title": "Conversazioni notturne a Gerusalemme. Su...",
       "author": "",
       "position": 12,
       "category": "religione",
@@ -1299,16 +1299,16 @@
       "source": "libraccio"
     },
     {
-      "ean": "9788817065894",
-      "title": "Inchiesta su Maria. La storia vera della...",
+      "ean": "9788848603836",
+      "title": "Gesù di Nazaret",
       "author": "",
       "position": 37,
       "category": "religione",
       "source": "libraccio"
     },
     {
-      "ean": "9788851141356",
-      "title": "I giorni del sacro. I riti e le feste de...",
+      "ean": "9788858155325",
+      "title": "San Francesco",
       "author": "",
       "position": 38,
       "category": "religione",
@@ -1667,10 +1667,146 @@
       "source": "giunti"
     },
     {
+      "ean": "9791222116853",
+      "title": "Kimi Antonelli. Come è diventato il più giovane campione del mondo di F1",
+      "author": "",
+      "position": 4,
+      "category": "bambini_ragazzi",
+      "source": "giunti"
+    },
+    {
+      "ean": "9791222116853",
+      "title": "Kimi Antonelli. Come è diventato il più...",
+      "author": "Umberto Zapelloni",
+      "position": 5,
+      "category": "bambini_ragazzi",
+      "source": "giunti"
+    },
+    {
+      "ean": "9791256483570",
+      "title": "Guardo, scopro, imparo",
+      "author": "",
+      "position": 6,
+      "category": "bambini_ragazzi",
+      "source": "giunti"
+    },
+    {
+      "ean": "9791223211311",
+      "title": "Vichinghi",
+      "author": "",
+      "position": 7,
+      "category": "bambini_ragazzi",
+      "source": "giunti"
+    },
+    {
+      "ean": "9791223207741",
+      "title": "L'Atlante del tempo",
+      "author": "",
+      "position": 8,
+      "category": "bambini_ragazzi",
+      "source": "giunti"
+    },
+    {
+      "ean": "9788852256158",
+      "title": "500 Sticker Toy Story 5. Tante attività con i tuoi giocattoli preferiti",
+      "author": "",
+      "position": 9,
+      "category": "bambini_ragazzi",
+      "source": "giunti"
+    },
+    {
+      "ean": "9788852256158",
+      "title": "500 Sticker Toy Story 5. Tante attività...",
+      "author": "Walt Disney",
+      "position": 10,
+      "category": "bambini_ragazzi",
+      "source": "giunti"
+    },
+    {
+      "ean": "9788852257902",
+      "title": "Toy Story 5 Maxi Box. Con 10 personaggi 3D, un libro, un maxi poster gioco",
+      "author": "",
+      "position": 11,
+      "category": "bambini_ragazzi",
+      "source": "giunti"
+    },
+    {
+      "ean": "9788852257902",
+      "title": "Toy Story 5 Maxi Box. Con 10 personaggi...",
+      "author": "Walt Disney",
+      "position": 12,
+      "category": "bambini_ragazzi",
+      "source": "giunti"
+    },
+    {
+      "ean": "9788852257186",
+      "title": "Dolce inverno Cozy Coloring Disney. Con Elsa e Anna",
+      "author": "",
+      "position": 13,
+      "category": "bambini_ragazzi",
+      "source": "giunti"
+    },
+    {
+      "ean": "9788852257186",
+      "title": "Dolce inverno Cozy Coloring Disney. Con...",
+      "author": "Walt Disney",
+      "position": 14,
+      "category": "bambini_ragazzi",
+      "source": "giunti"
+    },
+    {
+      "ean": "9791256483068",
+      "title": "Animali",
+      "author": "",
+      "position": 15,
+      "category": "bambini_ragazzi",
+      "source": "giunti"
+    },
+    {
+      "ean": "9791256483075",
+      "title": "Emozioni",
+      "author": "",
+      "position": 16,
+      "category": "bambini_ragazzi",
+      "source": "giunti"
+    },
+    {
+      "ean": "9791256880652",
+      "title": "Ascolta... gli animali dell'inverno",
+      "author": "",
+      "position": 17,
+      "category": "bambini_ragazzi",
+      "source": "giunti"
+    },
+    {
+      "ean": "9791256880737",
+      "title": "Grandi Labirinti - Avventure nel Tempo",
+      "author": "",
+      "position": 18,
+      "category": "bambini_ragazzi",
+      "source": "giunti"
+    },
+    {
       "ean": "9781806073665",
       "title": "I dinosauri",
       "author": "",
-      "position": 4,
+      "position": 19,
+      "category": "bambini_ragazzi",
+      "source": "giunti"
+    },
+    {
+      "ean": "9788809922488",
+      "title": "Animali nell'arte",
+      "author": "",
+      "position": 20,
+      "category": "bambini_ragazzi",
+      "source": "giunti"
+    },
+    {
+      "ean": "9791256483235",
+      "title": "Guardo, scopro, esploro",
+      "author": "",
+      "position": 21,
       "category": "bambini_ragazzi",
       "source": "giunti"
     },
@@ -1678,7 +1814,7 @@
       "ean": "9781836069232",
       "title": "Cagnolini. Con adesivi",
       "author": "",
-      "position": 5,
+      "position": 22,
       "category": "bambini_ragazzi",
       "source": "giunti"
     },
@@ -1686,7 +1822,7 @@
       "ean": "9781836069218",
       "title": "Handel",
       "author": "",
-      "position": 6,
+      "position": 23,
       "category": "bambini_ragazzi",
       "source": "giunti"
     },
@@ -1694,159 +1830,47 @@
       "ean": "9781806071708",
       "title": "Treni",
       "author": "",
-      "position": 7,
-      "category": "bambini_ragazzi",
-      "source": "giunti"
-    },
-    {
-      "ean": "9788854420113",
-      "title": "Around Rome. Young explorers",
-      "author": "",
-      "position": 8,
-      "category": "bambini_ragazzi",
-      "source": "giunti"
-    },
-    {
-      "ean": "9791255642510",
-      "title": "Ballerine. Piccole grandi stiliste",
-      "author": "",
-      "position": 9,
-      "category": "bambini_ragazzi",
-      "source": "giunti"
-    },
-    {
-      "ean": "9791255642534",
-      "title": "Wedding style. Piccole grandi stiliste",
-      "author": "",
-      "position": 10,
-      "category": "bambini_ragazzi",
-      "source": "giunti"
-    },
-    {
-      "ean": "9781836069201",
-      "title": "Lo Schiaccianoci",
-      "author": "",
-      "position": 11,
-      "category": "bambini_ragazzi",
-      "source": "giunti"
-    },
-    {
-      "ean": "9781806075690",
-      "title": "Moda",
-      "author": "",
-      "position": 12,
-      "category": "bambini_ragazzi",
-      "source": "giunti"
-    },
-    {
-      "ean": "9781806074631",
-      "title": "La buonanotte della nonna",
-      "author": "",
-      "position": 13,
-      "category": "bambini_ragazzi",
-      "source": "giunti"
-    },
-    {
-      "ean": "9788831715751",
-      "title": "I tesori di Venezia. Libro pop-up",
-      "author": "",
-      "position": 14,
-      "category": "bambini_ragazzi",
-      "source": "giunti"
-    },
-    {
-      "ean": "9791259579386",
-      "title": "Harry Potter. Hogwarts. Il libro pop-up",
-      "author": "",
-      "position": 15,
-      "category": "bambini_ragazzi",
-      "source": "giunti"
-    },
-    {
-      "ean": "9791259579409",
-      "title": "Harry Potter. Diario di Hogwarts",
-      "author": "",
-      "position": 16,
-      "category": "bambini_ragazzi",
-      "source": "giunti"
-    },
-    {
-      "ean": "9788855647304",
-      "title": "Gli unicorni. Acquacolor",
-      "author": "",
-      "position": 17,
-      "category": "bambini_ragazzi",
-      "source": "giunti"
-    },
-    {
-      "ean": "9781806072309",
-      "title": "Nel mondo magico. Fatine, unicorni e sirenette. Con adesivi",
-      "author": "",
-      "position": 18,
-      "category": "bambini_ragazzi",
-      "source": "giunti"
-    },
-    {
-      "ean": "9781806072309",
-      "title": "Nel mondo magico. Fatine, unicorni e si...",
-      "author": "Holly Bathie, Alice Beecham, Alice Bee...",
-      "position": 19,
-      "category": "bambini_ragazzi",
-      "source": "giunti"
-    },
-    {
-      "ean": "9788807911095",
-      "title": "Ogni giorno vale. Un anno di storie, idee, diritti",
-      "author": "",
-      "position": 20,
-      "category": "bambini_ragazzi",
-      "source": "giunti"
-    },
-    {
-      "ean": "9788807911095",
-      "title": "Ogni giorno vale. Un anno di storie, id...",
-      "author": "Daniele Aristarco, Anna De Giovanni, A...",
-      "position": 21,
-      "category": "bambini_ragazzi",
-      "source": "giunti"
-    },
-    {
-      "ean": "9788855647328",
-      "title": "I dinosauri. Acquacolor",
-      "author": "",
-      "position": 22,
-      "category": "bambini_ragazzi",
-      "source": "giunti"
-    },
-    {
-      "ean": "9791221222128",
-      "title": "Animaletti. Colora coi pastelli",
-      "author": "",
-      "position": 23,
-      "category": "bambini_ragazzi",
-      "source": "giunti"
-    },
-    {
-      "ean": "9791223852330",
-      "title": "I mostri della mitologia greca",
-      "author": "",
       "position": 24,
       "category": "bambini_ragazzi",
       "source": "giunti"
     },
     {
-      "ean": "9782889759026",
-      "title": "Italia. Viaggi in pop up. Ediz. italiana, inglese, francese, spagnola, tedesca, cinese e giapponese",
+      "ean": "9788893934893",
+      "title": "Raccontami l’archeologia. Impugna la cazzuola e preparati allo scavo!",
       "author": "",
       "position": 25,
       "category": "bambini_ragazzi",
       "source": "giunti"
     },
     {
-      "ean": "9782889759026",
-      "title": "Italia. Viaggi in pop up. Ediz. italian...",
-      "author": "David Hawcock",
+      "ean": "9788893934893",
+      "title": "Raccontami l’archeologia. Impugna la ca...",
+      "author": "Archeokids",
       "position": 26,
+      "category": "bambini_ragazzi",
+      "source": "giunti"
+    },
+    {
+      "ean": "9788852250910",
+      "title": "Disney LOL Risate e giochi da spasso",
+      "author": "",
+      "position": 27,
+      "category": "bambini_ragazzi",
+      "source": "giunti"
+    },
+    {
+      "ean": "9788852257209",
+      "title": "Tutti in giardino! Sagomini Disney - Winnie the Pooh. Tigro",
+      "author": "",
+      "position": 28,
+      "category": "bambini_ragazzi",
+      "source": "giunti"
+    },
+    {
+      "ean": "9788852257209",
+      "title": "Tutti in giardino! Sagomini Disney - Wi...",
+      "author": "Walt Disney",
+      "position": 29,
       "category": "bambini_ragazzi",
       "source": "giunti"
     },
@@ -2501,42 +2525,6 @@
       "source": "sigeric"
     },
     {
-      "title": "Mercatino produttori di Aulla",
-      "date": null,
-      "url": "https://visitlunigiana.it/events/mercatino-produttori-di-aulla/",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "I Presepi di Folegnano",
-      "date": null,
-      "url": "https://visitlunigiana.it/events/i-presepi-di-folegnano-2026/",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "Mercato d’Puntremal",
-      "date": null,
-      "url": "https://visitlunigiana.it/events/mercato-dpuntremal/",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "Villaggio di Natale a Mulazzo",
-      "date": null,
-      "url": "https://visitlunigiana.it/events/villaggio-di-natale-a-mulazzo-2026/",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "Presepe artistico e meccanico di Pallerone",
-      "date": null,
-      "url": "https://visitlunigiana.it/events/presepe-artistico-e-meccanico-di-pallerone-2026/",
-      "source": "visitlunigiana"
-    },
-    {
-      "title": "Concerto di Natale",
-      "date": null,
-      "url": "https://visitlunigiana.it/events/concerto-di-natale-moncigoli-2026/",
-      "source": "visitlunigiana"
-    },
-    {
       "title": "I Presepi di Folegnano",
       "date": null,
       "url": "https://visitlunigiana.it/events/i-presepi-di-folegnano-2026/",
@@ -2570,6 +2558,42 @@
       "title": "Presepe Vivente di Equi Terme 2026",
       "date": null,
       "url": "https://visitlunigiana.it/events/presepe-vivente-di-equi-terme-2026/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "I Presepi di Folegnano",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/i-presepi-di-folegnano-2026/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "Mercatino del Vintage",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/mercatino-del-vintage/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "Presepe artistico e meccanico di Pallerone",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/presepe-meccanico-pallerone-weekend-2026/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "Visita guidata “Pontremoli Barocca”",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/visita-guidata-pontremoli-barocca/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "Villaggio di Natale a Mulazzo",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/villaggio-di-natale-a-mulazzo-2026/",
+      "source": "visitlunigiana"
+    },
+    {
+      "title": "Apertura straordinaria Museo Diocesano di Pontremoli",
+      "date": null,
+      "url": "https://visitlunigiana.it/events/apertura-straordinaria-museo-diocesano-di-pontremoli-2026/",
       "source": "visitlunigiana"
     },
     {
@@ -3647,15 +3671,15 @@
       "source": "lunigianaworld"
     },
     {
-      "title": "La Magica Casa di Babbo Natale",
-      "date": null,
-      "url": "https://cdnlunigiana2-202f8.kxcdn.com/wp-content/uploads/2026/11/2026-11-10_23-22-38_723.jpeg",
-      "source": "lunigianaworld"
-    },
-    {
       "title": "Concerto dell’Epifania",
       "date": null,
       "url": "https://cdnlunigiana2-202f8.kxcdn.com/wp-content/uploads/2026/12/AC94A2EE-FB77-4F85-914D-098E57FFCD552026-12-21_22-27-32_641.jpeg",
+      "source": "lunigianaworld"
+    },
+    {
+      "title": "La Magica Casa di Babbo Natale",
+      "date": null,
+      "url": "https://cdnlunigiana2-202f8.kxcdn.com/wp-content/uploads/2026/11/2026-11-10_23-22-38_723.jpeg",
       "source": "lunigianaworld"
     },
     {
@@ -3671,15 +3695,15 @@
       "source": "lunigianaworld"
     },
     {
-      "title": "La Befana parte da Regnano",
-      "date": null,
-      "url": "https://cdnlunigiana2-202f8.kxcdn.com/wp-content/uploads/2026/11/2026-11-18_22-19-08_185.jpeg",
-      "source": "lunigianaworld"
-    },
-    {
       "title": "Apericinema a Officine Tok",
       "date": null,
       "url": "https://cdnlunigiana2-202f8.kxcdn.com/wp-content/uploads/2026/12/93B712A9-603B-4E11-963E-D2A9E5AE16792026-12-21_21-56-37_366.jpeg",
+      "source": "lunigianaworld"
+    },
+    {
+      "title": "La Befana parte da Regnano",
+      "date": null,
+      "url": "https://cdnlunigiana2-202f8.kxcdn.com/wp-content/uploads/2026/11/2026-11-18_22-19-08_185.jpeg",
       "source": "lunigianaworld"
     },
     {
@@ -3713,27 +3737,15 @@
       "source": "lunigianaworld"
     },
     {
-      "title": "Concerto di Natale",
-      "date": null,
-      "url": "https://cdnlunigiana2-202f8.kxcdn.com/wp-content/uploads/2026/12/E527F955-14C5-4B92-BD69-192CD8C9A1582026-12-22_20-50-06_606.jpeg",
-      "source": "lunigianaworld"
-    },
-    {
       "title": "Dal Manoscritto al Gesto",
       "date": null,
       "url": "https://cdnlunigiana2-202f8.kxcdn.com/wp-content/uploads/2026/12/IMG_2849.jpeg",
       "source": "lunigianaworld"
     },
     {
-      "title": "Concerto di Natale a Bagnone",
+      "title": "Concerto di Natale",
       "date": null,
-      "url": "https://cdnlunigiana2-202f8.kxcdn.com/wp-content/uploads/2026/12/IMG_3061.jpeg",
-      "source": "lunigianaworld"
-    },
-    {
-      "title": "Christmas Party al Country club",
-      "date": null,
-      "url": "https://cdnlunigiana2-202f8.kxcdn.com/wp-content/uploads/2026/12/482EC202-CAEB-4B36-9E35-2DC48798D97B.jpeg",
+      "url": "https://cdnlunigiana2-202f8.kxcdn.com/wp-content/uploads/2026/12/28D5FC76-AB29-4C6E-B119-D3C9AC556FF22026-12-22_20-50-01_296.jpeg",
       "source": "lunigianaworld"
     },
     {
@@ -3749,21 +3761,27 @@
       "source": "lunigianaworld"
     },
     {
-      "title": "Teatro nelle Foglie ad Aulla",
-      "date": null,
-      "url": "https://cdnlunigiana2-202f8.kxcdn.com/wp-content/uploads/2026/12/IMG_3109.jpeg",
-      "source": "lunigianaworld"
-    },
-    {
       "title": "Il villaggio di Natale di Mulazzo",
       "date": null,
       "url": "https://cdnlunigiana2-202f8.kxcdn.com/wp-content/uploads/2026/11/2026-11-18_22-22-15_062.jpeg",
       "source": "lunigianaworld"
     },
     {
-      "title": "Visita alle Grotte di Equi Terme",
+      "title": "Teatro nelle Foglie ad Aulla",
       "date": null,
-      "url": "https://cdnlunigiana2-202f8.kxcdn.com/wp-content/uploads/2026/04/2026-04-01_09-35-22_187.jpeg",
+      "url": "https://cdnlunigiana2-202f8.kxcdn.com/wp-content/uploads/2026/12/IMG_3109.jpeg",
+      "source": "lunigianaworld"
+    },
+    {
+      "title": "Christmas Party al Country club",
+      "date": null,
+      "url": "https://cdnlunigiana2-202f8.kxcdn.com/wp-content/uploads/2026/12/482EC202-CAEB-4B36-9E35-2DC48798D97B.jpeg",
+      "source": "lunigianaworld"
+    },
+    {
+      "title": "Concerto di Natale a Bagnone",
+      "date": null,
+      "url": "https://cdnlunigiana2-202f8.kxcdn.com/wp-content/uploads/2026/12/IMG_3061.jpeg",
       "source": "lunigianaworld"
     },
     {
@@ -3773,9 +3791,9 @@
       "source": "lunigianaworld"
     },
     {
-      "title": "Presentazione almanacco Pontremolese",
+      "title": "Visita alle Grotte di Equi Terme",
       "date": null,
-      "url": "https://cdnlunigiana2-202f8.kxcdn.com/wp-content/uploads/2026/12/ECB8B837-D9E2-4B8D-BCB8-C9038F2322602026-12-22_20-49-14_686.jpeg",
+      "url": "https://cdnlunigiana2-202f8.kxcdn.com/wp-content/uploads/2026/04/2026-04-01_09-35-22_187.jpeg",
       "source": "lunigianaworld"
     },
     {
@@ -3785,21 +3803,9 @@
       "source": "lunigianaworld"
     },
     {
-      "title": "Concerto di Natale a Moncigoli",
+      "title": "Presentazione almanacco Pontremolese",
       "date": null,
-      "url": "https://cdnlunigiana2-202f8.kxcdn.com/wp-content/uploads/2026/12/IMG_3058.jpeg",
-      "source": "lunigianaworld"
-    },
-    {
-      "title": "Winter Nemoland christmas party",
-      "date": null,
-      "url": "https://cdnlunigiana2-202f8.kxcdn.com/wp-content/uploads/2026/12/IMG_3363.jpeg",
-      "source": "lunigianaworld"
-    },
-    {
-      "title": "Concerto della Filarmonica Albianese",
-      "date": null,
-      "url": "https://cdnlunigiana2-202f8.kxcdn.com/wp-content/uploads/2026/12/IMG_2806.jpeg",
+      "url": "https://cdnlunigiana2-202f8.kxcdn.com/wp-content/uploads/2026/12/ECB8B837-D9E2-4B8D-BCB8-C9038F2322602026-12-22_20-49-14_686.jpeg",
       "source": "lunigianaworld"
     },
     {
@@ -3815,23 +3821,28 @@
       "source": "lunigianaworld"
     },
     {
-      "title": "Presepe Meccanico di Pallerone",
-      "date": null,
-      "url": "https://cdnlunigiana2-202f8.kxcdn.com/wp-content/uploads/2026/12/626FDCBF-CF0F-4293-A8AA-EC1C0D5E17212026-12-01_16-34-16_000.jpeg",
-      "source": "lunigianaworld"
-    },
-    {
       "title": "Presepi di Folegnano",
       "date": null,
       "url": "https://cdnlunigiana2-202f8.kxcdn.com/wp-content/uploads/2026/12/19E2D412-680D-49B3-8368-62779CCE22532026-12-21_21-56-24_437.jpeg",
+      "source": "lunigianaworld"
+    },
+    {
+      "title": "Presepe Meccanico di Pallerone",
+      "date": null,
+      "url": "https://cdnlunigiana2-202f8.kxcdn.com/wp-content/uploads/2026/12/626FDCBF-CF0F-4293-A8AA-EC1C0D5E17212026-12-01_16-34-16_000.jpeg",
       "source": "lunigianaworld"
     }
   ],
   "manga_trends": [
     {
-      "title": "Dynit annuncia nuovi simulcast in esclusiva su D-Anime",
+      "title": "Suikoden Star Leap: bonus per chi fa la pre-registrazione al negozio",
       "source": "animeclick",
-      "url": "https://www.animeclick.it/news/112604-dynit-annuncia-nuovi-simulcast-in-esclusiva-su-d-anime"
+      "url": "https://www.animeclick.it/news/112582-suikoden-star-leap-bonus-per-chi-fa-la-pre-registrazione-al-negozio"
+    },
+    {
+      "title": "Spring Storm and Monster: annunciato l'adattamento anime del manga",
+      "source": "animeclick",
+      "url": "https://www.animeclick.it/news/112576-spring-storm-and-monster-annunciato-ladattamento-anime-del-manga"
     },
     {
       "title": "Anime Preview: adattamento animato per Walking Home With You e altro",
@@ -3839,84 +3850,14 @@
       "url": "https://www.animeclick.it/news/112591-anime-preview-adattamento-animato-per-walking-home-with-you-e-altro"
     },
     {
-      "title": "Anteprima 424: annunci e altre novità per Planet Manga",
+      "title": "Getting Shots on a Frying Pan: trailer e altre novità per l'anime",
       "source": "animeclick",
-      "url": "https://www.animeclick.it/news/112581-anteprima-424-annunci-e-altre-novita-per-planet-manga"
+      "url": "https://www.animeclick.it/news/112573-getting-shots-on-a-frying-pan-trailer-e-altre-novita-per-l-anime"
     },
     {
-      "title": "L'Attacco dei Giganti sbarca a Hollywood: Warner Bros. al lavoro sul film live-action",
+      "title": "Creative Commons Attribuzione - Non commerciale - Non opere derivate 4.0 Internazionale (CC BY-NC-ND 4.0)",
       "source": "animeclick",
-      "url": "https://www.animeclick.it/news/112607-lattacco-dei-giganti-sbarca-a-hollywood-warner-bros-al-lavoro-sul-film-live-action"
-    },
-    {
-      "title": "Steam, boom di giochi nel 2026: 35.000 uscite e il caso Slotbound",
-      "source": "animeclick",
-      "url": "https://www.animeclick.it/news/112643-steam-boom-di-giochi-nel-2026-35000-uscite-e-il-caso-slotbound"
-    },
-    {
-      "title": "Demon Slayer arriva su smartphone: Kengeki, il nuovo gioco mobile, esce nella primavera",
-      "source": "animeclick",
-      "url": "https://www.animeclick.it/news/112586-demon-slayer-arriva-su-smartphone-kengeki-il-nuovo-gioco-mobile-esce-nella-primavera"
-    },
-    {
-      "title": "Anime Preview: trailer per il Monologo della Speziale, Aoashi e altre novità",
-      "source": "animeclick",
-      "url": "https://www.animeclick.it/news/112645-anime-preview-trailer-per-il-monologo-della-speziale-ao-ashi-e-altre-novita"
-    },
-    {
-      "title": "Dan Da Dan: terza stagione a luglio 2027 e un film nel 2028 sull'arco di Zuma",
-      "source": "animeclick",
-      "url": "https://www.animeclick.it/news/112626-dandadan"
-    },
-    {
-      "title": "The Legend of Zelda: ecco il trailer del film in uscita ad aprile 2027",
-      "source": "animeclick",
-      "url": "https://www.animeclick.it/news/112646-the-legend-of-zelda-ecco-il-trailer-del-film-in-uscita-ad-aprile-2027"
-    },
-    {
-      "title": "Il remake di Tales of the Abyss non avrà la scena alle terme: il produttore spiega perché",
-      "source": "animeclick",
-      "url": "https://www.animeclick.it/news/112580-il-remake-di-tales-of-the-abyss-non-avra-la-scena-alle-terme-il-produttore-spiega-perche"
-    },
-    {
-      "title": "Jujutsu Kaisen 4: The Culling Game Part 2 debutta a ottobre 2027 - teaser video e nuovi doppiatori",
-      "source": "animeclick",
-      "url": "https://www.animeclick.it/news/112613-jujutsu-kaisen-4-the-culling-game-part-2-debutta-a-ottobre-2027-teaser-video-e-nuovi-doppiatori"
-    },
-    {
-      "title": "Anime Preview: trailer per BanG Dream!, Pole Princess!! e molto altro",
-      "source": "animeclick",
-      "url": "https://www.animeclick.it/news/112599-anime-preview-trailer-per-bang-dream-pole-princess-e-molto-altro"
-    },
-    {
-      "title": "Un mangaka giapponese confessa di aver usato l’IA e si scusa preventivamente con i fan",
-      "source": "animeclick",
-      "url": "https://www.animeclick.it/news/112641-un-mangaka-giapponese-confessa-di-aver-usato-l%25e2%2580%2599ia-e-si-scusa-preventivamente-con-i-fan"
-    },
-    {
-      "title": "Pokémon Pokopia incontra Harry Potter in occasione della serie tv",
-      "source": "animeclick",
-      "url": "https://www.animeclick.it/news/112609-pokemon-pokopia-incontra-harry-potter-in-occasione-della-serie-tv"
-    },
-    {
-      "title": "PlayStation: due giochi Xbox nella top 5 dei preordini del 2027",
-      "source": "animeclick",
-      "url": "https://www.animeclick.it/news/112642-playstation-ha-due-giochi-xbox-nella-top-5-dei-preordini-del-2027"
-    },
-    {
-      "title": "Ultimate Exorcist Kiyoshi: in arrivo l'anime sull'esorcista edito da J-POP",
-      "source": "animeclick",
-      "url": "https://www.animeclick.it/news/112570-ultimate-exorcist-kiyoshi-in-arrivo-lanime-sullesorcista-edito-da-j-pop"
-    },
-    {
-      "title": "Makoto Shinkai torna con un nuovo film nel 2027:  Window between us",
-      "source": "animeclick",
-      "url": "https://www.animeclick.it/news/112593-makoto-shinkai-torna-con-un-nuovo-film-nel-2027-window-between-us"
-    },
-    {
-      "title": "Anime Preview: novità per SpyxFamily, Witch Watch e altri anime",
-      "source": "animeclick",
-      "url": "https://www.animeclick.it/news/112630-anime-preview-novita-per-spyxfamily-witch-watch-e-altri-anime"
+      "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/deed.it"
     },
     {
       "title": "Kagurabachi: trailer per l'anime in arrivo il prossimo aprile",
@@ -3924,19 +3865,19 @@
       "url": "https://www.animeclick.it/news/112612-kagurabachi-trailer-per-l-anime-in-arrivo-il-prossimo-aprile"
     },
     {
-      "title": "Anime Preview: trailer per la seconda stagione di Yaiba: Samurai Legend, The Cat and the Dragon e molto altro",
+      "title": "Box Office Giappone: Vivant ancora in vetta, debutta il film de Il monologo della speziale",
       "source": "animeclick",
-      "url": "https://www.animeclick.it/news/112588-anime-preview-trailer-per-la-seconda-stagione-di-yaiba-samurai-legend-the-cat-and-the-dragon-e-molto-altro"
+      "url": "https://www.animeclick.it/news/112597-box-office-giappone-vivant-ancora-in-vetta-debutta-il-film-de-il-monologo-della-speziale"
     },
     {
-      "title": "Star Comics: le novità previste per marzo dall'anteprima dell'editore",
+      "title": "Anime Preview: novità per Code Geass Star Chaser Aspal e Patlabor EZY",
       "source": "animeclick",
-      "url": "https://www.animeclick.it/news/112608-star-comics-le-novita-previste-per-marzo-dall-anteprima-dell-editore"
+      "url": "https://www.animeclick.it/news/112454-anime-preview-novita-per-code-geass-star-chaser-aspal-e-patlabor-ezy"
     },
     {
-      "title": "Getting Shots on a Frying Pan: trailer e altre novità per l'anime",
+      "title": "Anime Preview: trailer per BanG Dream!, Pole Princess!! e molto altro",
       "source": "animeclick",
-      "url": "https://www.animeclick.it/news/112573-getting-shots-on-a-frying-pan-trailer-e-altre-novita-per-l-anime"
+      "url": "https://www.animeclick.it/news/112599-anime-preview-trailer-per-bang-dream-pole-princess-e-molto-altro"
     },
     {
       "title": "Anime Preview: novità per Nue's Exorcist, Ultimate Exorcist Kiyoshi e altre serie",
@@ -3944,39 +3885,104 @@
       "url": "https://www.animeclick.it/news/112625-anime-preview-novita-per-nues-exorcist-ultimate-exorcist-kiyoshi-e-altre-serie"
     },
     {
+      "title": "Anime e videogiochi trainano il Giappone: record da 37 miliardi di euro all'estero nel 2025",
+      "source": "animeclick",
+      "url": "https://www.animeclick.it/news/112647-anime-e-videogiochi-trainano-il-giappone-record-da-37-miliardi-di-euro-allestero-nel-2025"
+    },
+    {
+      "title": "Anime Preview: novità per One Piece, Tutor Hitman Reborn e altro ancora",
+      "source": "animeclick",
+      "url": "https://www.animeclick.it/news/112629-anime-preview-novita-per-one-piece-tutor-hitman-reborn-e-altro-ancora"
+    },
+    {
+      "title": "Dan Da Dan: terza stagione a luglio 2027 e un film nel 2028 sull'arco di Zuma",
+      "source": "animeclick",
+      "url": "https://www.animeclick.it/news/112626-dandadan"
+    },
+    {
+      "title": "Heavily Armed High School Girls: trailer per l'anime original",
+      "source": "animeclick",
+      "url": "https://www.animeclick.it/news/112601-heavily-armed-high-school-girls-trailer-per-lanime-original"
+    },
+    {
+      "title": "Lo Scrigno di Loputyn: La Luna sulla Montagna",
+      "source": "animeclick",
+      "url": "https://www.animeclick.it/news/112561-lo-scrigno-di-loputyn-la-luna-sulla-montagna"
+    },
+    {
+      "title": "Drunken Goddess Reflux: il titolo indie a base di shottini fa impazzire il web",
+      "source": "animeclick",
+      "url": "https://www.animeclick.it/news/112590-drunken-goddess-reflux-il-titolo-indie-a-base-di-shottini-fa-impazzire-il-web"
+    },
+    {
+      "title": "Anime Preview: trailer per la seconda stagione di Yaiba: Samurai Legend, The Cat and the Dragon e molto altro",
+      "source": "animeclick",
+      "url": "https://www.animeclick.it/news/112588-anime-preview-trailer-per-la-seconda-stagione-di-yaiba-samurai-legend-the-cat-and-the-dragon-e-molto-altro"
+    },
+    {
+      "title": "Haikyū!!: il secondo film uscirà in Giappone il 4 giugno con una sorpresa",
+      "source": "animeclick",
+      "url": "https://www.animeclick.it/news/112628-haikyu-il-secondo-film-uscira-in-giappone-il-4-giugno-con-una-sorpresa"
+    },
+    {
+      "title": "Naruto Shadow Rising: il nuovo manga di Kishimoto debutterà su Weekly Shonen Jump nel 2027",
+      "source": "animeclick",
+      "url": "https://www.animeclick.it/news/112618-naruto"
+    },
+    {
+      "title": "My Hero Academia: annunciato un nuovo film originale con Horikoshi produttore esecutivo",
+      "source": "animeclick",
+      "url": "https://www.animeclick.it/news/112615-my-hero-academia-annunciato-un-nuovo-film-originale-con-horikoshi-produttore-esecutivo"
+    },
+    {
+      "title": "Anime Preview: trailer per The Greatest Magicmaster's Retirement Plan, Books Bought with Tax e molto altro",
+      "source": "animeclick",
+      "url": "https://www.animeclick.it/news/112648-anime-preview-trailer-per-the-greatest-magicmasters-retirement-plan-books-bought-with-tax-e-molto-altro"
+    },
+    {
+      "title": "Star Comics: le novità previste per marzo dall'anteprima dell'editore",
+      "source": "animeclick",
+      "url": "https://www.animeclick.it/news/112608-star-comics-le-novita-previste-per-marzo-dall-anteprima-dell-editore"
+    },
+    {
+      "title": "Fatti forza, Nakamura!, l'autrice torna su X e finisce di nuovo al centro delle polemiche",
+      "source": "animeclick",
+      "url": "https://www.animeclick.it/news/112661-fatti-forza-nakamura-lautrice-torna-su-x-e-finisce-di-nuovo-al-centro-delle-polemiche"
+    },
+    {
+      "title": "Kono Manga ga Sugoi! 2027: ecco i vincitori di quest'anno",
+      "source": "animeclick",
+      "url": "https://www.animeclick.it/news/112578-kono-manga-ga-sugoi-2027-ecco-i-vincitori-di-questanno"
+    },
+    {
+      "title": "Kadokawa e Mantra provano l'IA per tradurre in inglese oltre 60.000 pagine di manga",
+      "source": "animeclick",
+      "url": "https://www.animeclick.it/news/112644-kadokawa-e-mantra-provano-lia-per-tradurre-in-inglese-oltre-60000-pagine-di-manga"
+    },
+    {
+      "title": "Matsurika Kanriden: trailer e altre novità per l'anime in arrivo",
+      "source": "animeclick",
+      "url": "https://www.animeclick.it/news/112605-matsurika-kanriden-trailer-e-altre-novita-per-l-anime-in-arrivo"
+    },
+    {
+      "title": "Non solo anime: nuovo trailer per Not Alone, il prossimo film Illumination, Spider-Man e altro",
+      "source": "animeclick",
+      "url": "https://www.animeclick.it/news/112650-non-solo-anime-nuovo-trailer-per-not-alone-il-prossimo-film-illumination-spider-man-e-altro"
+    },
+    {
       "title": "Lucca Comics & Games 2026: Press cafè e incontro con Hideki Kamiya",
       "source": "animeclick",
       "url": "https://www.animeclick.it/news/112250-lucca-comics-games-2026-press-cafe-e-incontro-con-hideki-kamiya"
     },
     {
-      "title": "Hollow Knight Silksong: nel 2027 arriva Steelslayer, la seconda espansione gratuita",
+      "title": "Chainsaw Man: l'anime tornerà nell'estate 2027 con l'Arco degli Assassini",
       "source": "animeclick",
-      "url": "https://www.animeclick.it/news/112656-hollow-knight-silkson-nel-2027-arriva-steelslayer-la-seconda-espansione-gratuita"
+      "url": "https://www.animeclick.it/news/112627-chainsaw-man-lanime-tornera-nellestate-2027-con-larco-degli-assassini"
     },
     {
-      "title": "Tales of Reincarnation in Maydare: The World's Worst Witch: in arrivo la serie anime",
+      "title": "Makoto Shinkai torna con un nuovo film nel 2027:  Window between us",
       "source": "animeclick",
-      "url": "https://www.animeclick.it/news/112587-tales-of-reincarnation-in-maydare-the-worlds-worst-witch-in-arrivo-la-serie-anime"
-    },
-    {
-      "title": "Crunchyroll annuncia il palinsesto dell'inverno 2027 e nuovi doppiaggi",
-      "source": "animeclick",
-      "url": "https://www.animeclick.it/news/112585-crunchyroll-annuncia-il-palinsesto-dell-inverno-2027-e-nuovi-doppiaggi"
-    },
-    {
-      "title": "McDonald's Japan lancia il Demon Slayer Crew Set con Tanjiro, Zenitsu e Inosuke",
-      "source": "animeclick",
-      "url": "https://www.animeclick.it/news/112596-mcdonalds-japan-lancia-il-demon-slayer-crew-set-con-tanjiro-zenitsu-e-inosuke"
-    },
-    {
-      "title": "Anime Preview: trailer per Though I am an Inept Villainess, The World's Finest Assassin 2 e molto altro",
-      "source": "animeclick",
-      "url": "https://www.animeclick.it/news/112589-anime-preview-trailer-per-though-i-am-an-inept-villainess-the-worlds-finest-assassin-2-e-molto-altro"
-    },
-    {
-      "title": "JFF Theater, film giapponesi gratis: tra mystery e commedia, quali guardare?",
-      "source": "animeclick",
-      "url": "https://www.animeclick.it/news/112370-jff-theater-i-nostri-pareri-sui-film-giapponesi-in-streaming-gratuito-autunno-2026"
+      "url": "https://www.animeclick.it/news/112593-makoto-shinkai-torna-con-un-nuovo-film-nel-2027-window-between-us"
     }
   ],
   "youtube_trends": [
@@ -3987,6 +3993,10 @@
     {
       "title": "[Fede Ceve] FIWY è in libreria. #booktokitalia #darkromance #booktok #fitinwithyoulibro #heart",
       "url": "https://www.youtube.com/watch?v=nPv-JzMFlWs"
+    },
+    {
+      "title": "[LalibreriadiGiady📚] Rivoglio l’estate😭✨#booktok #books #libri #bibliomazia #romance #humor #perte #film #disney",
+      "url": "https://www.youtube.com/watch?v=EGenB82WP9Y"
     },
     {
       "title": "[The Poseidon Cabin] pov: pjo cast #aryansimhadri #percyjackson #booktok #pjo | credit: @anniechase6",
@@ -4009,20 +4019,12 @@
       "url": "https://www.youtube.com/watch?v=edvdhGYMD8w"
     },
     {
-      "title": "[LalibreriadiGiady📚] Vi convincerò tutti a leggerlo 🤣#booktok #books #libri #bibliomazia #romance #perte ￼",
-      "url": "https://www.youtube.com/watch?v=APY0kjvNHB8"
+      "title": "[Yves B. Hawke] Partners in crush su wattpad #bibliomancy #bibliomanzia #wattpad #wattpaditalia #booktok",
+      "url": "https://www.youtube.com/watch?v=1VT5O7XUDnU"
     },
     {
       "title": "[Grazia Pieruzzi ] 3  libri commoventi da regalare a Natale ! #booktok #booktubetbr #books #libri #booktube #christmas",
       "url": "https://www.youtube.com/watch?v=BgYIDcpXOk8"
-    },
-    {
-      "title": "[Yves B. Hawke] Partners in crush su wattpad #bibliomancy #bibliomanzia #wattpad #wattpaditalia #booktok",
-      "url": "https://www.youtube.com/watch?v=C6pjWs_L6ME"
-    },
-    {
-      "title": "[nhgreads] Best Marvel Comics for Beginners",
-      "url": "https://www.youtube.com/watch?v=rSFIyLUboI8"
     },
     {
       "title": "[nhgreads] 10 Comics EVERYONE Should Read",
@@ -4041,24 +4043,32 @@
       "url": "https://www.youtube.com/watch?v=sxWINLAkg5M"
     },
     {
-      "title": "[Pandy Pap 🫟] Topolino 3708: sorprese e misteri nella WeeXmas! 🎅",
-      "url": "https://www.youtube.com/watch?v=lDsctjRGCFM"
+      "title": "[Sloan Tempest] Avengers Doomsday (Spoiler) Review Part - 1 #comics #marvel #marvelcomics #avengersdoomsday",
+      "url": "https://www.youtube.com/watch?v=-lHuypBZVvs"
     },
     {
       "title": "[8 - BIT] Nathan Never 427 - Tutti i nostri oggi sbagliati | Il finale di Odissea nel Tempo (Cap. 7)",
       "url": "https://www.youtube.com/watch?v=-WAZFeFxX9k"
     },
     {
-      "title": "[Kody Collects] New Image Comics 12/16/26",
-      "url": "https://www.youtube.com/watch?v=f2yYwQIO7-U"
+      "title": "[OrgoglioNerd] DROME, il fumetto QUASI MUTO che racconta la creazione del mondo 📖✨",
+      "url": "https://www.youtube.com/watch?v=lkJttlcV4iA"
     },
     {
       "title": "[Manuel Calisti] Se ti senti bloccato nel posto da cui provieni questo è il fumetto per te!",
       "url": "https://www.youtube.com/watch?v=XgWq5ul11Xo"
     },
     {
-      "title": "[OrgoglioNerd] DROME, il fumetto QUASI MUTO che racconta la creazione del mondo 📖✨",
-      "url": "https://www.youtube.com/watch?v=lkJttlcV4iA"
+      "title": "[Lucadeejay Storie dell'Altra Vita] Dylan Dog 483: l’ascensore scende. Nessuno riesce più a risalire",
+      "url": "https://www.youtube.com/watch?v=cigQt9IXjGw"
+    },
+    {
+      "title": "[Comic Book Theatre] Doomsday review!!! No spoilers! #avengersdoomsday #doomsday #avengers #comics #marvel #drdoom",
+      "url": "https://www.youtube.com/watch?v=cp7pWyb5ERM"
+    },
+    {
+      "title": "[Kanon's RomCom Mangas] [Manga Dub] My tomboy best friend got hurt in gym class, so I carried her to the nurse&#39;s office...",
+      "url": "https://www.youtube.com/watch?v=UyoCQXyG33Q"
     },
     {
       "title": "[Kanon's RomCom Mangas] [Manga Dub] The aloof flower of our school was secretly lonely",
@@ -4095,10 +4105,6 @@
     {
       "title": "[eternopiece] One Piece: i nuovi dettagli del film di God Valley",
       "url": "https://www.youtube.com/watch?v=20uwV_35qDk"
-    },
-    {
-      "title": "[Havana Pulse Shorts] Perché gli anime nuovi sembrano tutti uguali? 👀 #shorts #anime",
-      "url": "https://www.youtube.com/watch?v=sYeWTJ2jPoY"
     }
   ]
 }
